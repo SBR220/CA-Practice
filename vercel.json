@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/data/raw/:path*",              "destination": "/", "permanent": false },
+    { "source": "/sections/:slug/_src/:path*",   "destination": "/", "permanent": false },
+    { "source": "/scripts/:path*",               "destination": "/", "permanent": false },
+    { "source": "/apps-script/:path*",           "destination": "/", "permanent": false },
+    { "source": "/.github/:path*",               "destination": "/", "permanent": false }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "built": "2026-12-14T09:07:24+00:00",
+ "sections": [
+  {
+   "slug": "customised-quizzes",
+   "title": "Customised Quizzes",
+   "emoji": "🎯",
+   "description": "Scheduled timed tests by the admin. When a quiz closes it stays available as normal practice.",
+   "order": 1,
+   "items": [
+    {
+     "type": "quiz",
+     "id": "customised-quizzes--01-demo-live",
+     "title": "Demo Mock Test 1 (Live)",
+     "description": "Three banking-awareness questions to try the timed quiz. Countdown, auto-submit, negative marking.",
+     "instructions": [
+      "The timer starts when you press Start.",
+      "Each wrong answer costs 1/4 mark. Skipped questions cost nothing.",
+      "You can move between questions and change answers before you submit.",
+      "Your quiz is submitted automatically when the time ends."
+     ],
+     "questions": 3,
+     "time": 5,
+     "negative": 0.25,
+     "opens": 1796095800000,
+     "closes": 1830277740000,
+     "attempts": 3,
+     "solutions": "after_submit",
+     "shuffle": false,
+     "file": "01-demo-live.quiz.txt",
+     "order": 1,
+     "new": false
+    },
+    {
+     "type": "quiz",
+     "id": "customised-quizzes--02-demo-closed",
+     "title": "Demo Mock Test 2 (Closed)",
+     "description": "This test ran in October 2026. It is now open for normal practice.",
+     "instructions": [],
+     "questions": 3,
+     "time": 5,
+     "negative": 0.25,
+     "opens": 1790825400000,
+     "closes": 1791214200000,
+     "attempts": 1,
+     "solutions": "after_close",
+     "shuffle": false,
+     "file": "02-demo-closed.quiz.txt",
+     "order": 2,
+     "new": false
+    },
+    {
+     "type": "quiz",
+     "id": "customised-quizzes--03-demo-upcoming",
+     "title": "Demo Mock Test 3 (Upcoming)",
+     "description": "Opens in June 2027. Shows a countdown until then.",
+     "instructions": [],
+     "questions": 3,
+     "time": 10,
+     "negative": 0.25,
+     "opens": 1811824200000,
+     "closes": 1812047340000,
+     "attempts": 1,
+     "solutions": "after_close",
+     "shuffle": false,
+     "file": "03-demo-upcoming.quiz.txt",
+     "order": 3,
+     "new": false
+    }
+   ]
+  },
+  {
+   "slug": "infographics",
+   "title": "Infographics & Notes",
+   "emoji": "🖼️",
+   "description": "Quick-revision pages, images and PDFs.",
+   "order": 2,
+   "items": [
+    {
+     "type": "page",
+     "title": "Poshan Tracker - National Current Affairs",
+     "description": "",
+     "file": "01-poshan-tracker.html",
+     "path": "sections/infographics/01-poshan-tracker.html",
+     "order": 1,
+     "new": true
+    },
+    {
+     "type": "image",
+     "title": "Banking Structure",
+     "description": "",
+     "file": "02-banking-structure.png",
+     "path": "sections/infographics/02-banking-structure.png",
+     "order": 2,
+     "new": false
+    },
+    {
+     "type": "image",
+     "title": "RBI Instruments",
+     "description": "",
+     "file": "03-RBI-instruments.png",
+     "path": "sections/infographics/03-RBI-instruments.png",
+     "order": 3,
+     "new": false
+    },
+    {
+     "type": "pdf",
+     "title": "Quick Notes Payments",
+     "description": "",
+     "file": "04-quick-notes-payments.pdf",
+     "path": "sections/infographics/04-quick-notes-payments.pdf",
+     "size": 127292,
+     "order": 4,
+     "new": false
+    },
+    {
+     "type": "page",
+     "title": "RBI Policy at a Glance",
+     "description": "",
+     "file": "05-rbi-policy-at-a-glance.html",
+     "path": "sections/infographics/05-rbi-policy-at-a-glance.html",
+     "order": 5,
+     "new": false
+    }
+   ]
+  }
+ ]
+}

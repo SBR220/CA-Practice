@@ -1,0 +1,6 @@
+{
+  "title": "Customised Quizzes",
+  "emoji": "🎯",
+  "description": "Scheduled timed tests by the admin. When a quiz closes it stays available as normal practice.",
+  "order": 1
+}

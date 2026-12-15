@@ -4,8 +4,8 @@ DESCRIPTION: Three banking-awareness questions to try the timed quiz. Countdown,
 TIME: 5
 NEGATIVE: 0.25
 OPENS: 2026-12-01 09:00
-CLOSES: 2026-12-15 12:10
-ATTEMPTS: 3
+CLOSES: 2026-12-15 12:15
+ATTEMPTS: 1
 SOLUTIONS: after_submit
 SHUFFLE: no
 INSTRUCTIONS: The timer starts when you press Start.

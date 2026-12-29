@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1c1a2b">
-<title>Bankers Alliance — GA MCQ Practice</title>
+<title>GA Practice</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -516,7 +516,7 @@
 <body class="guest">
 
 <div class="topbar">
-  <div class="brand"><span class="dot"></span><span id="brandText">Bankers Alliance</span></div>
+  <div class="brand"><span class="dot"></span><span id="brandText">BA & VB</span></div>
   <div class="spacer"></div>
   <button class="nav-btn" id="homeBtn" aria-label="Home">🏠<span class="lbl"> Home</span></button>
   <button class="nav-btn back-btn" id="backBtn" aria-label="Back">←<span class="lbl"> Back</span></button>
@@ -535,12 +535,12 @@
    CONFIG — the only things you normally edit
    ===================================================================== */
 const API_URL = "https://script.google.com/macros/s/AKfycbwsoiww-QJHdlPWJ59DL4a5vXisvnVvu9MzoO2uO1P_ahAXF3Xqk8SDbCVkqhwdViLF5A/exec";   /* ← PASTE your Google Apps Script Web-App URL here (it ends with /exec). See SETUP.md */
-const BRAND = "Bankers Alliance";
+const BRAND = "Bankers Alliance & Victory Banker";
 const YEAR = 2026;                                   // shown next to month names
 const NEG_MARK = 0.25;                               // marks lost per wrong answer when negative marking is ON
 const PDF_HEADER_PREFIX = "Target MCQs of";
 const PDF_FOOTER_TEXT = "Created by BankersAlliance and Victory Banker";
-const PDF_WATERMARK = "BANKERS ALLIANCE";
+const PDF_WATERMARK = "VICTORY BANKER";
 const OTHER_CODE = "Z";
 const QTYPES = ["Oneliner", "Data Based", "Statement Based", "Match the Column"];
 const DEFAULT_COUNT = 5;                             // what "Default" means in the Number-of-questions box
@@ -895,7 +895,7 @@ function viewLogin(msg){
       <label class="chk"><input type="checkbox" id="liRem" checked> Remember my ID on this device</label>
       <div class="err" id="liErr" role="alert">${esc(msg || "")}</div>
       <button class="btn primary wide" id="liBtn" type="submit">Sign in</button>
-      <p class="fine">🔒 Your password is checked securely on Google Sheets. It is never saved in this page or on this device.</p>
+      <p class="fine">🔒 Your password is checked securely. It is never saved in this page or on this device. 🟥 IMPORTANT: Never Share Password with anyone. In case Forgot, reach out on @I_SR_BOT on Telegram.</p>
     </form></div>`;
   const f = remembered ? $("#liPw") : $("#liId"); if(f && f.focus) f.focus();
 }

@@ -1,0 +1,268 @@
+# Global Leadership - a LIVE timed quiz (window: Dec 2026 -> Dec 2027, so it stays live for a year).
+QUIZ: Global Leadership Mock Test 1 (Live)
+DESCRIPTION: Thirteen current-affairs questions on world leaders. Countdown, auto-submit, negative marking.
+TIME: 12
+NEGATIVE: 0.25
+OPENS: 2026-12-11 09:00
+CLOSES: 2027-12-11 12:15
+ATTEMPTS: 1
+SOLUTIONS: after_submit
+SHUFFLE: no
+INSTRUCTIONS: The timer starts when you press Start.
+Each wrong answer costs 1/4 mark. Skipped questions cost nothing.
+You can move between questions and change answers before you submit.
+Your quiz is submitted automatically when the time ends.
+QUESTION: Who was sworn in as the Prime Minister of Israel on 10 December 2026, succeeding Benjamin Netanyahu?
+A. Naftali Bennett
+B. Yair Lapid
+C. Gadi Eisenkot
+D. Benny Gantz
+E. Avigdor Lieberman
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Gadi Eisenkot</b>
+<b>Gadi Eisenkot</b> was sworn in as Prime Minister of Israel on <mark>10 December 2026</mark>, succeeding <b>Benjamin Netanyahu</b>.
+<b>📌 Key pointers</b>
+<ul><li>He is a former <b>Chief of General Staff</b> of the Israel Defense Forces (<u>2015–2019</u>).</li><li>He founded the <b>Yashar</b> party in 2025.</li><li>Israel's parliament is the <b>Knesset</b>, which has <b>120 seats</b>.</li><li>Currency: <b>New Israeli Shekel</b>.</li></ul>
+<b>🧠 Why not the other options?</b>
+<ul><li><b>Naftali Bennett</b> – Prime Minister in 2021–2022.</li><li><b>Yair Lapid</b> – Prime Minister in 2022.</li><li><b>Benny Gantz</b> – former Defence Minister.</li><li><b>Avigdor Lieberman</b> – leader of Yisrael Beiteinu and former Defence Minister.</li></ul>
+TAG: Israel, International news/Oneliner
+TEXT: <b>Match the countries in Column I with their leaders in Column II:</b>
+&#8203;
+<b>Column I</b>
+(a) Bangladesh
+(b) Nepal
+(c) Japan
+(d) Syria
+&#8203;
+<b>Column II</b>
+(1) Sanae Takaichi
+(2) Ahmed al-Sharaa
+(3) Balen Shah
+(4) Tarique Rahman
+QUESTION: Choose the option that gives the correct match.
+A. a-3, b-4, c-1, d-2
+B. a-4, b-3, c-1, d-2
+C. a-4, b-3, c-2, d-1
+D. a-2, b-1, c-3, d-4
+E. a-3, b-4, c-2, d-1
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – a-4, b-3, c-1, d-2</b>
+<b>🔗 Correct matching</b>
+<table><tr><th>Country</th><th>Leader</th><th>Post</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Bangladesh</b></td><td>Tarique Rahman</td><td>Prime Minister</td><td>Dhaka</td><td>Taka</td></tr><tr><td><b>Nepal</b></td><td>Balen Shah</td><td>Prime Minister</td><td>Kathmandu</td><td>Nepalese Rupee</td></tr><tr><td><b>Japan</b></td><td>Sanae Takaichi</td><td>Prime Minister</td><td>Tokyo</td><td>Yen</td></tr><tr><td><b>Syria</b></td><td>Ahmed al-Sharaa</td><td>President</td><td>Damascus</td><td>Syrian Pound</td></tr></table>
+<b>📌 Key pointers</b>
+<ul><li><b>Tarique Rahman</b> leads the Bangladesh Nationalist Party (BNP).</li><li><b>Balen Shah</b> was earlier the Mayor of Kathmandu.</li><li><b>Sanae Takaichi</b> is the <mark>first woman Prime Minister of Japan</mark>.</li><li><b>Ahmed al-Sharaa</b> came to power after the fall of Bashar al-Assad in December 2024.</li></ul>
+TAG: World leaders, International news/Match the Column
+TEXT: <b>Consider the following statements:</b>
+&#8203;
+I. Mojtaba Khamenei is the Supreme Leader of Iran.
+II. Ali al-Zaidi is the President of Iraq, while Nizar Amidi is its Prime Minister.
+III. Nyam-Osoryn Uchral is the Prime Minister of Mongolia.
+IV. Sandagiin Byambatsogt is the Acting President of Mongolia.
+QUESTION: Which of the statements given above are correct?
+A. Only I and III
+B. Only I, II and III
+C. Only II and IV
+D. Only I, III and IV
+E. All of I, II, III and IV
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Only I, III and IV</b>
+<b>🔎 Statement-wise analysis</b>
+<table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td><b>Mojtaba Khamenei</b> succeeded his father, Ali Khamenei, in 2026.</td></tr><tr><td><b>II</b></td><td>❌ False</td><td>The posts are swapped. <b>Ali al-Zaidi</b> is the Prime Minister and <b>Nizar Amidi</b> is the President.</td></tr><tr><td><b>III</b></td><td>✅ True</td><td><b>Uchral</b> is the Prime Minister of Mongolia.</td></tr><tr><td><b>IV</b></td><td>✅ True</td><td><b>Byambatsogt</b> is the Acting President.</td></tr></table>
+<b>📌 Key pointers</b>
+<ul><li><b>Iran:</b> capital Tehran, currency Rial.</li><li><b>Iraq:</b> capital Baghdad, currency Iraqi Dinar.</li><li><b>Mongolia:</b> capital Ulaanbaatar, currency Tugrik, parliament <b>State Great Khural</b>.</li></ul>
+TAG: World leaders, International news/Statement Based
+QUESTION: Who is the Prime Minister of the United Kingdom?
+A. Keir Starmer
+B. Wes Streeting
+C. Angela Rayner
+D. Andy Burnham
+E. Kemi Badenoch
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Andy Burnham</b>
+<b>Andy Burnham</b> of the <b>Labour Party</b> became Prime Minister in <mark>2026</mark>, succeeding Keir Starmer.
+<b>📌 Key pointers</b>
+<ul><li>He was earlier the <b>Mayor of Greater Manchester</b>.</li><li>The PM's official residence is <b>10 Downing Street</b>.</li><li>The head of state is <b>King Charles III</b>.</li></ul>
+<b>🧠 Why not the other options?</b>
+<ul><li><b>Keir Starmer</b> – the predecessor.</li><li><b>Wes Streeting</b> – former Health Secretary.</li><li><b>Angela Rayner</b> – former Deputy Prime Minister.</li><li><b>Kemi Badenoch</b> – leader of the Conservative Party.</li></ul>
+TAG: United Kingdom, International news/Oneliner
+TEXT: <b>Match the countries in Column I with their Prime Ministers in Column II:</b>
+&#8203;
+<b>Column I</b>
+(a) Hungary
+(b) Netherlands
+(c) Slovenia
+(d) Romania
+&#8203;
+<b>Column II</b>
+(1) Rob Jetten
+(2) Luca Niculescu
+(3) Péter Magyar
+(4) Janez Janša
+QUESTION: Choose the option that gives the correct match.
+A. a-3, b-1, c-4, d-2
+B. a-1, b-3, c-4, d-2
+C. a-3, b-1, c-2, d-4
+D. a-4, b-1, c-3, d-2
+E. a-2, b-4, c-1, d-3
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – a-3, b-1, c-4, d-2</b>
+<b>🔗 Correct matching</b>
+<table><tr><th>Country</th><th>Prime Minister</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Hungary</b></td><td>Péter Magyar</td><td>Budapest</td><td>Forint</td></tr><tr><td><b>Netherlands</b></td><td>Rob Jetten</td><td>Amsterdam</td><td>Euro</td></tr><tr><td><b>Slovenia</b></td><td>Janez Janša</td><td>Ljubljana</td><td>Euro</td></tr><tr><td><b>Romania</b></td><td>Luca Niculescu</td><td>Bucharest</td><td>Leu</td></tr></table>
+<b>📌 Key pointers</b>
+<ul><li><b>Péter Magyar</b> of the <b>Tisza Party</b> ended Viktor Orbán's <u>16-year</u> run in power.</li><li><b>Rob Jetten</b> leads the <b>D66</b> party.</li><li><b>Janez Janša</b> had already served as Prime Minister in earlier terms.</li></ul>
+TAG: Europe, International news/Match the Column
+TEXT: <b>Consider the following statements about European leaders:</b>
+&#8203;
+I. António José Seguro is the President of Portugal.
+II. Konstantinos Tasoulas is the President of Greece.
+III. Ülle Madise is the President of Estonia.
+IV. Iliana Iotova is the Prime Minister of Bulgaria.
+QUESTION: Which of the statements given above are correct?
+A. Only I and II
+B. Only II and IV
+C. Only I, II and III
+D. Only I, III and IV
+E. All of I, II, III and IV
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Only I, II and III</b>
+<b>🔎 Statement-wise analysis</b>
+<table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td><b>Seguro</b> is the President of Portugal (capital: Lisbon).</td></tr><tr><td><b>II</b></td><td>✅ True</td><td><b>Tasoulas</b> is the President of Greece (capital: Athens).</td></tr><tr><td><b>III</b></td><td>✅ True</td><td><b>Ülle Madise</b> is the President of Estonia (capital: Tallinn).</td></tr><tr><td><b>IV</b></td><td>❌ False</td><td><b>Iotova</b> is the <b>President</b> of Bulgaria. The Prime Minister is <b>Rumen Radev</b>.</td></tr></table>
+<b>📌 Key pointers</b>
+<ul><li><b>Rumen Radev</b> was Bulgaria's President before moving to the post of Prime Minister.</li><li><b>Bulgaria</b> (capital: Sofia) adopted the <mark>Euro on 1 January 2026</mark>.</li></ul>
+TAG: Europe, International news/Statement Based
+TEXT: <b>Match the African countries in Column I with their Presidents in Column II:</b>
+&#8203;
+<b>Column I</b>
+(a) Benin
+(b) Madagascar
+(c) Guinea-Bissau
+(d) Malawi
+&#8203;
+<b>Column II</b>
+(1) Peter Mutharika
+(2) Michael Randrianirina
+(3) Romuald Wadagni
+(4) Horta Inta-A Na Man
+QUESTION: Choose the option that gives the correct match.
+A. a-1, b-2, c-4, d-3
+B. a-3, b-4, c-2, d-1
+C. a-2, b-3, c-4, d-1
+D. a-3, b-2, c-1, d-4
+E. a-3, b-2, c-4, d-1
+ANSWER: E
+SOLUTION: <b>✅ Correct answer: E – a-3, b-2, c-4, d-1</b>
+<b>🔗 Correct matching</b>
+<table><tr><th>Country</th><th>President</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Benin</b></td><td>Romuald Wadagni</td><td>Porto-Novo</td><td>West African CFA Franc</td></tr><tr><td><b>Madagascar</b></td><td>Michael Randrianirina (Transitional)</td><td>Antananarivo</td><td>Ariary</td></tr><tr><td><b>Guinea-Bissau</b></td><td>Horta Inta-A Na Man (Transitional)</td><td>Bissau</td><td>West African CFA Franc</td></tr><tr><td><b>Malawi</b></td><td>Peter Mutharika</td><td>Lilongwe</td><td>Kwacha</td></tr></table>
+<b>📌 Key pointers</b>
+<ul><li><b>Wadagni</b> was earlier Benin's Finance Minister.</li><li><b>Madagascar</b> and <b>Guinea-Bissau</b> came under transitional leaders after military takeovers in <u>2025</u>.</li><li><b>Mutharika</b> returned to power after the 2025 election.</li></ul>
+TAG: Africa, International news/Match the Column
+TEXT: <b>Consider the following statements:</b>
+&#8203;
+I. Faure Gnassingbé heads the government of Togo, while Jean-Lucien Savi de Tové is its President.
+II. Hassan Sheikh Mohamud's presidency of Somalia has been disputed since 15 May 2026.
+III. Taye Atske Selassie is the Prime Minister of Ethiopia.
+IV. Sara Zaafarani is the Prime Minister of Tunisia.
+QUESTION: Which of the statements given above are correct?
+A. Only I, II and IV
+B. Only I and III
+C. Only II, III and IV
+D. Only III and IV
+E. All of I, II, III and IV
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Only I, II and IV</b>
+<b>🔎 Statement-wise analysis</b>
+<table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td>Gnassingbé's official title is <b>President of the Council of Ministers</b>, the head of government. <b>Savi de Tové</b> is the President.</td></tr><tr><td><b>II</b></td><td>✅ True</td><td>The dispute dates from <mark>15 May 2026</mark>.</td></tr><tr><td><b>III</b></td><td>❌ False</td><td><b>Taye Atske Selassie</b> is the <b>President</b> of Ethiopia, not the Prime Minister.</td></tr><tr><td><b>IV</b></td><td>✅ True</td><td><b>Sara Zaafarani</b> is the Prime Minister of Tunisia.</td></tr></table>
+<b>📌 Capitals to remember</b>
+<table><tr><th>Country</th><th>Capital</th></tr><tr><td>Togo</td><td>Lomé</td></tr><tr><td>Somalia</td><td>Mogadishu</td></tr><tr><td>Ethiopia</td><td>Addis Ababa</td></tr><tr><td>Tunisia</td><td>Tunis</td></tr></table>
+TAG: Africa, International news/Statement Based
+QUESTION: Who has been serving as the Acting President of Venezuela since January 2026?
+A. María Corina Machado
+B. Delcy Rodríguez
+C. Edmundo González
+D. Nicolás Maduro
+E. Diosdado Cabello
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Delcy Rodríguez</b>
+<b>Delcy Rodríguez</b>, then Vice President, took charge as Acting President after US forces captured Nicolás Maduro on <mark>3 January 2026</mark>.
+<b>📌 Key pointers</b>
+<ul><li>Capital: <b>Caracas</b>.</li><li>Currency: <b>Bolívar</b>.</li></ul>
+<b>🧠 Why not the other options?</b>
+<ul><li><b>Machado</b> – opposition leader and winner of the <b>2025 Nobel Peace Prize</b>.</li><li><b>González</b> – opposition candidate in the 2024 presidential election.</li><li><b>Maduro</b> – the predecessor.</li><li><b>Cabello</b> – a senior leader of the ruling party.</li></ul>
+TAG: Venezuela, International news/Oneliner
+TEXT: <b>Match the South American countries in Column I with their Presidents in Column II:</b>
+&#8203;
+<b>Column I</b>
+(a) Chile
+(b) Colombia
+(c) Peru
+(d) Bolivia
+&#8203;
+<b>Column II</b>
+(1) Rodrigo Paz
+(2) Keiko Fujimori
+(3) José Antonio Kast
+(4) Abelardo de la Espriella
+QUESTION: Choose the option that gives the correct match.
+A. a-4, b-3, c-2, d-1
+B. a-3, b-4, c-1, d-2
+C. a-2, b-4, c-3, d-1
+D. a-3, b-4, c-2, d-1
+E. a-1, b-2, c-4, d-3
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – a-3, b-4, c-2, d-1</b>
+<b>🔗 Correct matching</b>
+<table><tr><th>Country</th><th>President</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Chile</b></td><td>José Antonio Kast</td><td>Santiago</td><td>Chilean Peso</td></tr><tr><td><b>Colombia</b></td><td>Abelardo de la Espriella</td><td>Bogotá</td><td>Colombian Peso</td></tr><tr><td><b>Peru</b></td><td>Keiko Fujimori</td><td>Lima</td><td>Sol</td></tr><tr><td><b>Bolivia</b></td><td>Rodrigo Paz</td><td>Sucre (seat of government: La Paz)</td><td>Boliviano</td></tr></table>
+<b>📌 Key pointer:</b> <b>Keiko Fujimori</b> is the daughter of former Peruvian President <b>Alberto Fujimori</b>.
+TAG: South America, International news/Match the Column
+QUESTION: Which of the following pairs is NOT correctly matched?
+A. Costa Rica – President Laura Fernández
+B. Honduras – President Nasry Asfura
+C. Haiti – President Alix Didier Fils-Aimé
+D. Saint Vincent and the Grenadines – Prime Minister Godwin Friday
+E. Suriname – President Jennifer Geerlings-Simons
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Haiti</b>
+Haiti's <b>presidency is vacant</b> and the <b>Council of Ministers</b> is acting. <b>Alix Didier Fils-Aimé</b> is the <b>Prime Minister</b>, not the President.
+<b>📌 The correct pairs</b>
+<table><tr><th>Country</th><th>Leader</th><th>Capital</th></tr><tr><td>Costa Rica</td><td>Laura Fernández</td><td>San José</td></tr><tr><td>Honduras</td><td>Nasry Asfura</td><td>Tegucigalpa</td></tr><tr><td>Saint Vincent and the Grenadines</td><td>Godwin Friday</td><td>Kingstown</td></tr><tr><td>Suriname</td><td>Jennifer Geerlings-Simons</td><td>Paramaribo</td></tr></table>
+<b>⚡ Remember:</b> <mark>Geerlings-Simons is the first woman President of Suriname.</mark>
+TAG: Caribbean and Central America, International news/Oneliner
+QUESTION: Who is the Governor General of Canada?
+A. Mary Simon
+B. Julie Payette
+C. Michaëlle Jean
+D. Chrystia Freeland
+E. Louise Arbour
+ANSWER: E
+SOLUTION: <b>✅ Correct answer: E – Louise Arbour</b>
+<b>Louise Arbour</b> took office in <mark>2026</mark>, succeeding Mary Simon. The Governor General represents the monarch in Canada.
+<b>📌 Key pointers</b>
+<ul><li>Former judge of the <b>Supreme Court of Canada</b>.</li><li>Former <b>UN High Commissioner for Human Rights</b>.</li><li>Former Chief Prosecutor of the international criminal tribunals for the former Yugoslavia and Rwanda.</li></ul>
+<b>🧠 Why not the other options?</b>
+<ul><li><b>Mary Simon</b> – the predecessor and the first Indigenous Governor General.</li><li><b>Julie Payette</b> and <b>Michaëlle Jean</b> – earlier Governors General.</li><li><b>Chrystia Freeland</b> – former Deputy Prime Minister.</li></ul>
+TAG: Canada, International news/Oneliner
+TEXT: <b>Match the Oceania countries in Column I with their leaders in Column II:</b>
+&#8203;
+<b>Column I</b>
+(a) New Zealand
+(b) Solomon Islands
+(c) Samoa
+(d) Fiji
+&#8203;
+<b>Column II</b>
+(1) Naiqama Lalabalavu
+(2) Matthew Wale
+(3) Christopher Luxon
+(4) Laʻauli Leuatea Schmidt
+QUESTION: Choose the option that gives the correct match.
+A. a-3, b-2, c-4, d-1
+B. a-3, b-4, c-2, d-1
+C. a-2, b-3, c-4, d-1
+D. a-3, b-2, c-1, d-4
+E. a-4, b-2, c-3, d-1
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – a-3, b-2, c-4, d-1</b>
+<b>🔗 Correct matching</b>
+<table><tr><th>Country</th><th>Leader</th><th>Post</th><th>Capital</th><th>Currency</th></tr><tr><td><b>New Zealand</b></td><td>Christopher Luxon</td><td>Caretaker Prime Minister</td><td>Wellington</td><td>New Zealand Dollar</td></tr><tr><td><b>Solomon Islands</b></td><td>Matthew Wale</td><td>Prime Minister</td><td>Honiara</td><td>Solomon Islands Dollar</td></tr><tr><td><b>Samoa</b></td><td>Laʻauli Leuatea Schmidt</td><td>Prime Minister</td><td>Apia</td><td>Tala</td></tr><tr><td><b>Fiji</b></td><td>Naiqama Lalabalavu</td><td>President</td><td>Suva</td><td>Fijian Dollar</td></tr></table>
+<b>⚡ Memory trick:</b> <mark>Wellington – Honiara – Apia – Suva</mark> follows the order NZ – Solomons – Samoa – Fiji.
+TAG: Oceania, International news/Match the Column

@@ -899,7 +899,7 @@ A computer processes data; it cannot physically <b>bake a cake</b>.
 <ul><li>The ALU performs arithmetic and logical operations.</li></ul>
 TAG: Computer Fundamentals, Computer Awareness/Oneliner
 
-QUESTION: Part number, description and number of parts ordered are examples of [IBPS Clerk 2013]
+QUESTION: Part number, description and number of parts ordered are examples of ..... [IBPS Clerk 2013]
 A. Control
 B. Output
 C. Processing

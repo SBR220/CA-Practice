@@ -1,268 +1,914 @@
-# Global Leadership - a LIVE timed quiz (window: Dec 2026 -> Dec 2027, so it stays live for a year).
-QUIZ: Global Leadership Mock Test 1 (Live)
-DESCRIPTION: Thirteen current-affairs questions on world leaders. Countdown, auto-submit, negative marking.
-TIME: 12
+QUIZ: Computer Capsule – Types and Generations of Computers
+DESCRIPTION: MCQs for RRB PO / RRB Clerk computer awareness.
+TIME: 40
 NEGATIVE: 0.25
-OPENS: 2026-12-11 09:00
-CLOSES: 2027-12-11 12:15
+OPENS: 2026-12-30 19:15
+CLOSES: 2027-12-30 21:00
 ATTEMPTS: 1
 SOLUTIONS: after_submit
-SHUFFLE: no
-INSTRUCTIONS: The timer starts when you press Start.
-Each wrong answer costs 1/4 mark. Skipped questions cost nothing.
-You can move between questions and change answers before you submit.
-Your quiz is submitted automatically when the time ends.
-QUESTION: Who was sworn in as the Prime Minister of Israel on 10 December 2026, succeeding Benjamin Netanyahu?
-A. Naftali Bennett
-B. Yair Lapid
-C. Gadi Eisenkot
-D. Benny Gantz
-E. Avigdor Lieberman
+
+QUESTION: Which type of computer is used in automatic aircraft landing?
+A. General computer
+B. Supercomputer
+C. Special purpose computer
+D. Microcomputer
 ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Gadi Eisenkot</b>
-<b>Gadi Eisenkot</b> was sworn in as Prime Minister of Israel on <mark>10 December 2026</mark>, succeeding <b>Benjamin Netanyahu</b>.
+SOLUTION: <b>✅ Correct answer: C – Special purpose computer</b>
+
+A <b>special purpose computer</b> is designed for one specific task, such as controlling an automatic aircraft landing.
+
 <b>📌 Key pointers</b>
-<ul><li>He is a former <b>Chief of General Staff</b> of the Israel Defense Forces (<u>2015–2019</u>).</li><li>He founded the <b>Yashar</b> party in 2025.</li><li>Israel's parliament is the <b>Knesset</b>, which has <b>120 seats</b>.</li><li>Currency: <b>New Israeli Shekel</b>.</li></ul>
-<b>🧠 Why not the other options?</b>
-<ul><li><b>Naftali Bennett</b> – Prime Minister in 2021–2022.</li><li><b>Yair Lapid</b> – Prime Minister in 2022.</li><li><b>Benny Gantz</b> – former Defence Minister.</li><li><b>Avigdor Lieberman</b> – leader of Yisrael Beiteinu and former Defence Minister.</li></ul>
-TAG: Israel, International news/Oneliner
-TEXT: <b>Match the countries in Column I with their leaders in Column II:</b>
-&#8203;
-<b>Column I</b>
-(a) Bangladesh
-(b) Nepal
-(c) Japan
-(d) Syria
-&#8203;
-<b>Column II</b>
-(1) Sanae Takaichi
-(2) Ahmed al-Sharaa
-(3) Balen Shah
-(4) Tarique Rahman
-QUESTION: Choose the option that gives the correct match.
-A. a-3, b-4, c-1, d-2
-B. a-4, b-3, c-1, d-2
-C. a-4, b-3, c-2, d-1
-D. a-2, b-1, c-3, d-4
-E. a-3, b-4, c-2, d-1
+<ul><li>General purpose computers run many kinds of programs.</li><li>Other examples of special purpose use: traffic control and weather monitoring.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>One fixed job = Special purpose.</mark>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is the smallest and fastest computer imitating brain working? [IBPS PO 2012]
+A. Supercomputer
+B. Quantum computer
+C. Param-10000
+D. IBM chips
 ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – a-4, b-3, c-1, d-2</b>
-<b>🔗 Correct matching</b>
-<table><tr><th>Country</th><th>Leader</th><th>Post</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Bangladesh</b></td><td>Tarique Rahman</td><td>Prime Minister</td><td>Dhaka</td><td>Taka</td></tr><tr><td><b>Nepal</b></td><td>Balen Shah</td><td>Prime Minister</td><td>Kathmandu</td><td>Nepalese Rupee</td></tr><tr><td><b>Japan</b></td><td>Sanae Takaichi</td><td>Prime Minister</td><td>Tokyo</td><td>Yen</td></tr><tr><td><b>Syria</b></td><td>Ahmed al-Sharaa</td><td>President</td><td>Damascus</td><td>Syrian Pound</td></tr></table>
+SOLUTION: <b>✅ Correct answer: B – Quantum computer</b>
+
+The standard exam answer is the <b>quantum computer</b>, which uses quantum-mechanical effects to process information.
+
 <b>📌 Key pointers</b>
-<ul><li><b>Tarique Rahman</b> leads the Bangladesh Nationalist Party (BNP).</li><li><b>Balen Shah</b> was earlier the Mayor of Kathmandu.</li><li><b>Sanae Takaichi</b> is the <mark>first woman Prime Minister of Japan</mark>.</li><li><b>Ahmed al-Sharaa</b> came to power after the fall of Bashar al-Assad in December 2024.</li></ul>
-TAG: World leaders, International news/Match the Column
-TEXT: <b>Consider the following statements:</b>
-&#8203;
-I. Mojtaba Khamenei is the Supreme Leader of Iran.
-II. Ali al-Zaidi is the President of Iraq, while Nizar Amidi is its Prime Minister.
-III. Nyam-Osoryn Uchral is the Prime Minister of Mongolia.
-IV. Sandagiin Byambatsogt is the Acting President of Mongolia.
-QUESTION: Which of the statements given above are correct?
-A. Only I and III
-B. Only I, II and III
-C. Only II and IV
-D. Only I, III and IV
-E. All of I, II, III and IV
+<ul><li>It works with <b>qubits</b> instead of ordinary bits.</li><li>A qubit can be in a superposition of 0 and 1.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: In which of the following are computers used?
+A. Banking
+B. Education
+C. Offices
+D. All of these
 ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Only I, III and IV</b>
-<b>🔎 Statement-wise analysis</b>
-<table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td><b>Mojtaba Khamenei</b> succeeded his father, Ali Khamenei, in 2026.</td></tr><tr><td><b>II</b></td><td>❌ False</td><td>The posts are swapped. <b>Ali al-Zaidi</b> is the Prime Minister and <b>Nizar Amidi</b> is the President.</td></tr><tr><td><b>III</b></td><td>✅ True</td><td><b>Uchral</b> is the Prime Minister of Mongolia.</td></tr><tr><td><b>IV</b></td><td>✅ True</td><td><b>Byambatsogt</b> is the Acting President.</td></tr></table>
+SOLUTION: <b>✅ Correct answer: D – All of these</b>
+
+Computers are used in <b>banking, education and offices</b> alike.
+
 <b>📌 Key pointers</b>
-<ul><li><b>Iran:</b> capital Tehran, currency Rial.</li><li><b>Iraq:</b> capital Baghdad, currency Iraqi Dinar.</li><li><b>Mongolia:</b> capital Ulaanbaatar, currency Tugrik, parliament <b>State Great Khural</b>.</li></ul>
-TAG: World leaders, International news/Statement Based
-QUESTION: Who is the Prime Minister of the United Kingdom?
-A. Keir Starmer
-B. Wes Streeting
-C. Angela Rayner
-D. Andy Burnham
-E. Kemi Badenoch
+<ul><li>Banking: core banking, ATMs and online transfers.</li><li>Education: e-learning and online exams.</li><li>Offices: documents, accounts and e-mail.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: It is the science that attempts to produce machines that display the same type of intelligence that humans do.
+A. Nano science
+B. Nano technology
+C. Simulation
+D. Artificial Intelligence (AI)
 ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Andy Burnham</b>
-<b>Andy Burnham</b> of the <b>Labour Party</b> became Prime Minister in <mark>2026</mark>, succeeding Keir Starmer.
+SOLUTION: <b>✅ Correct answer: D – Artificial Intelligence (AI)</b>
+
+<b>Artificial Intelligence</b> builds machines that can learn, reason and solve problems.
+
 <b>📌 Key pointers</b>
-<ul><li>He was earlier the <b>Mayor of Greater Manchester</b>.</li><li>The PM's official residence is <b>10 Downing Street</b>.</li><li>The head of state is <b>King Charles III</b>.</li></ul>
-<b>🧠 Why not the other options?</b>
-<ul><li><b>Keir Starmer</b> – the predecessor.</li><li><b>Wes Streeting</b> – former Health Secretary.</li><li><b>Angela Rayner</b> – former Deputy Prime Minister.</li><li><b>Kemi Badenoch</b> – leader of the Conservative Party.</li></ul>
-TAG: United Kingdom, International news/Oneliner
-TEXT: <b>Match the countries in Column I with their Prime Ministers in Column II:</b>
-&#8203;
-<b>Column I</b>
-(a) Hungary
-(b) Netherlands
-(c) Slovenia
-(d) Romania
-&#8203;
-<b>Column II</b>
-(1) Rob Jetten
-(2) Luca Niculescu
-(3) Péter Magyar
-(4) Janez Janša
-QUESTION: Choose the option that gives the correct match.
-A. a-3, b-1, c-4, d-2
-B. a-1, b-3, c-4, d-2
-C. a-3, b-1, c-2, d-4
-D. a-4, b-1, c-3, d-2
-E. a-2, b-4, c-1, d-3
+<ul><li>The term was coined by <b>John McCarthy</b> (1955–56).</li><li>Simulation only imitates a process or system.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Machine thinking like a human = AI.</mark>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Which of the following deals with the design, construction, operation and use of robots?
+A. Robotics
+B. Artificial Intelligence
+C. Nano computer
+D. Quantum computer
 ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – a-3, b-1, c-4, d-2</b>
-<b>🔗 Correct matching</b>
-<table><tr><th>Country</th><th>Prime Minister</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Hungary</b></td><td>Péter Magyar</td><td>Budapest</td><td>Forint</td></tr><tr><td><b>Netherlands</b></td><td>Rob Jetten</td><td>Amsterdam</td><td>Euro</td></tr><tr><td><b>Slovenia</b></td><td>Janez Janša</td><td>Ljubljana</td><td>Euro</td></tr><tr><td><b>Romania</b></td><td>Luca Niculescu</td><td>Bucharest</td><td>Leu</td></tr></table>
+SOLUTION: <b>✅ Correct answer: A – Robotics</b>
+
+<b>Robotics</b> is the branch that designs, builds and operates robots.
+
 <b>📌 Key pointers</b>
-<ul><li><b>Péter Magyar</b> of the <b>Tisza Party</b> ended Viktor Orbán's <u>16-year</u> run in power.</li><li><b>Rob Jetten</b> leads the <b>D66</b> party.</li><li><b>Janez Janša</b> had already served as Prime Minister in earlier terms.</li></ul>
-TAG: Europe, International news/Match the Column
-TEXT: <b>Consider the following statements about European leaders:</b>
-&#8203;
-I. António José Seguro is the President of Portugal.
-II. Konstantinos Tasoulas is the President of Greece.
-III. Ülle Madise is the President of Estonia.
-IV. Iliana Iotova is the Prime Minister of Bulgaria.
-QUESTION: Which of the statements given above are correct?
-A. Only I and II
-B. Only II and IV
-C. Only I, II and III
-D. Only I, III and IV
-E. All of I, II, III and IV
+<ul><li>It combines mechanical, electronic and computer engineering.</li><li>AI may control a robot, but it is a separate field.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: A/An ……….. system is a small, wireless handheld computer that scans an item’s tag and pulls up the current price (and any special offers) as you shop.
+A. PSS
+B. POS
+C. Inventory
+D. None of these
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – PSS</b>
+
+A <b>PSS (Personal Shopping System)</b> is a handheld scanner that the shopper carries while shopping.
+
+<b>📌 Key pointers</b>
+<ul><li><b>POS (Point of Sale)</b> is the system where the sale is billed and paid.</li><li>An inventory system tracks stock.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>PSS = while you shop; POS = when you pay.</mark>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is NOT one of the four major data processing functions of a computer?
+A. Gathering data
+B. Processing data into information
+C. Analyzing the data or information
+D. Storing the data or information
 ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Only I, II and III</b>
-<b>🔎 Statement-wise analysis</b>
-<table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td><b>Seguro</b> is the President of Portugal (capital: Lisbon).</td></tr><tr><td><b>II</b></td><td>✅ True</td><td><b>Tasoulas</b> is the President of Greece (capital: Athens).</td></tr><tr><td><b>III</b></td><td>✅ True</td><td><b>Ülle Madise</b> is the President of Estonia (capital: Tallinn).</td></tr><tr><td><b>IV</b></td><td>❌ False</td><td><b>Iotova</b> is the <b>President</b> of Bulgaria. The Prime Minister is <b>Rumen Radev</b>.</td></tr></table>
+SOLUTION: <b>✅ Correct answer: C – Analyzing the data or information</b>
+
+The four functions are <b>input, processing, output and storage</b>. Analyzing is not listed among them.
+
 <b>📌 Key pointers</b>
-<ul><li><b>Rumen Radev</b> was Bulgaria's President before moving to the post of Prime Minister.</li><li><b>Bulgaria</b> (capital: Sofia) adopted the <mark>Euro on 1 January 2026</mark>.</li></ul>
-TAG: Europe, International news/Statement Based
-TEXT: <b>Match the African countries in Column I with their Presidents in Column II:</b>
-&#8203;
-<b>Column I</b>
-(a) Benin
-(b) Madagascar
-(c) Guinea-Bissau
-(d) Malawi
-&#8203;
-<b>Column II</b>
-(1) Peter Mutharika
-(2) Michael Randrianirina
-(3) Romuald Wadagni
-(4) Horta Inta-A Na Man
-QUESTION: Choose the option that gives the correct match.
-A. a-1, b-2, c-4, d-3
-B. a-3, b-4, c-2, d-1
-C. a-2, b-3, c-4, d-1
-D. a-3, b-2, c-1, d-4
-E. a-3, b-2, c-4, d-1
-ANSWER: E
-SOLUTION: <b>✅ Correct answer: E – a-3, b-2, c-4, d-1</b>
-<b>🔗 Correct matching</b>
-<table><tr><th>Country</th><th>President</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Benin</b></td><td>Romuald Wadagni</td><td>Porto-Novo</td><td>West African CFA Franc</td></tr><tr><td><b>Madagascar</b></td><td>Michael Randrianirina (Transitional)</td><td>Antananarivo</td><td>Ariary</td></tr><tr><td><b>Guinea-Bissau</b></td><td>Horta Inta-A Na Man (Transitional)</td><td>Bissau</td><td>West African CFA Franc</td></tr><tr><td><b>Malawi</b></td><td>Peter Mutharika</td><td>Lilongwe</td><td>Kwacha</td></tr></table>
-<b>📌 Key pointers</b>
-<ul><li><b>Wadagni</b> was earlier Benin's Finance Minister.</li><li><b>Madagascar</b> and <b>Guinea-Bissau</b> came under transitional leaders after military takeovers in <u>2025</u>.</li><li><b>Mutharika</b> returned to power after the 2025 election.</li></ul>
-TAG: Africa, International news/Match the Column
-TEXT: <b>Consider the following statements:</b>
-&#8203;
-I. Faure Gnassingbé heads the government of Togo, while Jean-Lucien Savi de Tové is its President.
-II. Hassan Sheikh Mohamud's presidency of Somalia has been disputed since 15 May 2026.
-III. Taye Atske Selassie is the Prime Minister of Ethiopia.
-IV. Sara Zaafarani is the Prime Minister of Tunisia.
-QUESTION: Which of the statements given above are correct?
-A. Only I, II and IV
-B. Only I and III
-C. Only II, III and IV
-D. Only III and IV
-E. All of I, II, III and IV
+<ul><li>Gathering data is input.</li><li>Processing turns data into information.</li><li>Storage keeps data for later use.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>IPOS: Input, Process, Output, Storage.</mark>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Surgeons can perform delicate operations by manipulating devices through computers instead of manually. This technology is known as?
+A. Robotics
+B. Computer forensics
+C. Simulation
+D. Laptop
 ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Only I, II and IV</b>
-<b>🔎 Statement-wise analysis</b>
-<table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td>Gnassingbé's official title is <b>President of the Council of Ministers</b>, the head of government. <b>Savi de Tové</b> is the President.</td></tr><tr><td><b>II</b></td><td>✅ True</td><td>The dispute dates from <mark>15 May 2026</mark>.</td></tr><tr><td><b>III</b></td><td>❌ False</td><td><b>Taye Atske Selassie</b> is the <b>President</b> of Ethiopia, not the Prime Minister.</td></tr><tr><td><b>IV</b></td><td>✅ True</td><td><b>Sara Zaafarani</b> is the Prime Minister of Tunisia.</td></tr></table>
-<b>📌 Capitals to remember</b>
-<table><tr><th>Country</th><th>Capital</th></tr><tr><td>Togo</td><td>Lomé</td></tr><tr><td>Somalia</td><td>Mogadishu</td></tr><tr><td>Ethiopia</td><td>Addis Ababa</td></tr><tr><td>Tunisia</td><td>Tunis</td></tr></table>
-TAG: Africa, International news/Statement Based
-QUESTION: Who has been serving as the Acting President of Venezuela since January 2026?
-A. María Corina Machado
-B. Delcy Rodríguez
-C. Edmundo González
-D. Nicolás Maduro
-E. Diosdado Cabello
+SOLUTION: <b>✅ Correct answer: A – Robotics</b>
+
+Computer-controlled surgical arms are an application of <b>robotics</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Robot-assisted surgery gives greater precision.</li><li>Computer forensics investigates digital evidence.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: ——— is the science that attempts to produce machines that display the same type of intelligence that humans do.
+A. Nanotechnology
+B. Nanoscience
+C. Simulation
+D. Artificial intelligence (AI)
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Artificial intelligence (AI)</b>
+
+<b>AI</b> aims to give machines human-like intelligence.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples: speech recognition, chatbots, self-driving vehicles.</li><li>Nanotechnology works at the scale of 1 to 100 nanometres.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: ——— are specially designed computers that perform complex calculations extremely rapidly.
+A. Servers
+B. Supercomputers
+C. Laptops
+D. Mainframes
 ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Delcy Rodríguez</b>
-<b>Delcy Rodríguez</b>, then Vice President, took charge as Acting President after US forces captured Nicolás Maduro on <mark>3 January 2026</mark>.
+SOLUTION: <b>✅ Correct answer: B – Supercomputers</b>
+
+<b>Supercomputers</b> are built for very large, complex calculations.
+
 <b>📌 Key pointers</b>
-<ul><li>Capital: <b>Caracas</b>.</li><li>Currency: <b>Bolívar</b>.</li></ul>
-<b>🧠 Why not the other options?</b>
-<ul><li><b>Machado</b> – opposition leader and winner of the <b>2025 Nobel Peace Prize</b>.</li><li><b>González</b> – opposition candidate in the 2024 presidential election.</li><li><b>Maduro</b> – the predecessor.</li><li><b>Cabello</b> – a senior leader of the ruling party.</li></ul>
-TAG: Venezuela, International news/Oneliner
-TEXT: <b>Match the South American countries in Column I with their Presidents in Column II:</b>
-&#8203;
-<b>Column I</b>
-(a) Chile
-(b) Colombia
-(c) Peru
-(d) Bolivia
-&#8203;
-<b>Column II</b>
-(1) Rodrigo Paz
-(2) Keiko Fujimori
-(3) José Antonio Kast
-(4) Abelardo de la Espriella
-QUESTION: Choose the option that gives the correct match.
-A. a-4, b-3, c-2, d-1
-B. a-3, b-4, c-1, d-2
-C. a-2, b-4, c-3, d-1
-D. a-3, b-4, c-2, d-1
-E. a-1, b-2, c-4, d-3
+<ul><li>Uses: weather forecasting, nuclear research, molecular modelling.</li><li>Speed is measured in <b>FLOPS</b>.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is the correct order of the four major functions of a computer?
+A. Process → Output → Input → Storage
+B. Input → Output → Process → Storage
+C. Process → Storage → Input → Output
+D. Input → Process → Output → Storage
 ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – a-3, b-4, c-2, d-1</b>
-<b>🔗 Correct matching</b>
-<table><tr><th>Country</th><th>President</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Chile</b></td><td>José Antonio Kast</td><td>Santiago</td><td>Chilean Peso</td></tr><tr><td><b>Colombia</b></td><td>Abelardo de la Espriella</td><td>Bogotá</td><td>Colombian Peso</td></tr><tr><td><b>Peru</b></td><td>Keiko Fujimori</td><td>Lima</td><td>Sol</td></tr><tr><td><b>Bolivia</b></td><td>Rodrigo Paz</td><td>Sucre (seat of government: La Paz)</td><td>Boliviano</td></tr></table>
-<b>📌 Key pointer:</b> <b>Keiko Fujimori</b> is the daughter of former Peruvian President <b>Alberto Fujimori</b>.
-TAG: South America, International news/Match the Column
-QUESTION: Which of the following pairs is NOT correctly matched?
-A. Costa Rica – President Laura Fernández
-B. Honduras – President Nasry Asfura
-C. Haiti – President Alix Didier Fils-Aimé
-D. Saint Vincent and the Grenadines – Prime Minister Godwin Friday
-E. Suriname – President Jennifer Geerlings-Simons
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Haiti</b>
-Haiti's <b>presidency is vacant</b> and the <b>Council of Ministers</b> is acting. <b>Alix Didier Fils-Aimé</b> is the <b>Prime Minister</b>, not the President.
-<b>📌 The correct pairs</b>
-<table><tr><th>Country</th><th>Leader</th><th>Capital</th></tr><tr><td>Costa Rica</td><td>Laura Fernández</td><td>San José</td></tr><tr><td>Honduras</td><td>Nasry Asfura</td><td>Tegucigalpa</td></tr><tr><td>Saint Vincent and the Grenadines</td><td>Godwin Friday</td><td>Kingstown</td></tr><tr><td>Suriname</td><td>Jennifer Geerlings-Simons</td><td>Paramaribo</td></tr></table>
-<b>⚡ Remember:</b> <mark>Geerlings-Simons is the first woman President of Suriname.</mark>
-TAG: Caribbean and Central America, International news/Oneliner
-QUESTION: Who is the Governor General of Canada?
-A. Mary Simon
-B. Julie Payette
-C. Michaëlle Jean
-D. Chrystia Freeland
-E. Louise Arbour
-ANSWER: E
-SOLUTION: <b>✅ Correct answer: E – Louise Arbour</b>
-<b>Louise Arbour</b> took office in <mark>2026</mark>, succeeding Mary Simon. The Governor General represents the monarch in Canada.
+SOLUTION: <b>✅ Correct answer: D – Input → Process → Output → Storage</b>
+
+Data is first <b>entered</b>, then <b>processed</b>, then shown as <b>output</b> and <b>stored</b>.
+
 <b>📌 Key pointers</b>
-<ul><li>Former judge of the <b>Supreme Court of Canada</b>.</li><li>Former <b>UN High Commissioner for Human Rights</b>.</li><li>Former Chief Prosecutor of the international criminal tribunals for the former Yugoslavia and Rwanda.</li></ul>
-<b>🧠 Why not the other options?</b>
-<ul><li><b>Mary Simon</b> – the predecessor and the first Indigenous Governor General.</li><li><b>Julie Payette</b> and <b>Michaëlle Jean</b> – earlier Governors General.</li><li><b>Chrystia Freeland</b> – former Deputy Prime Minister.</li></ul>
-TAG: Canada, International news/Oneliner
-TEXT: <b>Match the Oceania countries in Column I with their leaders in Column II:</b>
-&#8203;
-<b>Column I</b>
-(a) New Zealand
-(b) Solomon Islands
-(c) Samoa
-(d) Fiji
-&#8203;
-<b>Column II</b>
-(1) Naiqama Lalabalavu
-(2) Matthew Wale
-(3) Christopher Luxon
-(4) Laʻauli Leuatea Schmidt
-QUESTION: Choose the option that gives the correct match.
-A. a-3, b-2, c-4, d-1
-B. a-3, b-4, c-2, d-1
-C. a-2, b-3, c-4, d-1
-D. a-3, b-2, c-1, d-4
-E. a-4, b-2, c-3, d-1
+<ul><li>This is called the <b>IPOS cycle</b>.</li><li>Keyboard is an input device; monitor is an output device.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>IPOS.</mark>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: In an analog computer?
+A. Input is first converted to digital form
+B. Input is never converted to digital form
+C. Output is displayed in digital form
+D. All of the above
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Input is never converted to digital form</b>
+
+An <b>analog computer</b> works directly on continuous physical quantities, so the input is not converted to digital form.
+
+<b>📌 Key pointers</b>
+<ul><li>It measures voltage, temperature, pressure and so on.</li><li>Output is usually shown on dials or graphs.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Analog measures; digital counts.</mark>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: In the latest generation computers, how are the instructions executed?
+A. Parallel only
+B. Sequentially only
+C. Both sequentially and parallel
+D. All of the above
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Both sequentially and parallel</b>
+
+Modern computers execute instructions <b>both sequentially and in parallel</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Multi-core processors allow parallel execution.</li><li>Steps that depend on each other run in sequence.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Who designed the first electronic computer – ENIAC?
+A. Von Neumann
+B. Joseph M. Jacquard
+C. J. Presper Eckert and John W. Mauchly
+D. All of the above
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – J. Presper Eckert and John W. Mauchly</b>
+
+<b>ENIAC</b> was designed by <b>Eckert and Mauchly</b> and completed in 1945.
+
+<b>📌 Key pointers</b>
+<ul><li>ENIAC used vacuum tubes.</li><li>Von Neumann is known for the stored program concept.</li><li>Jacquard invented a punched-card loom.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Modern computers are very reliable but they are not?
+A. Fast
+B. Powerful
+C. Infallible
+D. Cheap
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Infallible</b>
+
+<b>Infallible</b> means incapable of error. Computers can fail because of hardware faults, software bugs or wrong input.
+
+<b>📌 Key pointers</b>
+<ul><li><b>GIGO</b>: Garbage In, Garbage Out.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: IBM launched its first personal computer called IBM-PC in 1981. It had chips from Intel, disk drives from Tandon, operating system from Microsoft, the printer from Epson and the application software from everywhere. Can you name the country which contributed to the video display?
+A. India
+B. China
+C. Germany
+D. Taiwan
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Taiwan</b>
+
+The video display of the IBM PC is credited to <b>Taiwan</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Processor: Intel 8088.</li><li>Operating system: PC DOS from Microsoft.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: What is meant by a dedicated computer?
+A. One which is used by one person only
+B. One which is assigned one and only one task
+C. One which uses one kind of software
+D. One which is meant for application software
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – One which is assigned one and only one task</b>
+
+A <b>dedicated computer</b> is assigned a single task.
+
+<b>📌 Key pointers</b>
+<ul><li>Example: the controller in a washing machine.</li><li>Single user does not mean single task.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: A computer with a CPU speed of around 100 million instructions per second and a word length of around 64 bits is known as
+A. Supercomputer
+B. Microcomputer
+C. Macrocomputer
+D. None of these
 ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – a-3, b-2, c-4, d-1</b>
-<b>🔗 Correct matching</b>
-<table><tr><th>Country</th><th>Leader</th><th>Post</th><th>Capital</th><th>Currency</th></tr><tr><td><b>New Zealand</b></td><td>Christopher Luxon</td><td>Caretaker Prime Minister</td><td>Wellington</td><td>New Zealand Dollar</td></tr><tr><td><b>Solomon Islands</b></td><td>Matthew Wale</td><td>Prime Minister</td><td>Honiara</td><td>Solomon Islands Dollar</td></tr><tr><td><b>Samoa</b></td><td>Laʻauli Leuatea Schmidt</td><td>Prime Minister</td><td>Apia</td><td>Tala</td></tr><tr><td><b>Fiji</b></td><td>Naiqama Lalabalavu</td><td>President</td><td>Suva</td><td>Fijian Dollar</td></tr></table>
-<b>⚡ Memory trick:</b> <mark>Wellington – Honiara – Apia – Suva</mark> follows the order NZ – Solomons – Samoa – Fiji.
-TAG: Oceania, International news/Match the Column
+SOLUTION: <b>✅ Correct answer: A – Supercomputer</b>
+
+In the classical textbook classification, these figures describe a <b>supercomputer</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>100 million instructions per second = 100 MIPS.</li><li>Word length is the number of bits processed at a time.</li><li>Today’s ordinary processors are far faster than this.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: The storage subsystem in a microcomputer consists mainly of ___ or ___ media with varying capacities.
+A. Memory or video
+B. Magnetic or optical
+C. Optical or memory
+D. Video or magnetic
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Magnetic or optical</b>
+
+Microcomputer storage mainly uses <b>magnetic or optical</b> media.
+
+<b>📌 Key pointers</b>
+<ul><li>Magnetic: hard disk, floppy disk, tape.</li><li>Optical: CD, DVD, Blu-ray.</li><li>Modern systems also use flash storage (SSD).</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: A hybrid computer
+A. Resembles a digital computer
+B. Resembles an analog computer
+C. Resembles both a digital and an analog computer
+D. None of these
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Resembles both a digital and an analog computer</b>
+
+A <b>hybrid computer</b> combines analog and digital features.
+
+<b>📌 Key pointers</b>
+<ul><li>The analog part measures; the digital part calculates and stores.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Hybrid = Analog + Digital.</mark>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: The personal computer industry was started by
+A. IBM
+B. Apple
+C. Compaq
+D. HCL
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – IBM</b>
+
+The exam answer is <b>IBM</b>, whose 1981 IBM PC set the industry standard.
+
+<b>📌 Key pointers</b>
+<ul><li>Apple sold personal computers before 1981, such as the Apple II (1977).</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: In the IBM PC-AT, what do the letters AT stand for?
+A. Additional Terminals
+B. Advanced Technology
+C. Applied Technology
+D. Advanced Terminology
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Advanced Technology</b>
+
+<b>PC/AT</b> means <b>Personal Computer / Advanced Technology</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Launched by IBM in <b>1984</b>.</li><li>It used the Intel 80286 processor.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Which “was” the most popular first generation computer?
+A. IBM 1650
+B. IBM 360
+C. IBM 1130
+D. IBM 650
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – IBM 650</b>
+
+The <b>IBM 650</b> was the most widely used first generation computer.
+
+<b>📌 Key pointers</b>
+<ul><li>It was announced in 1953 and used a magnetic drum memory.</li><li>IBM 360 belongs to the third generation.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: One millisecond is
+A. 10 seconds
+B. 100 seconds
+C. 1000 seconds
+D. 1/1000 seconds
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – 1/1000 seconds</b>
+
+<b>Milli</b> means one-thousandth.
+
+<b>📌 Key pointers</b>
+<ul><li>Microsecond = 10<sup>-6</sup> s.</li><li>Nanosecond = 10<sup>-9</sup> s.</li><li>Picosecond = 10<sup>-12</sup> s.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Milli → Micro → Nano → Pico.</mark>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Number cruncher is the informal name for
+A. Minicomputer
+B. Supercomputer
+C. Microcomputer
+D. Mainframe computer
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Supercomputer</b>
+
+A <b>supercomputer</b> is called a number cruncher because it performs huge numerical calculations.
+
+<b>📌 Key pointers</b>
+<ul><li>Its performance is measured in FLOPS.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: Which company is the biggest player in the microprocessor industry?
+A. Motorola
+B. IBM
+C. Intel
+D. AMD
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Intel</b>
+
+The exam answer is <b>Intel</b>, the long-time leader in PC microprocessors.
+
+<b>📌 Key pointers</b>
+<ul><li>Intel made the first commercial microprocessor, the <b>4004</b> (1971).</li><li>AMD is its main competitor in PC processors.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Symbolic logic was discovered by
+A. George Boole
+B. Herman Hollerith
+C. Von Neumann
+D. Basic Pascal
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – George Boole</b>
+
+<b>George Boole</b> developed the algebra of logic, now called <b>Boolean algebra</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It is the basis of digital circuits.</li><li>Hollerith developed punched-card tabulation.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Palmtop computer is also known as
+A. Personal computer
+B. Notebook computer
+C. Tablet PC
+D. Handheld computer
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Handheld computer</b>
+
+A <b>palmtop</b> fits in the palm, so it is also called a <b>handheld computer</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>A PDA is a common example.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: A central computer that holds collections of data and programs for many PCs, workstations and other computers is a
+A. Supercomputer
+B. Minicomputer
+C. Laptop
+D. Server
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Server</b>
+
+A <b>server</b> stores data and programs and provides them to client computers.
+
+<b>📌 Key pointers</b>
+<ul><li>This arrangement is the <b>client–server model</b>.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which computer is used for Computer Aided Design (CAD) calculations?
+A. Minicomputer
+B. Mainframe computer
+C. Supercomputer
+D. Microcomputer
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Minicomputer</b>
+
+The traditional textbook answer is the <b>minicomputer</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>CAD = Computer Aided Design.</li><li>Today CAD is commonly done on powerful workstations and PCs.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is generally costlier? [SBI Clerk 2012, IBPS Clerk 2015]
+A. Server
+B. Notebook computer
+C. Personal computer
+D. Mainframe
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Mainframe</b>
+
+A <b>mainframe</b> is a large system and generally costs far more than a server, notebook or PC.
+
+<b>📌 Key pointers</b>
+<ul><li>Mainframes serve thousands of users at once.</li><li>Banks use them for bulk transaction processing.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: The user generally applies ……… to access a mainframe or supercomputer.
+A. Terminal
+B. Node
+C. Desktop
+D. Handheld
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Terminal</b>
+
+Users reach a mainframe or supercomputer through a <b>terminal</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>A dumb terminal has a keyboard and screen but little processing power of its own.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: These are specially designed computers that perform complex calculations extremely rapidly.
+A. Servers
+B. Supercomputers
+C. Laptops
+D. Mainframes
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Supercomputers</b>
+
+<b>Supercomputers</b> are designed for very fast, complex calculation.
+
+<b>📌 Key pointers</b>
+<ul><li>Mainframes focus on handling many users and transactions.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: A ____ is a large and expensive computer capable of performing scientific and business applications.
+A. Supercomputer
+B. Mainframe computer
+C. Minicomputer
+D. Handheld computer
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Mainframe computer</b>
+
+A <b>mainframe</b> is a large, costly computer used for both business and scientific work.
+
+<b>📌 Key pointers</b>
+<ul><li>It supports many users at the same time.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Many users = Mainframe; heavy maths = Supercomputer.</mark>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: The first supercomputer developed in India is
+A. PARAM
+B. CRAY-1
+C. PARAM ISHAN
+D. EPRAM
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – PARAM</b>
+
+<b>PARAM 8000</b> (1991) is regarded as India’s first indigenous supercomputer.
+
+<b>📌 Key pointers</b>
+<ul><li>Developed by <b>C-DAC</b>, Pune.</li><li><b>Vijay Bhatkar</b> led the project.</li><li>CRAY-1 was American.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: At its launch in January 2018, Pratyush was the ___ fastest supercomputer in the world among those dedicated to weather and climate research.
+A. First
+B. Second
+C. Third
+D. Fourth
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Fourth</b>
+
+<b>Pratyush</b> ranked <b>fourth</b> in the weather and climate category at launch.
+
+<b>📌 Key pointers</b>
+<ul><li>It is installed at <b>IITM, Pune</b>.</li><li>This ranking is historical, not current.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: The Pratyush supercomputer is dedicated to
+A. Multimedia
+B. Weather forecasting
+C. Recreation
+D. Military personnel
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Weather forecasting</b>
+
+<b>Pratyush</b> is used for <b>weather and climate forecasting</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It comes under the Ministry of Earth Sciences.</li><li>Its companion system <b>Mihir</b> is at NCMRWF, Noida.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is India’s first multi-petaflops (PF) supercomputer?
+A. PARAM
+B. Pratyush
+C. PARAM Ishan
+D. Tianhe-2
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Pratyush</b>
+
+<b>Pratyush</b> is cited as India’s first multi-petaflops supercomputer.
+
+<b>📌 Key pointers</b>
+<ul><li>1 petaflop = 10<sup>15</sup> floating point operations per second.</li><li>Tianhe-2 is a Chinese system.</li></ul>
+TAG: Supercomputers, Computer Awareness/Oneliner
+
+QUESTION: An analog computer works on the supply of
+A. Continuous electrical pulses
+B. Electrical pulses but not continuous
+C. Magnetic strength
+D. Physical strength
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Continuous electrical pulses</b>
+
+<b>Analog computers</b> work on <b>continuous</b> signals.
+
+<b>📌 Key pointers</b>
+<ul><li>Digital computers use discrete signals.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: A seismograph is an example of
+A. Analog computer
+B. Digital computer
+C. Hybrid computer
+D. All of these
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Analog computer</b>
+
+The classic seismograph records ground motion continuously, so it is taken as an <b>analog</b> device.
+
+<b>📌 Key pointers</b>
+<ul><li>It records earthquake waves.</li><li>Other analog examples: speedometer, mercury thermometer.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: These computers work by calculating binary digits.
+A. Hybrid
+B. Digital
+C. Analog
+D. General purpose
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Digital</b>
+
+<b>Digital computers</b> process data as binary digits, 0 and 1.
+
+<b>📌 Key pointers</b>
+<ul><li>Bit is short for binary digit.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Choose the odd one out. [IBPS Clerk 2011]
+A. Microcomputer
+B. Minicomputer
+C. Supercomputer
+D. Digital computer
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Digital computer</b>
+
+The first three are classified by <b>size and capacity</b>; a digital computer is classified by <b>how it handles data</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>By size: micro, mini, mainframe, super.</li><li>By data: analog, digital, hybrid.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: A hybrid computer is the one having the combined properties of [SBI Clerk 2013]
+A. Super and microcomputers
+B. Mini and microcomputers
+C. Analog and digital computers
+D. Super and mini computers
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Analog and digital computers</b>
+
+A <b>hybrid computer</b> combines <b>analog and digital</b> computers.
+
+<b>📌 Key pointers</b>
+<ul><li>Example use: monitoring patients in hospitals.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Hybrid = Analog + Digital.</mark>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which type of computer is used in hospitals for ECG and dialysis?
+A. Digital
+B. Hybrid
+C. Analog
+D. Microcomputer
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Hybrid</b>
+
+Medical equipment such as <b>ECG and dialysis</b> machines is the textbook example of <b>hybrid</b> computing.
+
+<b>📌 Key pointers</b>
+<ul><li>Body signals are analog.</li><li>They are converted to digital form for processing and display.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: General purpose computers are used for
+A. Creating a small database
+B. Performing calculations
+C. Accounting
+D. All of the above
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – All of the above</b>
+
+A <b>general purpose computer</b> can do many different tasks by running different programs.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples: desktops and laptops.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which is not an example of a special purpose computer?
+A. Automatic aircraft landing
+B. Word processor
+C. Multimedia computer
+D. All of the above
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Word processor</b>
+
+The exam answer is <b>word processor</b>, a routine task done on general purpose computers.
+
+<b>📌 Key pointers</b>
+<ul><li>Aircraft landing needs a task-specific computer.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is a small microprocessor based computer designed to be used by one person at a time? [SBI Clerk 2014]
+A. Netbook
+B. Supercomputer
+C. All-in-one
+D. Personal Computer
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Personal Computer</b>
+
+A <b>Personal Computer</b> is a microprocessor-based computer for one user at a time.
+
+<b>📌 Key pointers</b>
+<ul><li>Netbooks and all-in-ones are particular forms of PC.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Desktop and personal computers are also known as [SBI Clerk 2012]
+A. Supercomputers
+B. Servers
+C. Mainframes
+D. Microcomputers
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Microcomputers</b>
+
+PCs use a <b>microprocessor</b>, so they are called <b>microcomputers</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Desktops, laptops and tablets are microcomputers.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following uses a handheld operating system? [SBI PO 2013]
+A. A supercomputer
+B. A personal computer
+C. A laptop
+D. A PDA
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – A PDA</b>
+
+A <b>PDA (Personal Digital Assistant)</b> is a handheld device with a handheld operating system.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples of such systems: Palm OS, Windows CE.</li></ul>
+TAG: Types of Computers, Computer Awareness/Oneliner
+
+QUESTION: PCs are considered fourth-generation and contain [SBI PO 2014]
+A. Information
+B. Data
+C. Vacuum tubes
+D. Microprocessors
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Microprocessors</b>
+
+Fourth generation computers are built around <b>microprocessors</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>They use VLSI technology.</li><li>A microprocessor puts the CPU on one chip.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>1 Tube · 2 Transistor · 3 IC · 4 Microprocessor · 5 AI.</mark>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which of the following options correctly expresses the meaning of the term ‘PCs’? [IBPS PO 2012]
+A. Independent computers for all working staff
+B. Personal computers widely available to individual workers with which they can access information from larger systems and increase their personal productivity
+C. Packed computer system formed by joining together various computer terminals
+D. Computer manufactured by the Pentium Company
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Personal computers widely available to individual workers with which they can access information from larger systems and increase their personal productivity</b>
+
+<b>PCs</b> are personal computers used by individuals to work and to access larger systems.
+
+<b>📌 Key pointers</b>
+<ul><li>PC = Personal Computer.</li><li>Pentium is an Intel processor brand, not a company.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: A complete electronic circuit with transistors and other electronic components on a small silicon chip is called a(n) [RBI Grade B 2012]
+A. Workstation
+B. CPU
+C. Magnetic disc
+D. Integrated circuit
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Integrated circuit</b>
+
+An <b>integrated circuit (IC)</b> packs many components onto one silicon chip.
+
+<b>📌 Key pointers</b>
+<ul><li>Developed by <b>Jack Kilby</b> and <b>Robert Noyce</b> (1958–59).</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Integrated Circuits (ICs or chips) used in computers are made with [IBPS Clerk 2014]
+A. Copper
+B. Aluminium
+C. Gold
+D. Silicon
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Silicon</b>
+
+Chips are made mainly of <b>silicon</b>, a semiconductor.
+
+<b>📌 Key pointers</b>
+<ul><li>Copper, aluminium and gold are used for connections.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Name the first general purpose electronic computer. [IBPS PO 2012]
+A. ADVAC
+B. ADSAC
+C. ENIAC
+D. EDVAC
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – ENIAC</b>
+
+<b>ENIAC</b> was the first general purpose electronic computer.
+
+<b>📌 Key pointers</b>
+<ul><li>ENIAC = Electronic Numerical Integrator and Computer.</li><li>EDVAC came later and used the stored program design.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: The third generation computers were made with [SBI PO 2014]
+A. Bio chips
+B. Transistors
+C. Integrated circuits
+D. Vacuum tubes
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Integrated circuits</b>
+
+Third generation computers used <b>integrated circuits</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Period: about 1964–1971.</li><li>Example: IBM 360.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Chip is a common nickname for a(n) [IBPS Clerk 2014, 15]
+A. Transistor
+B. Resistor
+C. Integrated circuit
+D. Semiconductor
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Integrated circuit</b>
+
+An <b>integrated circuit</b> is commonly called a <b>chip</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Silicon is the semiconductor it is made from.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Integrated chips or ICs started to be used from which generation of computers? [IBPS PO 2016]
+A. 1st Generation
+B. 2nd Generation
+C. 3rd Generation
+D. 4th Generation
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – 3rd Generation</b>
+
+ICs arrived with the <b>third generation</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>They made computers smaller, faster and cheaper.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Time sharing became possible in ……… generation of computers. [SBI PO 2011]
+A. First
+B. Second
+C. Third
+D. Fourth
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Third</b>
+
+<b>Time sharing</b> became practical and widespread with <b>third generation</b> computers.
+
+<b>📌 Key pointers</b>
+<ul><li>Many users share one computer at the same time.</li><li>Early experiments began on second generation machines.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: The speed of first generation computers was in [IBPS Clerk 2012]
+A. Nanoseconds
+B. Milliseconds
+C. Nano-milliseconds
+D. Microseconds
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Milliseconds</b>
+
+First generation speed is measured in <b>milliseconds</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Second: microseconds.</li><li>Third: nanoseconds.</li><li>Fourth: picoseconds.</li></ul>
+
+<b>⚡ Memory trick:</b> <mark>Milli → Micro → Nano → Pico.</mark>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: The Analytical Engine used ……… as a memory unit. [RBI Grade B 2012]
+A. RAM
+B. Floppies
+C. Cards
+D. Counter wheels
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Counter wheels</b>
+
+Its memory, called the <b>Store</b>, held numbers on <b>counter wheels</b>.
+
+<b>📌 Key pointers</b>
+<ul><li><b>Charles Babbage</b> designed it in the 1830s.</li><li>Punched cards were used to feed instructions and data.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: First generation computers used ……… languages. [SBI Clerk 2012]
+A. Machine
+B. Assembly
+C. Both A and B
+D. High level
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Machine</b>
+
+First generation computers used <b>machine language</b> (0s and 1s).
+
+<b>📌 Key pointers</b>
+<ul><li>Assembly language became common in the second generation.</li><li>High level languages spread from the second generation onwards.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: A computer cannot perform which of the following functions? [IBPS Clerk 2015]
+A. Addition
+B. Subtraction
+C. Bake a cake
+D. Division
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Bake a cake</b>
+
+A computer processes data; it cannot physically <b>bake a cake</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>The ALU performs arithmetic and logical operations.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Part number, description and number of parts ordered are examples of [IBPS Clerk 2013]
+A. Control
+B. Output
+C. Processing
+D. Feedback
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Processing</b>
+
+The source key marks these as <b>processing</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Such details are normally treated as input data, but Input is not among the options.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner

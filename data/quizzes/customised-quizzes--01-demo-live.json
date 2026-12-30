@@ -1,107 +1,443 @@
 {
- "id": "customised-quizzes--01-demo-live",
- "title": "Demo Mock Test 1 (Live)",
+ "id": "customised-quizzes--02-global-leadership-live",
+ "title": "Global Leadership Mock Test 1 (Live)",
  "questions": [
   {
-   "month": 11,
-   "main": "A",
-   "sub": "Digital Banking & Payments",
-   "minor": "UPI",
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Israel",
    "cats": [
     {
-     "main": "A",
-     "sub": "Digital Banking & Payments",
-     "minor": "UPI"
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Israel"
     },
     {
-     "main": "A",
+     "main": "C",
      "sub": "General",
-     "minor": "Banking news"
+     "minor": "International news"
     }
    ],
    "types": [
     "Oneliner"
    ],
-   "tag": "UPI, Banking news/Oneliner",
-   "question": "The Unified Payments Interface (UPI), which allows instant 24x7 bank-to-bank money transfer through a single mobile app, was developed by which organisation?",
+   "tag": "Israel, International news/Oneliner",
+   "question": "Who was sworn in as the Prime Minister of Israel on 10 December 2026, succeeding Benjamin Netanyahu?",
    "options": {
-    "A": "Reserve Bank of India (RBI)",
-    "B": "National Payments Corporation of India (NPCI)",
-    "C": "Securities and Exchange Board of India (SEBI)",
-    "D": "National Bank for Agriculture and Rural Development (NABARD)",
-    "E": "Indian Banks' Association (IBA)"
+    "A": "Naftali Bennett",
+    "B": "Yair Lapid",
+    "C": "Gadi Eisenkot",
+    "D": "Benny Gantz",
+    "E": "Avigdor Lieberman"
    },
-   "answer": "B",
-   "solution": "<p><b>✅ Correct answer: B – National Payments Corporation of India (NPCI)</b></p><p>UPI is a real-time payment system built and operated by <b>NPCI</b>. Users send or receive money instantly, <mark>24x7 – even on bank holidays</mark>, using a <b>Virtual Payment Address (VPA)</b> such as <i>name@bank</i>, without sharing bank account details. Every payment is approved with a secret <b>UPI PIN</b>.</p><p><b>📌 Key pointers</b><br><ul><li><b>NPCI</b> is the umbrella organisation for retail payments in India – set up in <u>2008</u> by the <b>RBI</b> with the support of the <b>Indian Banks' Association (IBA)</b>.</li><li>It is a <b>not-for-profit company</b> (Section 8, Companies Act 2013) with its headquarters in <b>Mumbai</b>.</li><li>UPI was launched in <mark>2016</mark>; the <b>BHIM</b> app (NPCI's own UPI app) followed in December 2016.</li><li><b>UPI 123PAY</b> lets feature-phone users make UPI payments without internet.</li></ul></p><p><b>🧠 Why not the other options?</b><br><ul><li><b>RBI</b> – the <i>regulator</i> of payment systems (Payment and Settlement Systems Act, 2007). It promoted NPCI but did not build UPI itself.</li><li><b>SEBI</b> – regulates the securities (share) market, not payments.</li><li><b>NABARD</b> – apex development bank for agriculture and rural development.</li><li><b>IBA</b> – an association of banks; it supported the creation of NPCI but does not run UPI.</li></ul></p><p><b>📊 NPCI products at a glance</b><br><table><tr><th>Product</th><th>Full form</th><th>What it does</th></tr><tr><td><b>UPI</b></td><td>Unified Payments Interface</td><td>Instant bank-to-bank transfer using a VPA, 24x7</td></tr><tr><td><b>IMPS</b></td><td>Immediate Payment Service</td><td>Instant inter-bank transfer, 24x7</td></tr><tr><td><b>RuPay</b></td><td>Rupee + Payment</td><td>India's own domestic card network (alternative to Visa / Mastercard)</td></tr><tr><td><b>NACH</b></td><td>National Automated Clearing House</td><td>Bulk and recurring payments – salaries, EMIs, subsidies</td></tr><tr><td><b>BBPS</b></td><td>Bharat Bill Payment System</td><td>One platform to pay electricity, water, DTH and other bills</td></tr><tr><td><b>AePS</b></td><td>Aadhaar Enabled Payment System</td><td>Basic banking using Aadhaar + fingerprint</td></tr><tr><td><b>NETC FASTag</b></td><td>National Electronic Toll Collection</td><td>Automatic toll payment on highways</td></tr></table></p><p><b>⚡ Quick memory trick:</b> <mark>RBI = Regulator, NPCI = Operator.</mark> If a question asks who runs or developed UPI, RuPay, IMPS or BBPS, the answer is <b>NPCI</b>.</p>",
-   "id": "f8e81ff47a"
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Gadi Eisenkot</b></p><p><b>Gadi Eisenkot</b> was sworn in as Prime Minister of Israel on <mark>10 December 2026</mark>, succeeding <b>Benjamin Netanyahu</b>.</p><p><b>📌 Key pointers</b><br><ul><li>He is a former <b>Chief of General Staff</b> of the Israel Defense Forces (<u>2015–2019</u>).</li><li>He founded the <b>Yashar</b> party in 2025.</li><li>Israel's parliament is the <b>Knesset</b>, which has <b>120 seats</b>.</li><li>Currency: <b>New Israeli Shekel</b>.</li></ul></p><p><b>🧠 Why not the other options?</b><br><ul><li><b>Naftali Bennett</b> – Prime Minister in 2021–2022.</li><li><b>Yair Lapid</b> – Prime Minister in 2022.</li><li><b>Benny Gantz</b> – former Defence Minister.</li><li><b>Avigdor Lieberman</b> – leader of Yisrael Beiteinu and former Defence Minister.</li></ul></p>",
+   "id": "3a7f1c9e2b"
   },
   {
-   "month": 11,
-   "main": "A",
-   "sub": "Banking Structure",
-   "minor": "Regional Rural Banks",
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "World leaders",
    "cats": [
     {
-     "main": "A",
-     "sub": "Banking Structure",
-     "minor": "Regional Rural Banks"
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "World leaders"
     },
     {
-     "main": "A",
+     "main": "C",
      "sub": "General",
-     "minor": "Banking news"
-    }
-   ],
-   "types": [
-    "Statement Based"
-   ],
-   "tag": "Regional Rural Banks, Banking news/Statement Based",
-   "passage": "<p><b>Consider the following statements about Regional Rural Banks (RRBs) in India:</b></p><p>I. RRBs were established under the Regional Rural Banks Act, 1976.<br>II. The ownership of an RRB is shared among the Central Government, the State Government and the Sponsor Bank in the ratio 50 : 15 : 35.<br>III. The setting up of RRBs was recommended by the Narasimham Working Group (1975).<br>IV. RRBs are regulated and supervised by SEBI.</p>",
-   "question": "Which of the statements given above are correct?",
-   "options": {
-    "A": "Only I and II",
-    "B": "Only I, II and III",
-    "C": "Only II, III and IV",
-    "D": "All of I, II, III and IV",
-    "E": "Only I and IV"
-   },
-   "answer": "B",
-   "solution": "<p><b>✅ Correct answer: B – Only I, II and III</b></p><p><b>🔎 Statement-wise analysis</b><br><table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td>RRBs were set up under the <b>Regional Rural Banks Act, 1976</b> (the first five began on <b>2 October 1975</b> through an Ordinance).</td></tr><tr><td><b>II</b></td><td>✅ True</td><td>Ownership is <b>Central Government 50% : State Government 15% : Sponsor Bank 35%</b>.</td></tr><tr><td><b>III</b></td><td>✅ True</td><td>The <b>Narasimham Working Group (1975)</b> recommended creating RRBs.</td></tr><tr><td><b>IV</b></td><td>❌ False</td><td>RRBs are <b>regulated by the RBI</b> and <b>supervised by NABARD</b>. SEBI regulates the securities market, not banks.</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>Objective:</b> credit and banking services for <u>small and marginal farmers, agricultural labourers, artisans and small entrepreneurs</u> in rural areas.</li><li><b>Idea:</b> combine the <i>local feel</i> of cooperative banks with the <i>professionalism</i> of commercial banks.</li><li>The <b>first RRB</b> was <b>Prathama Bank</b> (Moradabad, Uttar Pradesh), sponsored by Syndicate Bank – <mark>2 October 1975</mark>.</li><li>RRBs have been merged (amalgamated) over the years – from about <b>196 in 2005</b> to far fewer today under the <i>\"One State – One RRB\"</i> approach. Check the latest count in current affairs.</li></ul></p><p><b>📊 Ownership of an RRB</b><br><table><tr><th>Owner</th><th>Share</th></tr><tr><td>Central Government</td><td><b>50%</b></td></tr><tr><td>State Government</td><td><b>15%</b></td></tr><tr><td>Sponsor Bank (a commercial bank)</td><td><b>35%</b></td></tr></table></p><p><b>⚠️ Don't get confused!</b> The <i>Narasimham Working Group (1975)</i> is about <b>RRBs</b>. The <i>Narasimham Committees (1991 and 1998)</i> are about <b>banking-sector reforms</b>. The chairman, <b>M. Narasimham</b>, was the same person, but the subjects are different.</p><p><b>⚡ Memory trick:</b> <mark>50 – 15 – 35 = Centre – State – Sponsor bank.</mark> Regulator = <b>RBI</b>, Supervisor = <b>NABARD</b>.</p>",
-   "id": "b6c404ce80"
-  },
-  {
-   "month": 11,
-   "main": "A",
-   "sub": "General",
-   "minor": "Banking news",
-   "cats": [
-    {
-     "main": "A",
-     "sub": "General",
-     "minor": "Banking news"
-    },
-    {
-     "main": "B",
-     "sub": "General",
-     "minor": "National news"
+     "minor": "International news"
     }
    ],
    "types": [
     "Match the Column"
    ],
-   "tag": "Banking news, National news/Match the Column",
-   "passage": "<p><b>Match the financial institutions in Column I with the location of their headquarters in Column II:</b></p><p><b>Column I</b><br>(a) NABARD<br>(b) SIDBI<br>(c) NHB<br>(d) IRDAI</p><p><b>Column II</b><br>(1) Hyderabad<br>(2) Lucknow<br>(3) New Delhi<br>(4) Mumbai</p>",
+   "tag": "World leaders, International news/Match the Column",
+   "passage": "<p><b>Match the countries in Column I with their leaders in Column II:</b></p><p><b>Column I</b><br>(a) Bangladesh<br>(b) Nepal<br>(c) Japan<br>(d) Syria</p><p><b>Column II</b><br>(1) Sanae Takaichi<br>(2) Ahmed al-Sharaa<br>(3) Balen Shah<br>(4) Tarique Rahman</p>",
    "question": "Choose the option that gives the correct match.",
    "options": {
-    "A": "a-4, b-2, c-3, d-1",
-    "B": "a-4, b-3, c-2, d-1",
-    "C": "a-1, b-2, c-3, d-4",
-    "D": "a-2, b-4, c-1, d-3",
-    "E": "a-3, b-2, c-4, d-1"
+    "A": "a-3, b-4, c-1, d-2",
+    "B": "a-4, b-3, c-1, d-2",
+    "C": "a-4, b-3, c-2, d-1",
+    "D": "a-2, b-1, c-3, d-4",
+    "E": "a-3, b-4, c-2, d-1"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – a-4, b-3, c-1, d-2</b></p><p><b>🔗 Correct matching</b><br><table><tr><th>Country</th><th>Leader</th><th>Post</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Bangladesh</b></td><td>Tarique Rahman</td><td>Prime Minister</td><td>Dhaka</td><td>Taka</td></tr><tr><td><b>Nepal</b></td><td>Balen Shah</td><td>Prime Minister</td><td>Kathmandu</td><td>Nepalese Rupee</td></tr><tr><td><b>Japan</b></td><td>Sanae Takaichi</td><td>Prime Minister</td><td>Tokyo</td><td>Yen</td></tr><tr><td><b>Syria</b></td><td>Ahmed al-Sharaa</td><td>President</td><td>Damascus</td><td>Syrian Pound</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>Tarique Rahman</b> leads the Bangladesh Nationalist Party (BNP).</li><li><b>Balen Shah</b> was earlier the Mayor of Kathmandu.</li><li><b>Sanae Takaichi</b> is the <mark>first woman Prime Minister of Japan</mark>.</li><li><b>Ahmed al-Sharaa</b> came to power after the fall of Bashar al-Assad in December 2024.</li></ul></p>",
+   "id": "8d4e62a1f7"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "World leaders",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "World leaders"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Statement Based"
+   ],
+   "tag": "World leaders, International news/Statement Based",
+   "passage": "<p><b>Consider the following statements:</b></p><p>I. Mojtaba Khamenei is the Supreme Leader of Iran.<br>II. Ali al-Zaidi is the President of Iraq, while Nizar Amidi is its Prime Minister.<br>III. Nyam-Osoryn Uchral is the Prime Minister of Mongolia.<br>IV. Sandagiin Byambatsogt is the Acting President of Mongolia.</p>",
+   "question": "Which of the statements given above are correct?",
+   "options": {
+    "A": "Only I and III",
+    "B": "Only I, II and III",
+    "C": "Only II and IV",
+    "D": "Only I, III and IV",
+    "E": "All of I, II, III and IV"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Only I, III and IV</b></p><p><b>🔎 Statement-wise analysis</b><br><table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td><b>Mojtaba Khamenei</b> succeeded his father, Ali Khamenei, in 2026.</td></tr><tr><td><b>II</b></td><td>❌ False</td><td>The posts are swapped. <b>Ali al-Zaidi</b> is the Prime Minister and <b>Nizar Amidi</b> is the President.</td></tr><tr><td><b>III</b></td><td>✅ True</td><td><b>Uchral</b> is the Prime Minister of Mongolia.</td></tr><tr><td><b>IV</b></td><td>✅ True</td><td><b>Byambatsogt</b> is the Acting President.</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>Iran:</b> capital Tehran, currency Rial.</li><li><b>Iraq:</b> capital Baghdad, currency Iraqi Dinar.</li><li><b>Mongolia:</b> capital Ulaanbaatar, currency Tugrik, parliament <b>State Great Khural</b>.</li></ul></p>",
+   "id": "c15b9e0d43"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "United Kingdom",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "United Kingdom"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "United Kingdom, International news/Oneliner",
+   "question": "Who is the Prime Minister of the United Kingdom?",
+   "options": {
+    "A": "Keir Starmer",
+    "B": "Wes Streeting",
+    "C": "Angela Rayner",
+    "D": "Andy Burnham",
+    "E": "Kemi Badenoch"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Andy Burnham</b></p><p><b>Andy Burnham</b> of the <b>Labour Party</b> became Prime Minister in <mark>2026</mark>, succeeding Keir Starmer.</p><p><b>📌 Key pointers</b><br><ul><li>He was earlier the <b>Mayor of Greater Manchester</b>.</li><li>The PM's official residence is <b>10 Downing Street</b>.</li><li>The head of state is <b>King Charles III</b>.</li></ul></p><p><b>🧠 Why not the other options?</b><br><ul><li><b>Keir Starmer</b> – the predecessor.</li><li><b>Wes Streeting</b> – former Health Secretary.</li><li><b>Angela Rayner</b> – former Deputy Prime Minister.</li><li><b>Kemi Badenoch</b> – leader of the Conservative Party.</li></ul></p>",
+   "id": "6f2a8d7e19"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Europe",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Europe"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Match the Column"
+   ],
+   "tag": "Europe, International news/Match the Column",
+   "passage": "<p><b>Match the countries in Column I with their Prime Ministers in Column II:</b></p><p><b>Column I</b><br>(a) Hungary<br>(b) Netherlands<br>(c) Slovenia<br>(d) Romania</p><p><b>Column II</b><br>(1) Rob Jetten<br>(2) Luca Niculescu<br>(3) Péter Magyar<br>(4) Janez Janša</p>",
+   "question": "Choose the option that gives the correct match.",
+   "options": {
+    "A": "a-3, b-1, c-4, d-2",
+    "B": "a-1, b-3, c-4, d-2",
+    "C": "a-3, b-1, c-2, d-4",
+    "D": "a-4, b-1, c-3, d-2",
+    "E": "a-2, b-4, c-1, d-3"
    },
    "answer": "A",
-   "solution": "<p><b>✅ Correct answer: A – a-4, b-2, c-3, d-1</b></p><p><b>🔗 Correct matching</b><br><table><tr><th>Institution</th><th>Match</th><th>HQ</th><th>Role</th></tr><tr><td><b>NABARD</b></td><td>a – 4</td><td>Mumbai</td><td>Apex development bank for agriculture and rural development; supervises RRBs and cooperative banks</td></tr><tr><td><b>SIDBI</b></td><td>b – 2</td><td>Lucknow</td><td>Principal financial institution for the MSME sector</td></tr><tr><td><b>NHB</b></td><td>c – 3</td><td>New Delhi</td><td>Apex institution for housing finance (refinance and promotion)</td></tr><tr><td><b>IRDAI</b></td><td>d – 1</td><td>Hyderabad</td><td>Regulator of the insurance sector</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>NABARD</b> was set up on <mark>12 July 1982</mark> on the recommendation of the <b>B. Sivaraman Committee (CRAFICARD, 1979)</b>.</li><li><b>SIDBI</b> was set up under the <b>SIDBI Act, 1989</b> and started operations in <u>April 1990</u>.</li><li><b>NHB</b> was set up under the <b>National Housing Bank Act, 1987</b>. Since <b>August 2019</b> the <b>RBI</b> regulates Housing Finance Companies; NHB continues as a refinancing and promotional institution.</li><li><b>IRDAI</b> was created under the <b>IRDA Act, 1999</b>; its headquarters moved from Delhi to <b>Hyderabad</b> in 2001.</li></ul></p><p><b>⚠️ Common traps</b><br><ul><li><b>NABARD</b> is in <b>Mumbai</b>, not New Delhi.</li><li><b>SIDBI</b> is in <b>Lucknow</b>, not Mumbai.</li><li><b>IRDAI</b> is in <b>Hyderabad</b>, not Delhi or Mumbai.</li></ul></p><p><b>📍 More headquarters to remember</b><br><table><tr><th>Institution</th><th>Headquarters</th></tr><tr><td>RBI, SEBI, EXIM Bank, SBI</td><td>Mumbai</td></tr><tr><td>PFRDA, NHB</td><td>New Delhi</td></tr><tr><td>SIDBI</td><td>Lucknow</td></tr><tr><td>IRDAI</td><td>Hyderabad</td></tr></table></p><p><b>⚡ Memory trick:</b> <mark>Insurance → Hyderabad · Small industries → Lucknow · Housing → Delhi · Agriculture and rural → Mumbai.</mark></p>",
-   "id": "9838ebaffe"
+   "solution": "<p><b>✅ Correct answer: A – a-3, b-1, c-4, d-2</b></p><p><b>🔗 Correct matching</b><br><table><tr><th>Country</th><th>Prime Minister</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Hungary</b></td><td>Péter Magyar</td><td>Budapest</td><td>Forint</td></tr><tr><td><b>Netherlands</b></td><td>Rob Jetten</td><td>Amsterdam</td><td>Euro</td></tr><tr><td><b>Slovenia</b></td><td>Janez Janša</td><td>Ljubljana</td><td>Euro</td></tr><tr><td><b>Romania</b></td><td>Luca Niculescu</td><td>Bucharest</td><td>Leu</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>Péter Magyar</b> of the <b>Tisza Party</b> ended Viktor Orbán's <u>16-year</u> run in power.</li><li><b>Rob Jetten</b> leads the <b>D66</b> party.</li><li><b>Janez Janša</b> had already served as Prime Minister in earlier terms.</li></ul></p>",
+   "id": "e93c4b5a28"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Europe",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Europe"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Statement Based"
+   ],
+   "tag": "Europe, International news/Statement Based",
+   "passage": "<p><b>Consider the following statements about European leaders:</b></p><p>I. António José Seguro is the President of Portugal.<br>II. Konstantinos Tasoulas is the President of Greece.<br>III. Ülle Madise is the President of Estonia.<br>IV. Iliana Iotova is the Prime Minister of Bulgaria.</p>",
+   "question": "Which of the statements given above are correct?",
+   "options": {
+    "A": "Only I and II",
+    "B": "Only II and IV",
+    "C": "Only I, II and III",
+    "D": "Only I, III and IV",
+    "E": "All of I, II, III and IV"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Only I, II and III</b></p><p><b>🔎 Statement-wise analysis</b><br><table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td><b>Seguro</b> is the President of Portugal (capital: Lisbon).</td></tr><tr><td><b>II</b></td><td>✅ True</td><td><b>Tasoulas</b> is the President of Greece (capital: Athens).</td></tr><tr><td><b>III</b></td><td>✅ True</td><td><b>Ülle Madise</b> is the President of Estonia (capital: Tallinn).</td></tr><tr><td><b>IV</b></td><td>❌ False</td><td><b>Iotova</b> is the <b>President</b> of Bulgaria. The Prime Minister is <b>Rumen Radev</b>.</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>Rumen Radev</b> was Bulgaria's President before moving to the post of Prime Minister.</li><li><b>Bulgaria</b> (capital: Sofia) adopted the <mark>Euro on 1 January 2026</mark>.</li></ul></p>",
+   "id": "2b7d0f6c91"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Africa",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Africa"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Match the Column"
+   ],
+   "tag": "Africa, International news/Match the Column",
+   "passage": "<p><b>Match the African countries in Column I with their Presidents in Column II:</b></p><p><b>Column I</b><br>(a) Benin<br>(b) Madagascar<br>(c) Guinea-Bissau<br>(d) Malawi</p><p><b>Column II</b><br>(1) Peter Mutharika<br>(2) Michael Randrianirina<br>(3) Romuald Wadagni<br>(4) Horta Inta-A Na Man</p>",
+   "question": "Choose the option that gives the correct match.",
+   "options": {
+    "A": "a-1, b-2, c-4, d-3",
+    "B": "a-3, b-4, c-2, d-1",
+    "C": "a-2, b-3, c-4, d-1",
+    "D": "a-3, b-2, c-1, d-4",
+    "E": "a-3, b-2, c-4, d-1"
+   },
+   "answer": "E",
+   "solution": "<p><b>✅ Correct answer: E – a-3, b-2, c-4, d-1</b></p><p><b>🔗 Correct matching</b><br><table><tr><th>Country</th><th>President</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Benin</b></td><td>Romuald Wadagni</td><td>Porto-Novo</td><td>West African CFA Franc</td></tr><tr><td><b>Madagascar</b></td><td>Michael Randrianirina (Transitional)</td><td>Antananarivo</td><td>Ariary</td></tr><tr><td><b>Guinea-Bissau</b></td><td>Horta Inta-A Na Man (Transitional)</td><td>Bissau</td><td>West African CFA Franc</td></tr><tr><td><b>Malawi</b></td><td>Peter Mutharika</td><td>Lilongwe</td><td>Kwacha</td></tr></table></p><p><b>📌 Key pointers</b><br><ul><li><b>Wadagni</b> was earlier Benin's Finance Minister.</li><li><b>Madagascar</b> and <b>Guinea-Bissau</b> came under transitional leaders after military takeovers in <u>2025</u>.</li><li><b>Mutharika</b> returned to power after the 2025 election.</li></ul></p>",
+   "id": "a4e18c3f56"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Africa",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Africa"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Statement Based"
+   ],
+   "tag": "Africa, International news/Statement Based",
+   "passage": "<p><b>Consider the following statements:</b></p><p>I. Faure Gnassingbé heads the government of Togo, while Jean-Lucien Savi de Tové is its President.<br>II. Hassan Sheikh Mohamud's presidency of Somalia has been disputed since 15 May 2026.<br>III. Taye Atske Selassie is the Prime Minister of Ethiopia.<br>IV. Sara Zaafarani is the Prime Minister of Tunisia.</p>",
+   "question": "Which of the statements given above are correct?",
+   "options": {
+    "A": "Only I, II and IV",
+    "B": "Only I and III",
+    "C": "Only II, III and IV",
+    "D": "Only III and IV",
+    "E": "All of I, II, III and IV"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Only I, II and IV</b></p><p><b>🔎 Statement-wise analysis</b><br><table><tr><th>Statement</th><th>Verdict</th><th>Explanation</th></tr><tr><td><b>I</b></td><td>✅ True</td><td>Gnassingbé's official title is <b>President of the Council of Ministers</b>, the head of government. <b>Savi de Tové</b> is the President.</td></tr><tr><td><b>II</b></td><td>✅ True</td><td>The dispute dates from <mark>15 May 2026</mark>.</td></tr><tr><td><b>III</b></td><td>❌ False</td><td><b>Taye Atske Selassie</b> is the <b>President</b> of Ethiopia, not the Prime Minister.</td></tr><tr><td><b>IV</b></td><td>✅ True</td><td><b>Sara Zaafarani</b> is the Prime Minister of Tunisia.</td></tr></table></p><p><b>📌 Capitals to remember</b><br><table><tr><th>Country</th><th>Capital</th></tr><tr><td>Togo</td><td>Lomé</td></tr><tr><td>Somalia</td><td>Mogadishu</td></tr><tr><td>Ethiopia</td><td>Addis Ababa</td></tr><tr><td>Tunisia</td><td>Tunis</td></tr></table></p>",
+   "id": "7c9f2e4d0a"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Venezuela",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Venezuela"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Venezuela, International news/Oneliner",
+   "question": "Who has been serving as the Acting President of Venezuela since January 2026?",
+   "options": {
+    "A": "María Corina Machado",
+    "B": "Delcy Rodríguez",
+    "C": "Edmundo González",
+    "D": "Nicolás Maduro",
+    "E": "Diosdado Cabello"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Delcy Rodríguez</b></p><p><b>Delcy Rodríguez</b>, then Vice President, took charge as Acting President after US forces captured Nicolás Maduro on <mark>3 January 2026</mark>.</p><p><b>📌 Key pointers</b><br><ul><li>Capital: <b>Caracas</b>.</li><li>Currency: <b>Bolívar</b>.</li></ul></p><p><b>🧠 Why not the other options?</b><br><ul><li><b>Machado</b> – opposition leader and winner of the <b>2025 Nobel Peace Prize</b>.</li><li><b>González</b> – opposition candidate in the 2024 presidential election.</li><li><b>Maduro</b> – the predecessor.</li><li><b>Cabello</b> – a senior leader of the ruling party.</li></ul></p>",
+   "id": "d08a6b1e37"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "South America",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "South America"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Match the Column"
+   ],
+   "tag": "South America, International news/Match the Column",
+   "passage": "<p><b>Match the South American countries in Column I with their Presidents in Column II:</b></p><p><b>Column I</b><br>(a) Chile<br>(b) Colombia<br>(c) Peru<br>(d) Bolivia</p><p><b>Column II</b><br>(1) Rodrigo Paz<br>(2) Keiko Fujimori<br>(3) José Antonio Kast<br>(4) Abelardo de la Espriella</p>",
+   "question": "Choose the option that gives the correct match.",
+   "options": {
+    "A": "a-4, b-3, c-2, d-1",
+    "B": "a-3, b-4, c-1, d-2",
+    "C": "a-2, b-4, c-3, d-1",
+    "D": "a-3, b-4, c-2, d-1",
+    "E": "a-1, b-2, c-4, d-3"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – a-3, b-4, c-2, d-1</b></p><p><b>🔗 Correct matching</b><br><table><tr><th>Country</th><th>President</th><th>Capital</th><th>Currency</th></tr><tr><td><b>Chile</b></td><td>José Antonio Kast</td><td>Santiago</td><td>Chilean Peso</td></tr><tr><td><b>Colombia</b></td><td>Abelardo de la Espriella</td><td>Bogotá</td><td>Colombian Peso</td></tr><tr><td><b>Peru</b></td><td>Keiko Fujimori</td><td>Lima</td><td>Sol</td></tr><tr><td><b>Bolivia</b></td><td>Rodrigo Paz</td><td>Sucre (seat of government: La Paz)</td><td>Boliviano</td></tr></table></p><p><b>📌 Key pointer:</b> <b>Keiko Fujimori</b> is the daughter of former Peruvian President <b>Alberto Fujimori</b>.</p>",
+   "id": "59e3f7c2b4"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Caribbean and Central America",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Caribbean and Central America"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Caribbean and Central America, International news/Oneliner",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": {
+    "A": "Costa Rica – President Laura Fernández",
+    "B": "Honduras – President Nasry Asfura",
+    "C": "Haiti – President Alix Didier Fils-Aimé",
+    "D": "Saint Vincent and the Grenadines – Prime Minister Godwin Friday",
+    "E": "Suriname – President Jennifer Geerlings-Simons"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Haiti</b></p><p>Haiti's <b>presidency is vacant</b> and the <b>Council of Ministers</b> is acting. <b>Alix Didier Fils-Aimé</b> is the <b>Prime Minister</b>, not the President.</p><p><b>📌 The correct pairs</b><br><table><tr><th>Country</th><th>Leader</th><th>Capital</th></tr><tr><td>Costa Rica</td><td>Laura Fernández</td><td>San José</td></tr><tr><td>Honduras</td><td>Nasry Asfura</td><td>Tegucigalpa</td></tr><tr><td>Saint Vincent and the Grenadines</td><td>Godwin Friday</td><td>Kingstown</td></tr><tr><td>Suriname</td><td>Jennifer Geerlings-Simons</td><td>Paramaribo</td></tr></table></p><p><b>⚡ Remember:</b> <mark>Geerlings-Simons is the first woman President of Suriname.</mark></p>",
+   "id": "b6d14a9e85"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Canada",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Canada"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Canada, International news/Oneliner",
+   "question": "Who is the Governor General of Canada?",
+   "options": {
+    "A": "Mary Simon",
+    "B": "Julie Payette",
+    "C": "Michaëlle Jean",
+    "D": "Chrystia Freeland",
+    "E": "Louise Arbour"
+   },
+   "answer": "E",
+   "solution": "<p><b>✅ Correct answer: E – Louise Arbour</b></p><p><b>Louise Arbour</b> took office in <mark>2026</mark>, succeeding Mary Simon. The Governor General represents the monarch in Canada.</p><p><b>📌 Key pointers</b><br><ul><li>Former judge of the <b>Supreme Court of Canada</b>.</li><li>Former <b>UN High Commissioner for Human Rights</b>.</li><li>Former Chief Prosecutor of the international criminal tribunals for the former Yugoslavia and Rwanda.</li></ul></p><p><b>🧠 Why not the other options?</b><br><ul><li><b>Mary Simon</b> – the predecessor and the first Indigenous Governor General.</li><li><b>Julie Payette</b> and <b>Michaëlle Jean</b> – earlier Governors General.</li><li><b>Chrystia Freeland</b> – former Deputy Prime Minister.</li></ul></p>",
+   "id": "1e8c5d3f72"
+  },
+  {
+   "month": 12,
+   "main": "C",
+   "sub": "World Leaders",
+   "minor": "Oceania",
+   "cats": [
+    {
+     "main": "C",
+     "sub": "World Leaders",
+     "minor": "Oceania"
+    },
+    {
+     "main": "C",
+     "sub": "General",
+     "minor": "International news"
+    }
+   ],
+   "types": [
+    "Match the Column"
+   ],
+   "tag": "Oceania, International news/Match the Column",
+   "passage": "<p><b>Match the Oceania countries in Column I with their leaders in Column II:</b></p><p><b>Column I</b><br>(a) New Zealand<br>(b) Solomon Islands<br>(c) Samoa<br>(d) Fiji</p><p><b>Column II</b><br>(1) Naiqama Lalabalavu<br>(2) Matthew Wale<br>(3) Christopher Luxon<br>(4) Laʻauli Leuatea Schmidt</p>",
+   "question": "Choose the option that gives the correct match.",
+   "options": {
+    "A": "a-3, b-2, c-4, d-1",
+    "B": "a-3, b-4, c-2, d-1",
+    "C": "a-2, b-3, c-4, d-1",
+    "D": "a-3, b-2, c-1, d-4",
+    "E": "a-4, b-2, c-3, d-1"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – a-3, b-2, c-4, d-1</b></p><p><b>🔗 Correct matching</b><br><table><tr><th>Country</th><th>Leader</th><th>Post</th><th>Capital</th><th>Currency</th></tr><tr><td><b>New Zealand</b></td><td>Christopher Luxon</td><td>Caretaker Prime Minister</td><td>Wellington</td><td>New Zealand Dollar</td></tr><tr><td><b>Solomon Islands</b></td><td>Matthew Wale</td><td>Prime Minister</td><td>Honiara</td><td>Solomon Islands Dollar</td></tr><tr><td><b>Samoa</b></td><td>Laʻauli Leuatea Schmidt</td><td>Prime Minister</td><td>Apia</td><td>Tala</td></tr><tr><td><b>Fiji</b></td><td>Naiqama Lalabalavu</td><td>President</td><td>Suva</td><td>Fijian Dollar</td></tr></table></p><p><b>⚡ Memory trick:</b> <mark>Wellington – Honiara – Apia – Suva</mark> follows the order NZ – Solomons – Samoa – Fiji.</p>",
+   "id": "f27a9b4c60"
   }
  ]
 }

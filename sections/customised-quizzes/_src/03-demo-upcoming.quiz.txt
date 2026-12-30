@@ -3,7 +3,7 @@ QUIZ: Demo Mock Test 3 (Upcoming)
 DESCRIPTION: Opens in June 2027. Shows a countdown until then.
 TIME: 10
 NEGATIVE: 0.25
-OPENS: 2027-06-01 10:00
+OPENS: 2026-12-30 11:59
 CLOSES: 2027-06-03 23:59
 ATTEMPTS: 1
 SOLUTIONS: after_close

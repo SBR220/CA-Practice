@@ -1,914 +1,2022 @@
-QUIZ: Computer Capsule – Types and Generations of Computers
-DESCRIPTION: MCQs for RRB PO / RRB Clerk computer awareness.
-TIME: 40
-NEGATIVE: 0.25
-OPENS: 2026-12-30 19:15
-CLOSES: 2027-12-30 21:00
-ATTEMPTS: 1
-SOLUTIONS: after_submit
-
-QUESTION: Which type of computer is used in automatic aircraft landing?
-A. General computer
-B. Supercomputer
-C. Special purpose computer
-D. Microcomputer
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Special purpose computer</b>
-
-A <b>special purpose computer</b> is designed for one specific task, such as controlling an automatic aircraft landing.
-
-<b>📌 Key pointers</b>
-<ul><li>General purpose computers run many kinds of programs.</li><li>Other examples of special purpose use: traffic control and weather monitoring.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>One fixed job = Special purpose.</mark>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following is the smallest and fastest computer imitating brain working? [IBPS PO 2012]
-A. Supercomputer
-B. Quantum computer
-C. Param-10000
-D. IBM chips
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Quantum computer</b>
-
-The standard exam answer is the <b>quantum computer</b>, which uses quantum-mechanical effects to process information.
-
-<b>📌 Key pointers</b>
-<ul><li>It works with <b>qubits</b> instead of ordinary bits.</li><li>A qubit can be in a superposition of 0 and 1.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: In which of the following are computers used?
-A. Banking
-B. Education
-C. Offices
-D. All of these
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – All of these</b>
-
-Computers are used in <b>banking, education and offices</b> alike.
-
-<b>📌 Key pointers</b>
-<ul><li>Banking: core banking, ATMs and online transfers.</li><li>Education: e-learning and online exams.</li><li>Offices: documents, accounts and e-mail.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: It is the science that attempts to produce machines that display the same type of intelligence that humans do.
-A. Nano science
-B. Nano technology
-C. Simulation
-D. Artificial Intelligence (AI)
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Artificial Intelligence (AI)</b>
-
-<b>Artificial Intelligence</b> builds machines that can learn, reason and solve problems.
-
-<b>📌 Key pointers</b>
-<ul><li>The term was coined by <b>John McCarthy</b> (1955–56).</li><li>Simulation only imitates a process or system.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Machine thinking like a human = AI.</mark>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Which of the following deals with the design, construction, operation and use of robots?
-A. Robotics
-B. Artificial Intelligence
-C. Nano computer
-D. Quantum computer
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Robotics</b>
-
-<b>Robotics</b> is the branch that designs, builds and operates robots.
-
-<b>📌 Key pointers</b>
-<ul><li>It combines mechanical, electronic and computer engineering.</li><li>AI may control a robot, but it is a separate field.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: A/An ……….. system is a small, wireless handheld computer that scans an item’s tag and pulls up the current price (and any special offers) as you shop.
-A. PSS
-B. POS
-C. Inventory
-D. None of these
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – PSS</b>
-
-A <b>PSS (Personal Shopping System)</b> is a handheld scanner that the shopper carries while shopping.
-
-<b>📌 Key pointers</b>
-<ul><li><b>POS (Point of Sale)</b> is the system where the sale is billed and paid.</li><li>An inventory system tracks stock.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>PSS = while you shop; POS = when you pay.</mark>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Which of the following is NOT one of the four major data processing functions of a computer?
-A. Gathering data
-B. Processing data into information
-C. Analyzing the data or information
-D. Storing the data or information
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Analyzing the data or information</b>
-
-The four functions are <b>input, processing, output and storage</b>. Analyzing is not listed among them.
-
-<b>📌 Key pointers</b>
-<ul><li>Gathering data is input.</li><li>Processing turns data into information.</li><li>Storage keeps data for later use.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>IPOS: Input, Process, Output, Storage.</mark>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Surgeons can perform delicate operations by manipulating devices through computers instead of manually. This technology is known as?
-A. Robotics
-B. Computer forensics
-C. Simulation
-D. Laptop
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Robotics</b>
-
-Computer-controlled surgical arms are an application of <b>robotics</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Robot-assisted surgery gives greater precision.</li><li>Computer forensics investigates digital evidence.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: ——— is the science that attempts to produce machines that display the same type of intelligence that humans do.
-A. Nanotechnology
-B. Nanoscience
-C. Simulation
-D. Artificial intelligence (AI)
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Artificial intelligence (AI)</b>
-
-<b>AI</b> aims to give machines human-like intelligence.
-
-<b>📌 Key pointers</b>
-<ul><li>Examples: speech recognition, chatbots, self-driving vehicles.</li><li>Nanotechnology works at the scale of 1 to 100 nanometres.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: ——— are specially designed computers that perform complex calculations extremely rapidly.
-A. Servers
-B. Supercomputers
-C. Laptops
-D. Mainframes
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Supercomputers</b>
-
-<b>Supercomputers</b> are built for very large, complex calculations.
-
-<b>📌 Key pointers</b>
-<ul><li>Uses: weather forecasting, nuclear research, molecular modelling.</li><li>Speed is measured in <b>FLOPS</b>.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following is the correct order of the four major functions of a computer?
-A. Process → Output → Input → Storage
-B. Input → Output → Process → Storage
-C. Process → Storage → Input → Output
-D. Input → Process → Output → Storage
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Input → Process → Output → Storage</b>
-
-Data is first <b>entered</b>, then <b>processed</b>, then shown as <b>output</b> and <b>stored</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>This is called the <b>IPOS cycle</b>.</li><li>Keyboard is an input device; monitor is an output device.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>IPOS.</mark>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: In an analog computer?
-A. Input is first converted to digital form
-B. Input is never converted to digital form
-C. Output is displayed in digital form
-D. All of the above
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Input is never converted to digital form</b>
-
-An <b>analog computer</b> works directly on continuous physical quantities, so the input is not converted to digital form.
-
-<b>📌 Key pointers</b>
-<ul><li>It measures voltage, temperature, pressure and so on.</li><li>Output is usually shown on dials or graphs.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Analog measures; digital counts.</mark>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: In the latest generation computers, how are the instructions executed?
-A. Parallel only
-B. Sequentially only
-C. Both sequentially and parallel
-D. All of the above
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Both sequentially and parallel</b>
-
-Modern computers execute instructions <b>both sequentially and in parallel</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Multi-core processors allow parallel execution.</li><li>Steps that depend on each other run in sequence.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Who designed the first electronic computer – ENIAC?
-A. Von Neumann
-B. Joseph M. Jacquard
-C. J. Presper Eckert and John W. Mauchly
-D. All of the above
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – J. Presper Eckert and John W. Mauchly</b>
-
-<b>ENIAC</b> was designed by <b>Eckert and Mauchly</b> and completed in 1945.
-
-<b>📌 Key pointers</b>
-<ul><li>ENIAC used vacuum tubes.</li><li>Von Neumann is known for the stored program concept.</li><li>Jacquard invented a punched-card loom.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Modern computers are very reliable but they are not?
-A. Fast
-B. Powerful
-C. Infallible
-D. Cheap
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Infallible</b>
-
-<b>Infallible</b> means incapable of error. Computers can fail because of hardware faults, software bugs or wrong input.
-
-<b>📌 Key pointers</b>
-<ul><li><b>GIGO</b>: Garbage In, Garbage Out.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: IBM launched its first personal computer called IBM-PC in 1981. It had chips from Intel, disk drives from Tandon, operating system from Microsoft, the printer from Epson and the application software from everywhere. Can you name the country which contributed to the video display?
-A. India
-B. China
-C. Germany
-D. Taiwan
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Taiwan</b>
-
-The video display of the IBM PC is credited to <b>Taiwan</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Processor: Intel 8088.</li><li>Operating system: PC DOS from Microsoft.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: What is meant by a dedicated computer?
-A. One which is used by one person only
-B. One which is assigned one and only one task
-C. One which uses one kind of software
-D. One which is meant for application software
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – One which is assigned one and only one task</b>
-
-A <b>dedicated computer</b> is assigned a single task.
-
-<b>📌 Key pointers</b>
-<ul><li>Example: the controller in a washing machine.</li><li>Single user does not mean single task.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: A computer with a CPU speed of around 100 million instructions per second and a word length of around 64 bits is known as
-A. Supercomputer
-B. Microcomputer
-C. Macrocomputer
-D. None of these
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Supercomputer</b>
-
-In the classical textbook classification, these figures describe a <b>supercomputer</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>100 million instructions per second = 100 MIPS.</li><li>Word length is the number of bits processed at a time.</li><li>Today’s ordinary processors are far faster than this.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: The storage subsystem in a microcomputer consists mainly of ___ or ___ media with varying capacities.
-A. Memory or video
-B. Magnetic or optical
-C. Optical or memory
-D. Video or magnetic
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Magnetic or optical</b>
-
-Microcomputer storage mainly uses <b>magnetic or optical</b> media.
-
-<b>📌 Key pointers</b>
-<ul><li>Magnetic: hard disk, floppy disk, tape.</li><li>Optical: CD, DVD, Blu-ray.</li><li>Modern systems also use flash storage (SSD).</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: A hybrid computer
-A. Resembles a digital computer
-B. Resembles an analog computer
-C. Resembles both a digital and an analog computer
-D. None of these
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Resembles both a digital and an analog computer</b>
-
-A <b>hybrid computer</b> combines analog and digital features.
-
-<b>📌 Key pointers</b>
-<ul><li>The analog part measures; the digital part calculates and stores.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Hybrid = Analog + Digital.</mark>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: The personal computer industry was started by
-A. IBM
-B. Apple
-C. Compaq
-D. HCL
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – IBM</b>
-
-The exam answer is <b>IBM</b>, whose 1981 IBM PC set the industry standard.
-
-<b>📌 Key pointers</b>
-<ul><li>Apple sold personal computers before 1981, such as the Apple II (1977).</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: In the IBM PC-AT, what do the letters AT stand for?
-A. Additional Terminals
-B. Advanced Technology
-C. Applied Technology
-D. Advanced Terminology
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Advanced Technology</b>
-
-<b>PC/AT</b> means <b>Personal Computer / Advanced Technology</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Launched by IBM in <b>1984</b>.</li><li>It used the Intel 80286 processor.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Which “was” the most popular first generation computer?
-A. IBM 1650
-B. IBM 360
-C. IBM 1130
-D. IBM 650
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – IBM 650</b>
-
-The <b>IBM 650</b> was the most widely used first generation computer.
-
-<b>📌 Key pointers</b>
-<ul><li>It was announced in 1953 and used a magnetic drum memory.</li><li>IBM 360 belongs to the third generation.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: One millisecond is
-A. 10 seconds
-B. 100 seconds
-C. 1000 seconds
-D. 1/1000 seconds
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – 1/1000 seconds</b>
-
-<b>Milli</b> means one-thousandth.
-
-<b>📌 Key pointers</b>
-<ul><li>Microsecond = 10<sup>-6</sup> s.</li><li>Nanosecond = 10<sup>-9</sup> s.</li><li>Picosecond = 10<sup>-12</sup> s.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Milli → Micro → Nano → Pico.</mark>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Number cruncher is the informal name for
-A. Minicomputer
-B. Supercomputer
-C. Microcomputer
-D. Mainframe computer
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Supercomputer</b>
-
-A <b>supercomputer</b> is called a number cruncher because it performs huge numerical calculations.
-
-<b>📌 Key pointers</b>
-<ul><li>Its performance is measured in FLOPS.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: Which company is the biggest player in the microprocessor industry?
-A. Motorola
-B. IBM
-C. Intel
-D. AMD
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Intel</b>
-
-The exam answer is <b>Intel</b>, the long-time leader in PC microprocessors.
-
-<b>📌 Key pointers</b>
-<ul><li>Intel made the first commercial microprocessor, the <b>4004</b> (1971).</li><li>AMD is its main competitor in PC processors.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Symbolic logic was discovered by
-A. George Boole
-B. Herman Hollerith
-C. Von Neumann
-D. Basic Pascal
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – George Boole</b>
-
-<b>George Boole</b> developed the algebra of logic, now called <b>Boolean algebra</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>It is the basis of digital circuits.</li><li>Hollerith developed punched-card tabulation.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Palmtop computer is also known as
-A. Personal computer
-B. Notebook computer
-C. Tablet PC
-D. Handheld computer
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Handheld computer</b>
-
-A <b>palmtop</b> fits in the palm, so it is also called a <b>handheld computer</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>A PDA is a common example.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: A central computer that holds collections of data and programs for many PCs, workstations and other computers is a
-A. Supercomputer
-B. Minicomputer
-C. Laptop
-D. Server
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Server</b>
-
-A <b>server</b> stores data and programs and provides them to client computers.
-
-<b>📌 Key pointers</b>
-<ul><li>This arrangement is the <b>client–server model</b>.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which computer is used for Computer Aided Design (CAD) calculations?
-A. Minicomputer
-B. Mainframe computer
-C. Supercomputer
-D. Microcomputer
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Minicomputer</b>
-
-The traditional textbook answer is the <b>minicomputer</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>CAD = Computer Aided Design.</li><li>Today CAD is commonly done on powerful workstations and PCs.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following is generally costlier? [SBI Clerk 2012, IBPS Clerk 2015]
-A. Server
-B. Notebook computer
-C. Personal computer
-D. Mainframe
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Mainframe</b>
-
-A <b>mainframe</b> is a large system and generally costs far more than a server, notebook or PC.
-
-<b>📌 Key pointers</b>
-<ul><li>Mainframes serve thousands of users at once.</li><li>Banks use them for bulk transaction processing.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: The user generally applies ……… to access a mainframe or supercomputer.
-A. Terminal
-B. Node
-C. Desktop
-D. Handheld
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Terminal</b>
-
-Users reach a mainframe or supercomputer through a <b>terminal</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>A dumb terminal has a keyboard and screen but little processing power of its own.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: These are specially designed computers that perform complex calculations extremely rapidly.
-A. Servers
-B. Supercomputers
-C. Laptops
-D. Mainframes
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Supercomputers</b>
-
-<b>Supercomputers</b> are designed for very fast, complex calculation.
-
-<b>📌 Key pointers</b>
-<ul><li>Mainframes focus on handling many users and transactions.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: A ____ is a large and expensive computer capable of performing scientific and business applications.
-A. Supercomputer
-B. Mainframe computer
-C. Minicomputer
-D. Handheld computer
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Mainframe computer</b>
-
-A <b>mainframe</b> is a large, costly computer used for both business and scientific work.
-
-<b>📌 Key pointers</b>
-<ul><li>It supports many users at the same time.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Many users = Mainframe; heavy maths = Supercomputer.</mark>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: The first supercomputer developed in India is
-A. PARAM
-B. CRAY-1
-C. PARAM ISHAN
-D. EPRAM
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – PARAM</b>
-
-<b>PARAM 8000</b> (1991) is regarded as India’s first indigenous supercomputer.
-
-<b>📌 Key pointers</b>
-<ul><li>Developed by <b>C-DAC</b>, Pune.</li><li><b>Vijay Bhatkar</b> led the project.</li><li>CRAY-1 was American.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: At its launch in January 2018, Pratyush was the ___ fastest supercomputer in the world among those dedicated to weather and climate research.
-A. First
-B. Second
-C. Third
-D. Fourth
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Fourth</b>
-
-<b>Pratyush</b> ranked <b>fourth</b> in the weather and climate category at launch.
-
-<b>📌 Key pointers</b>
-<ul><li>It is installed at <b>IITM, Pune</b>.</li><li>This ranking is historical, not current.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: The Pratyush supercomputer is dedicated to
-A. Multimedia
-B. Weather forecasting
-C. Recreation
-D. Military personnel
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Weather forecasting</b>
-
-<b>Pratyush</b> is used for <b>weather and climate forecasting</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>It comes under the Ministry of Earth Sciences.</li><li>Its companion system <b>Mihir</b> is at NCMRWF, Noida.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following is India’s first multi-petaflops (PF) supercomputer?
-A. PARAM
-B. Pratyush
-C. PARAM Ishan
-D. Tianhe-2
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Pratyush</b>
-
-<b>Pratyush</b> is cited as India’s first multi-petaflops supercomputer.
-
-<b>📌 Key pointers</b>
-<ul><li>1 petaflop = 10<sup>15</sup> floating point operations per second.</li><li>Tianhe-2 is a Chinese system.</li></ul>
-TAG: Supercomputers, Computer Awareness/Oneliner
-
-QUESTION: An analog computer works on the supply of
-A. Continuous electrical pulses
-B. Electrical pulses but not continuous
-C. Magnetic strength
-D. Physical strength
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Continuous electrical pulses</b>
-
-<b>Analog computers</b> work on <b>continuous</b> signals.
-
-<b>📌 Key pointers</b>
-<ul><li>Digital computers use discrete signals.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: A seismograph is an example of
-A. Analog computer
-B. Digital computer
-C. Hybrid computer
-D. All of these
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Analog computer</b>
-
-The classic seismograph records ground motion continuously, so it is taken as an <b>analog</b> device.
-
-<b>📌 Key pointers</b>
-<ul><li>It records earthquake waves.</li><li>Other analog examples: speedometer, mercury thermometer.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: These computers work by calculating binary digits.
-A. Hybrid
-B. Digital
-C. Analog
-D. General purpose
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Digital</b>
-
-<b>Digital computers</b> process data as binary digits, 0 and 1.
-
-<b>📌 Key pointers</b>
-<ul><li>Bit is short for binary digit.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Choose the odd one out. [IBPS Clerk 2011]
-A. Microcomputer
-B. Minicomputer
-C. Supercomputer
-D. Digital computer
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Digital computer</b>
-
-The first three are classified by <b>size and capacity</b>; a digital computer is classified by <b>how it handles data</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>By size: micro, mini, mainframe, super.</li><li>By data: analog, digital, hybrid.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: A hybrid computer is the one having the combined properties of [SBI Clerk 2013]
-A. Super and microcomputers
-B. Mini and microcomputers
-C. Analog and digital computers
-D. Super and mini computers
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Analog and digital computers</b>
-
-A <b>hybrid computer</b> combines <b>analog and digital</b> computers.
-
-<b>📌 Key pointers</b>
-<ul><li>Example use: monitoring patients in hospitals.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Hybrid = Analog + Digital.</mark>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which type of computer is used in hospitals for ECG and dialysis?
-A. Digital
-B. Hybrid
-C. Analog
-D. Microcomputer
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Hybrid</b>
-
-Medical equipment such as <b>ECG and dialysis</b> machines is the textbook example of <b>hybrid</b> computing.
-
-<b>📌 Key pointers</b>
-<ul><li>Body signals are analog.</li><li>They are converted to digital form for processing and display.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: General purpose computers are used for
-A. Creating a small database
-B. Performing calculations
-C. Accounting
-D. All of the above
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – All of the above</b>
-
-A <b>general purpose computer</b> can do many different tasks by running different programs.
-
-<b>📌 Key pointers</b>
-<ul><li>Examples: desktops and laptops.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which is not an example of a special purpose computer?
-A. Automatic aircraft landing
-B. Word processor
-C. Multimedia computer
-D. All of the above
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Word processor</b>
-
-The exam answer is <b>word processor</b>, a routine task done on general purpose computers.
-
-<b>📌 Key pointers</b>
-<ul><li>Aircraft landing needs a task-specific computer.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following is a small microprocessor based computer designed to be used by one person at a time? [SBI Clerk 2014]
-A. Netbook
-B. Supercomputer
-C. All-in-one
-D. Personal Computer
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Personal Computer</b>
-
-A <b>Personal Computer</b> is a microprocessor-based computer for one user at a time.
-
-<b>📌 Key pointers</b>
-<ul><li>Netbooks and all-in-ones are particular forms of PC.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Desktop and personal computers are also known as [SBI Clerk 2012]
-A. Supercomputers
-B. Servers
-C. Mainframes
-D. Microcomputers
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Microcomputers</b>
-
-PCs use a <b>microprocessor</b>, so they are called <b>microcomputers</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Desktops, laptops and tablets are microcomputers.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following uses a handheld operating system? [SBI PO 2013]
-A. A supercomputer
-B. A personal computer
-C. A laptop
-D. A PDA
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – A PDA</b>
-
-A <b>PDA (Personal Digital Assistant)</b> is a handheld device with a handheld operating system.
-
-<b>📌 Key pointers</b>
-<ul><li>Examples of such systems: Palm OS, Windows CE.</li></ul>
-TAG: Types of Computers, Computer Awareness/Oneliner
-
-QUESTION: PCs are considered fourth-generation and contain [SBI PO 2014]
-A. Information
-B. Data
-C. Vacuum tubes
-D. Microprocessors
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Microprocessors</b>
-
-Fourth generation computers are built around <b>microprocessors</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>They use VLSI technology.</li><li>A microprocessor puts the CPU on one chip.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>1 Tube · 2 Transistor · 3 IC · 4 Microprocessor · 5 AI.</mark>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Which of the following options correctly expresses the meaning of the term ‘PCs’? [IBPS PO 2012]
-A. Independent computers for all working staff
-B. Personal computers widely available to individual workers with which they can access information from larger systems and increase their personal productivity
-C. Packed computer system formed by joining together various computer terminals
-D. Computer manufactured by the Pentium Company
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Personal computers widely available to individual workers with which they can access information from larger systems and increase their personal productivity</b>
-
-<b>PCs</b> are personal computers used by individuals to work and to access larger systems.
-
-<b>📌 Key pointers</b>
-<ul><li>PC = Personal Computer.</li><li>Pentium is an Intel processor brand, not a company.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: A complete electronic circuit with transistors and other electronic components on a small silicon chip is called a(n) [RBI Grade B 2012]
-A. Workstation
-B. CPU
-C. Magnetic disc
-D. Integrated circuit
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Integrated circuit</b>
-
-An <b>integrated circuit (IC)</b> packs many components onto one silicon chip.
-
-<b>📌 Key pointers</b>
-<ul><li>Developed by <b>Jack Kilby</b> and <b>Robert Noyce</b> (1958–59).</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Integrated Circuits (ICs or chips) used in computers are made with [IBPS Clerk 2014]
-A. Copper
-B. Aluminium
-C. Gold
-D. Silicon
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Silicon</b>
-
-Chips are made mainly of <b>silicon</b>, a semiconductor.
-
-<b>📌 Key pointers</b>
-<ul><li>Copper, aluminium and gold are used for connections.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Name the first general purpose electronic computer. [IBPS PO 2012]
-A. ADVAC
-B. ADSAC
-C. ENIAC
-D. EDVAC
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – ENIAC</b>
-
-<b>ENIAC</b> was the first general purpose electronic computer.
-
-<b>📌 Key pointers</b>
-<ul><li>ENIAC = Electronic Numerical Integrator and Computer.</li><li>EDVAC came later and used the stored program design.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: The third generation computers were made with [SBI PO 2014]
-A. Bio chips
-B. Transistors
-C. Integrated circuits
-D. Vacuum tubes
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Integrated circuits</b>
-
-Third generation computers used <b>integrated circuits</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Period: about 1964–1971.</li><li>Example: IBM 360.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Chip is a common nickname for a(n) [IBPS Clerk 2014, 15]
-A. Transistor
-B. Resistor
-C. Integrated circuit
-D. Semiconductor
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Integrated circuit</b>
-
-An <b>integrated circuit</b> is commonly called a <b>chip</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Silicon is the semiconductor it is made from.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Integrated chips or ICs started to be used from which generation of computers? [IBPS PO 2016]
-A. 1st Generation
-B. 2nd Generation
-C. 3rd Generation
-D. 4th Generation
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – 3rd Generation</b>
-
-ICs arrived with the <b>third generation</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>They made computers smaller, faster and cheaper.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: Time sharing became possible in ……… generation of computers. [SBI PO 2011]
-A. First
-B. Second
-C. Third
-D. Fourth
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Third</b>
-
-<b>Time sharing</b> became practical and widespread with <b>third generation</b> computers.
-
-<b>📌 Key pointers</b>
-<ul><li>Many users share one computer at the same time.</li><li>Early experiments began on second generation machines.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: The speed of first generation computers was in [IBPS Clerk 2012]
-A. Nanoseconds
-B. Milliseconds
-C. Nano-milliseconds
-D. Microseconds
-ANSWER: B
-SOLUTION: <b>✅ Correct answer: B – Milliseconds</b>
-
-First generation speed is measured in <b>milliseconds</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Second: microseconds.</li><li>Third: nanoseconds.</li><li>Fourth: picoseconds.</li></ul>
-
-<b>⚡ Memory trick:</b> <mark>Milli → Micro → Nano → Pico.</mark>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: The Analytical Engine used ……… as a memory unit. [RBI Grade B 2012]
-A. RAM
-B. Floppies
-C. Cards
-D. Counter wheels
-ANSWER: D
-SOLUTION: <b>✅ Correct answer: D – Counter wheels</b>
-
-Its memory, called the <b>Store</b>, held numbers on <b>counter wheels</b>.
-
-<b>📌 Key pointers</b>
-<ul><li><b>Charles Babbage</b> designed it in the 1830s.</li><li>Punched cards were used to feed instructions and data.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: First generation computers used ……… languages. [SBI Clerk 2012]
-A. Machine
-B. Assembly
-C. Both A and B
-D. High level
-ANSWER: A
-SOLUTION: <b>✅ Correct answer: A – Machine</b>
-
-First generation computers used <b>machine language</b> (0s and 1s).
-
-<b>📌 Key pointers</b>
-<ul><li>Assembly language became common in the second generation.</li><li>High level languages spread from the second generation onwards.</li></ul>
-TAG: Generations of Computers, Computer Awareness/Oneliner
-
-QUESTION: A computer cannot perform which of the following functions? [IBPS Clerk 2015]
-A. Addition
-B. Subtraction
-C. Bake a cake
-D. Division
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Bake a cake</b>
-
-A computer processes data; it cannot physically <b>bake a cake</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>The ALU performs arithmetic and logical operations.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
-
-QUESTION: Part number, description and number of parts ordered are examples of ..... [IBPS Clerk 2013]
-A. Control
-B. Output
-C. Processing
-D. Feedback
-ANSWER: C
-SOLUTION: <b>✅ Correct answer: C – Processing</b>
-
-The source key marks these as <b>processing</b>.
-
-<b>📌 Key pointers</b>
-<ul><li>Such details are normally treated as input data, but Input is not among the options.</li></ul>
-TAG: Computer Fundamentals, Computer Awareness/Oneliner
+{
+ "id": "customised-quizzes--03-computer-capsule-live",
+ "title": "Computer Capsule – Types and Generations of Computers",
+ "questions": [
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which type of computer is used in automatic aircraft landing?",
+   "options": {
+    "A": "General computer",
+    "B": "Supercomputer",
+    "C": "Special purpose computer",
+    "D": "Microcomputer"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Special purpose computer</b></p><p>A <b>special purpose computer</b> is designed for one specific task, such as controlling an automatic aircraft landing.</p><p><b>📌 Key pointers</b><br><ul><li>General purpose computers run many kinds of programs.</li><li>Other examples of special purpose use: traffic control and weather monitoring.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>One fixed job = Special purpose.</mark></p>",
+   "id": "4c1a9f2e7b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which of the following is the smallest and fastest computer imitating brain working? [IBPS PO 2012]",
+   "options": {
+    "A": "Supercomputer",
+    "B": "Quantum computer",
+    "C": "Param-10000",
+    "D": "IBM chips"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Quantum computer</b></p><p>The standard exam answer is the <b>quantum computer</b>, which uses quantum-mechanical effects to process information.</p><p><b>📌 Key pointers</b><br><ul><li>It works with <b>qubits</b> instead of ordinary bits.</li><li>A qubit can be in a superposition of 0 and 1.</li></ul></p>",
+   "id": "7d2e8b1c4a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "In which of the following are computers used?",
+   "options": {
+    "A": "Banking",
+    "B": "Education",
+    "C": "Offices",
+    "D": "All of these"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – All of these</b></p><p>Computers are used in <b>banking, education and offices</b> alike.</p><p><b>📌 Key pointers</b><br><ul><li>Banking: core banking, ATMs and online transfers.</li><li>Education: e-learning and online exams.</li><li>Offices: documents, accounts and e-mail.</li></ul></p>",
+   "id": "9a3f5c2e8d"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "It is the science that attempts to produce machines that display the same type of intelligence that humans do.",
+   "options": {
+    "A": "Nano science",
+    "B": "Nano technology",
+    "C": "Simulation",
+    "D": "Artificial Intelligence (AI)"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Artificial Intelligence (AI)</b></p><p><b>Artificial Intelligence</b> builds machines that can learn, reason and solve problems.</p><p><b>📌 Key pointers</b><br><ul><li>The term was coined by <b>John McCarthy</b> (1955–56).</li><li>Simulation only imitates a process or system.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Machine thinking like a human = AI.</mark></p>",
+   "id": "2b8e7d4c1f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Which of the following deals with the design, construction, operation and use of robots?",
+   "options": {
+    "A": "Robotics",
+    "B": "Artificial Intelligence",
+    "C": "Nano computer",
+    "D": "Quantum computer"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Robotics</b></p><p><b>Robotics</b> is the branch that designs, builds and operates robots.</p><p><b>📌 Key pointers</b><br><ul><li>It combines mechanical, electronic and computer engineering.</li><li>AI may control a robot, but it is a separate field.</li></ul></p>",
+   "id": "5f1c6e3a9b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "A/An ……….. system is a small, wireless handheld computer that scans an item’s tag and pulls up the current price (and any special offers) as you shop.",
+   "options": {
+    "A": "PSS",
+    "B": "POS",
+    "C": "Inventory",
+    "D": "None of these"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – PSS</b></p><p>A <b>PSS (Personal Shopping System)</b> is a handheld scanner that the shopper carries while shopping.</p><p><b>📌 Key pointers</b><br><ul><li><b>POS (Point of Sale)</b> is the system where the sale is billed and paid.</li><li>An inventory system tracks stock.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>PSS = while you shop; POS = when you pay.</mark></p>",
+   "id": "8e4d2f7c3a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Which of the following is NOT one of the four major data processing functions of a computer?",
+   "options": {
+    "A": "Gathering data",
+    "B": "Processing data into information",
+    "C": "Analyzing the data or information",
+    "D": "Storing the data or information"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Analyzing the data or information</b></p><p>The four functions are <b>input, processing, output and storage</b>. Analyzing is not listed among them.</p><p><b>📌 Key pointers</b><br><ul><li>Gathering data is input.</li><li>Processing turns data into information.</li><li>Storage keeps data for later use.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>IPOS: Input, Process, Output, Storage.</mark></p>",
+   "id": "1c7b9e5f2d"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Surgeons can perform delicate operations by manipulating devices through computers instead of manually. This technology is known as?",
+   "options": {
+    "A": "Robotics",
+    "B": "Computer forensics",
+    "C": "Simulation",
+    "D": "Laptop"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Robotics</b></p><p>Computer-controlled surgical arms are an application of <b>robotics</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Robot-assisted surgery gives greater precision.</li><li>Computer forensics investigates digital evidence.</li></ul></p>",
+   "id": "6d3a8c1e4f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "——— is the science that attempts to produce machines that display the same type of intelligence that humans do.",
+   "options": {
+    "A": "Nanotechnology",
+    "B": "Nanoscience",
+    "C": "Simulation",
+    "D": "Artificial intelligence (AI)"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Artificial intelligence (AI)</b></p><p><b>AI</b> aims to give machines human-like intelligence.</p><p><b>📌 Key pointers</b><br><ul><li>Examples: speech recognition, chatbots, self-driving vehicles.</li><li>Nanotechnology works at the scale of 1 to 100 nanometres.</li></ul></p>",
+   "id": "3e9f2b7d5c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "——— are specially designed computers that perform complex calculations extremely rapidly.",
+   "options": {
+    "A": "Servers",
+    "B": "Supercomputers",
+    "C": "Laptops",
+    "D": "Mainframes"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Supercomputers</b></p><p><b>Supercomputers</b> are built for very large, complex calculations.</p><p><b>📌 Key pointers</b><br><ul><li>Uses: weather forecasting, nuclear research, molecular modelling.</li><li>Speed is measured in <b>FLOPS</b>.</li></ul></p>",
+   "id": "a5c8e1f3b7"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Which of the following is the correct order of the four major functions of a computer?",
+   "options": {
+    "A": "Process → Output → Input → Storage",
+    "B": "Input → Output → Process → Storage",
+    "C": "Process → Storage → Input → Output",
+    "D": "Input → Process → Output → Storage"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Input → Process → Output → Storage</b></p><p>Data is first <b>entered</b>, then <b>processed</b>, then shown as <b>output</b> and <b>stored</b>.</p><p><b>📌 Key pointers</b><br><ul><li>This is called the <b>IPOS cycle</b>.</li><li>Keyboard is an input device; monitor is an output device.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>IPOS.</mark></p>",
+   "id": "7f2d4e9a6c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "In an analog computer?",
+   "options": {
+    "A": "Input is first converted to digital form",
+    "B": "Input is never converted to digital form",
+    "C": "Output is displayed in digital form",
+    "D": "All of the above"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Input is never converted to digital form</b></p><p>An <b>analog computer</b> works directly on continuous physical quantities, so the input is not converted to digital form.</p><p><b>📌 Key pointers</b><br><ul><li>It measures voltage, temperature, pressure and so on.</li><li>Output is usually shown on dials or graphs.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Analog measures; digital counts.</mark></p>",
+   "id": "d9b3c5f2e8"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "In the latest generation computers, how are the instructions executed?",
+   "options": {
+    "A": "Parallel only",
+    "B": "Sequentially only",
+    "C": "Both sequentially and parallel",
+    "D": "All of the above"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Both sequentially and parallel</b></p><p>Modern computers execute instructions <b>both sequentially and in parallel</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Multi-core processors allow parallel execution.</li><li>Steps that depend on each other run in sequence.</li></ul></p>",
+   "id": "2c6f8a4e1d"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Who designed the first electronic computer – ENIAC?",
+   "options": {
+    "A": "Von Neumann",
+    "B": "Joseph M. Jacquard",
+    "C": "J. Presper Eckert and John W. Mauchly",
+    "D": "All of the above"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – J. Presper Eckert and John W. Mauchly</b></p><p><b>ENIAC</b> was designed by <b>Eckert and Mauchly</b> and completed in 1945.</p><p><b>📌 Key pointers</b><br><ul><li>ENIAC used vacuum tubes.</li><li>Von Neumann is known for the stored program concept.</li><li>Jacquard invented a punched-card loom.</li></ul></p>",
+   "id": "8b1e7c5f9a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Modern computers are very reliable but they are not?",
+   "options": {
+    "A": "Fast",
+    "B": "Powerful",
+    "C": "Infallible",
+    "D": "Cheap"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Infallible</b></p><p><b>Infallible</b> means incapable of error. Computers can fail because of hardware faults, software bugs or wrong input.</p><p><b>📌 Key pointers</b><br><ul><li><b>GIGO</b>: Garbage In, Garbage Out.</li></ul></p>",
+   "id": "f4a2c6e3b8"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "IBM launched its first personal computer called IBM-PC in 1981. It had chips from Intel, disk drives from Tandon, operating system from Microsoft, the printer from Epson and the application software from everywhere. Can you name the country which contributed to the video display?",
+   "options": {
+    "A": "India",
+    "B": "China",
+    "C": "Germany",
+    "D": "Taiwan"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Taiwan</b></p><p>The video display of the IBM PC is credited to <b>Taiwan</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Processor: Intel 8088.</li><li>Operating system: PC DOS from Microsoft.</li></ul></p>",
+   "id": "5e8d2f1c7a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "What is meant by a dedicated computer?",
+   "options": {
+    "A": "One which is used by one person only",
+    "B": "One which is assigned one and only one task",
+    "C": "One which uses one kind of software",
+    "D": "One which is meant for application software"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – One which is assigned one and only one task</b></p><p>A <b>dedicated computer</b> is assigned a single task.</p><p><b>📌 Key pointers</b><br><ul><li>Example: the controller in a washing machine.</li><li>Single user does not mean single task.</li></ul></p>",
+   "id": "b7c4e9a2f5"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "A computer with a CPU speed of around 100 million instructions per second and a word length of around 64 bits is known as",
+   "options": {
+    "A": "Supercomputer",
+    "B": "Microcomputer",
+    "C": "Macrocomputer",
+    "D": "None of these"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Supercomputer</b></p><p>In the classical textbook classification, these figures describe a <b>supercomputer</b>.</p><p><b>📌 Key pointers</b><br><ul><li>100 million instructions per second = 100 MIPS.</li><li>Word length is the number of bits processed at a time.</li><li>Today’s ordinary processors are far faster than this.</li></ul></p>",
+   "id": "1d6f3b8c4e"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "The storage subsystem in a microcomputer consists mainly of ___ or ___ media with varying capacities.",
+   "options": {
+    "A": "Memory or video",
+    "B": "Magnetic or optical",
+    "C": "Optical or memory",
+    "D": "Video or magnetic"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Magnetic or optical</b></p><p>Microcomputer storage mainly uses <b>magnetic or optical</b> media.</p><p><b>📌 Key pointers</b><br><ul><li>Magnetic: hard disk, floppy disk, tape.</li><li>Optical: CD, DVD, Blu-ray.</li><li>Modern systems also use flash storage (SSD).</li></ul></p>",
+   "id": "9c2a5e7f1b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "A hybrid computer",
+   "options": {
+    "A": "Resembles a digital computer",
+    "B": "Resembles an analog computer",
+    "C": "Resembles both a digital and an analog computer",
+    "D": "None of these"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Resembles both a digital and an analog computer</b></p><p>A <b>hybrid computer</b> combines analog and digital features.</p><p><b>📌 Key pointers</b><br><ul><li>The analog part measures; the digital part calculates and stores.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Hybrid = Analog + Digital.</mark></p>",
+   "id": "e8f4b1c6d3"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "The personal computer industry was started by",
+   "options": {
+    "A": "IBM",
+    "B": "Apple",
+    "C": "Compaq",
+    "D": "HCL"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – IBM</b></p><p>The exam answer is <b>IBM</b>, whose 1981 IBM PC set the industry standard.</p><p><b>📌 Key pointers</b><br><ul><li>Apple sold personal computers before 1981, such as the Apple II (1977).</li></ul></p>",
+   "id": "4a7c2f9e5b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "In the IBM PC-AT, what do the letters AT stand for?",
+   "options": {
+    "A": "Additional Terminals",
+    "B": "Advanced Technology",
+    "C": "Applied Technology",
+    "D": "Advanced Terminology"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Advanced Technology</b></p><p><b>PC/AT</b> means <b>Personal Computer / Advanced Technology</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Launched by IBM in <b>1984</b>.</li><li>It used the Intel 80286 processor.</li></ul></p>",
+   "id": "6b9e1d4c8f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Which “was” the most popular first generation computer?",
+   "options": {
+    "A": "IBM 1650",
+    "B": "IBM 360",
+    "C": "IBM 1130",
+    "D": "IBM 650"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – IBM 650</b></p><p>The <b>IBM 650</b> was the most widely used first generation computer.</p><p><b>📌 Key pointers</b><br><ul><li>It was announced in 1953 and used a magnetic drum memory.</li><li>IBM 360 belongs to the third generation.</li></ul></p>",
+   "id": "c3f7a5b2e9"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "One millisecond is",
+   "options": {
+    "A": "10 seconds",
+    "B": "100 seconds",
+    "C": "1000 seconds",
+    "D": "1/1000 seconds"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – 1/1000 seconds</b></p><p><b>Milli</b> means one-thousandth.</p><p><b>📌 Key pointers</b><br><ul><li>Microsecond = 10<sup>-6</sup> s.</li><li>Nanosecond = 10<sup>-9</sup> s.</li><li>Picosecond = 10<sup>-12</sup> s.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Milli → Micro → Nano → Pico.</mark></p>",
+   "id": "2e5c8b4f7a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "Number cruncher is the informal name for",
+   "options": {
+    "A": "Minicomputer",
+    "B": "Supercomputer",
+    "C": "Microcomputer",
+    "D": "Mainframe computer"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Supercomputer</b></p><p>A <b>supercomputer</b> is called a number cruncher because it performs huge numerical calculations.</p><p><b>📌 Key pointers</b><br><ul><li>Its performance is measured in FLOPS.</li></ul></p>",
+   "id": "7a1d9c5e3f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Which company is the biggest player in the microprocessor industry?",
+   "options": {
+    "A": "Motorola",
+    "B": "IBM",
+    "C": "Intel",
+    "D": "AMD"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Intel</b></p><p>The exam answer is <b>Intel</b>, the long-time leader in PC microprocessors.</p><p><b>📌 Key pointers</b><br><ul><li>Intel made the first commercial microprocessor, the <b>4004</b> (1971).</li><li>AMD is its main competitor in PC processors.</li></ul></p>",
+   "id": "f5b8e2c7d4"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Symbolic logic was discovered by",
+   "options": {
+    "A": "George Boole",
+    "B": "Herman Hollerith",
+    "C": "Von Neumann",
+    "D": "Basic Pascal"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – George Boole</b></p><p><b>George Boole</b> developed the algebra of logic, now called <b>Boolean algebra</b>.</p><p><b>📌 Key pointers</b><br><ul><li>It is the basis of digital circuits.</li><li>Hollerith developed punched-card tabulation.</li></ul></p>",
+   "id": "3c6e9f1a5b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Palmtop computer is also known as",
+   "options": {
+    "A": "Personal computer",
+    "B": "Notebook computer",
+    "C": "Tablet PC",
+    "D": "Handheld computer"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Handheld computer</b></p><p>A <b>palmtop</b> fits in the palm, so it is also called a <b>handheld computer</b>.</p><p><b>📌 Key pointers</b><br><ul><li>A PDA is a common example.</li></ul></p>",
+   "id": "8d4c2b6e1f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "A central computer that holds collections of data and programs for many PCs, workstations and other computers is a",
+   "options": {
+    "A": "Supercomputer",
+    "B": "Minicomputer",
+    "C": "Laptop",
+    "D": "Server"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Server</b></p><p>A <b>server</b> stores data and programs and provides them to client computers.</p><p><b>📌 Key pointers</b><br><ul><li>This arrangement is the <b>client–server model</b>.</li></ul></p>",
+   "id": "1f8a5d3c7b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which computer is used for Computer Aided Design (CAD) calculations?",
+   "options": {
+    "A": "Minicomputer",
+    "B": "Mainframe computer",
+    "C": "Supercomputer",
+    "D": "Microcomputer"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Minicomputer</b></p><p>The traditional textbook answer is the <b>minicomputer</b>.</p><p><b>📌 Key pointers</b><br><ul><li>CAD = Computer Aided Design.</li><li>Today CAD is commonly done on powerful workstations and PCs.</li></ul></p>",
+   "id": "6e2f7b9d4c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which of the following is generally costlier? [SBI Clerk 2012, IBPS Clerk 2015]",
+   "options": {
+    "A": "Server",
+    "B": "Notebook computer",
+    "C": "Personal computer",
+    "D": "Mainframe"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Mainframe</b></p><p>A <b>mainframe</b> is a large system and generally costs far more than a server, notebook or PC.</p><p><b>📌 Key pointers</b><br><ul><li>Mainframes serve thousands of users at once.</li><li>Banks use them for bulk transaction processing.</li></ul></p>",
+   "id": "b9c5e3f7a2"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "The user generally applies ……… to access a mainframe or supercomputer.",
+   "options": {
+    "A": "Terminal",
+    "B": "Node",
+    "C": "Desktop",
+    "D": "Handheld"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Terminal</b></p><p>Users reach a mainframe or supercomputer through a <b>terminal</b>.</p><p><b>📌 Key pointers</b><br><ul><li>A dumb terminal has a keyboard and screen but little processing power of its own.</li></ul></p>",
+   "id": "4f1b6d8c2e"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "These are specially designed computers that perform complex calculations extremely rapidly.",
+   "options": {
+    "A": "Servers",
+    "B": "Supercomputers",
+    "C": "Laptops",
+    "D": "Mainframes"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Supercomputers</b></p><p><b>Supercomputers</b> are designed for very fast, complex calculation.</p><p><b>📌 Key pointers</b><br><ul><li>Mainframes focus on handling many users and transactions.</li></ul></p>",
+   "id": "5a7f1e2b9c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "A ____ is a large and expensive computer capable of performing scientific and business applications.",
+   "options": {
+    "A": "Supercomputer",
+    "B": "Mainframe computer",
+    "C": "Minicomputer",
+    "D": "Handheld computer"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Mainframe computer</b></p><p>A <b>mainframe</b> is a large, costly computer used for both business and scientific work.</p><p><b>📌 Key pointers</b><br><ul><li>It supports many users at the same time.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Many users = Mainframe; heavy maths = Supercomputer.</mark></p>",
+   "id": "9e3c6d1f7b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "The first supercomputer developed in India is",
+   "options": {
+    "A": "PARAM",
+    "B": "CRAY-1",
+    "C": "PARAM ISHAN",
+    "D": "EPRAM"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – PARAM</b></p><p><b>PARAM 8000</b> (1991) is regarded as India’s first indigenous supercomputer.</p><p><b>📌 Key pointers</b><br><ul><li>Developed by <b>C-DAC</b>, Pune.</li><li><b>Vijay Bhatkar</b> led the project.</li><li>CRAY-1 was American.</li></ul></p>",
+   "id": "d2b7f4a8c5"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "At its launch in January 2018, Pratyush was the ___ fastest supercomputer in the world among those dedicated to weather and climate research.",
+   "options": {
+    "A": "First",
+    "B": "Second",
+    "C": "Third",
+    "D": "Fourth"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Fourth</b></p><p><b>Pratyush</b> ranked <b>fourth</b> in the weather and climate category at launch.</p><p><b>📌 Key pointers</b><br><ul><li>It is installed at <b>IITM, Pune</b>.</li><li>This ranking is historical, not current.</li></ul></p>",
+   "id": "7c9a3e5f2b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "The Pratyush supercomputer is dedicated to",
+   "options": {
+    "A": "Multimedia",
+    "B": "Weather forecasting",
+    "C": "Recreation",
+    "D": "Military personnel"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Weather forecasting</b></p><p><b>Pratyush</b> is used for <b>weather and climate forecasting</b>.</p><p><b>📌 Key pointers</b><br><ul><li>It comes under the Ministry of Earth Sciences.</li><li>Its companion system <b>Mihir</b> is at NCMRWF, Noida.</li></ul></p>",
+   "id": "e1f5c8b3d6"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Supercomputers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Supercomputers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Supercomputers, Computer Awareness/Oneliner",
+   "question": "Which of the following is India’s first multi-petaflops (PF) supercomputer?",
+   "options": {
+    "A": "PARAM",
+    "B": "Pratyush",
+    "C": "PARAM Ishan",
+    "D": "Tianhe-2"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Pratyush</b></p><p><b>Pratyush</b> is cited as India’s first multi-petaflops supercomputer.</p><p><b>📌 Key pointers</b><br><ul><li>1 petaflop = 10<sup>15</sup> floating point operations per second.</li><li>Tianhe-2 is a Chinese system.</li></ul></p>",
+   "id": "4b2e7f1a9c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "An analog computer works on the supply of",
+   "options": {
+    "A": "Continuous electrical pulses",
+    "B": "Electrical pulses but not continuous",
+    "C": "Magnetic strength",
+    "D": "Physical strength"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Continuous electrical pulses</b></p><p><b>Analog computers</b> work on <b>continuous</b> signals.</p><p><b>📌 Key pointers</b><br><ul><li>Digital computers use discrete signals.</li></ul></p>",
+   "id": "6a8d2c5b1f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "A seismograph is an example of",
+   "options": {
+    "A": "Analog computer",
+    "B": "Digital computer",
+    "C": "Hybrid computer",
+    "D": "All of these"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Analog computer</b></p><p>The classic seismograph records ground motion continuously, so it is taken as an <b>analog</b> device.</p><p><b>📌 Key pointers</b><br><ul><li>It records earthquake waves.</li><li>Other analog examples: speedometer, mercury thermometer.</li></ul></p>",
+   "id": "c4f9b7e3d2"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "These computers work by calculating binary digits.",
+   "options": {
+    "A": "Hybrid",
+    "B": "Digital",
+    "C": "Analog",
+    "D": "General purpose"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Digital</b></p><p><b>Digital computers</b> process data as binary digits, 0 and 1.</p><p><b>📌 Key pointers</b><br><ul><li>Bit is short for binary digit.</li></ul></p>",
+   "id": "3d7c2f8a5b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Choose the odd one out. [IBPS Clerk 2011]",
+   "options": {
+    "A": "Microcomputer",
+    "B": "Minicomputer",
+    "C": "Supercomputer",
+    "D": "Digital computer"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Digital computer</b></p><p>The first three are classified by <b>size and capacity</b>; a digital computer is classified by <b>how it handles data</b>.</p><p><b>📌 Key pointers</b><br><ul><li>By size: micro, mini, mainframe, super.</li><li>By data: analog, digital, hybrid.</li></ul></p>",
+   "id": "8f2b4d6c1e"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "A hybrid computer is the one having the combined properties of [SBI Clerk 2013]",
+   "options": {
+    "A": "Super and microcomputers",
+    "B": "Mini and microcomputers",
+    "C": "Analog and digital computers",
+    "D": "Super and mini computers"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Analog and digital computers</b></p><p>A <b>hybrid computer</b> combines <b>analog and digital</b> computers.</p><p><b>📌 Key pointers</b><br><ul><li>Example use: monitoring patients in hospitals.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Hybrid = Analog + Digital.</mark></p>",
+   "id": "1b6e9a4c7f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which type of computer is used in hospitals for ECG and dialysis?",
+   "options": {
+    "A": "Digital",
+    "B": "Hybrid",
+    "C": "Analog",
+    "D": "Microcomputer"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Hybrid</b></p><p>Medical equipment such as <b>ECG and dialysis</b> machines is the textbook example of <b>hybrid</b> computing.</p><p><b>📌 Key pointers</b><br><ul><li>Body signals are analog.</li><li>They are converted to digital form for processing and display.</li></ul></p>",
+   "id": "5d8f1e2b6a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "General purpose computers are used for",
+   "options": {
+    "A": "Creating a small database",
+    "B": "Performing calculations",
+    "C": "Accounting",
+    "D": "All of the above"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – All of the above</b></p><p>A <b>general purpose computer</b> can do many different tasks by running different programs.</p><p><b>📌 Key pointers</b><br><ul><li>Examples: desktops and laptops.</li></ul></p>",
+   "id": "9b4c7d3f5e"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which is not an example of a special purpose computer?",
+   "options": {
+    "A": "Automatic aircraft landing",
+    "B": "Word processor",
+    "C": "Multimedia computer",
+    "D": "All of the above"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Word processor</b></p><p>The exam answer is <b>word processor</b>, a routine task done on general purpose computers.</p><p><b>📌 Key pointers</b><br><ul><li>Aircraft landing needs a task-specific computer.</li></ul></p>",
+   "id": "2f6a8e1c9d"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which of the following is a small microprocessor based computer designed to be used by one person at a time? [SBI Clerk 2014]",
+   "options": {
+    "A": "Netbook",
+    "B": "Supercomputer",
+    "C": "All-in-one",
+    "D": "Personal Computer"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Personal Computer</b></p><p>A <b>Personal Computer</b> is a microprocessor-based computer for one user at a time.</p><p><b>📌 Key pointers</b><br><ul><li>Netbooks and all-in-ones are particular forms of PC.</li></ul></p>",
+   "id": "7e5b3d9f2c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Desktop and personal computers are also known as [SBI Clerk 2012]",
+   "options": {
+    "A": "Supercomputers",
+    "B": "Servers",
+    "C": "Mainframes",
+    "D": "Microcomputers"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Microcomputers</b></p><p>PCs use a <b>microprocessor</b>, so they are called <b>microcomputers</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Desktops, laptops and tablets are microcomputers.</li></ul></p>",
+   "id": "a1c4f6b8e3"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Types of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Types of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Types of Computers, Computer Awareness/Oneliner",
+   "question": "Which of the following uses a handheld operating system? [SBI PO 2013]",
+   "options": {
+    "A": "A supercomputer",
+    "B": "A personal computer",
+    "C": "A laptop",
+    "D": "A PDA"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – A PDA</b></p><p>A <b>PDA (Personal Digital Assistant)</b> is a handheld device with a handheld operating system.</p><p><b>📌 Key pointers</b><br><ul><li>Examples of such systems: Palm OS, Windows CE.</li></ul></p>",
+   "id": "4e9d7c2f5b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "PCs are considered fourth-generation and contain [SBI PO 2014]",
+   "options": {
+    "A": "Information",
+    "B": "Data",
+    "C": "Vacuum tubes",
+    "D": "Microprocessors"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Microprocessors</b></p><p>Fourth generation computers are built around <b>microprocessors</b>.</p><p><b>📌 Key pointers</b><br><ul><li>They use VLSI technology.</li><li>A microprocessor puts the CPU on one chip.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>1 Tube · 2 Transistor · 3 IC · 4 Microprocessor · 5 AI.</mark></p>",
+   "id": "6c1f8b4d7a"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Which of the following options correctly expresses the meaning of the term ‘PCs’? [IBPS PO 2012]",
+   "options": {
+    "A": "Independent computers for all working staff",
+    "B": "Personal computers widely available to individual workers with which they can access information from larger systems and increase their personal productivity",
+    "C": "Packed computer system formed by joining together various computer terminals",
+    "D": "Computer manufactured by the Pentium Company"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Personal computers widely available to individual workers with which they can access information from larger systems and increase their personal productivity</b></p><p><b>PCs</b> are personal computers used by individuals to work and to access larger systems.</p><p><b>📌 Key pointers</b><br><ul><li>PC = Personal Computer.</li><li>Pentium is an Intel processor brand, not a company.</li></ul></p>",
+   "id": "b5a2e9c3f8"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "A complete electronic circuit with transistors and other electronic components on a small silicon chip is called a(n) [RBI Grade B 2012]",
+   "options": {
+    "A": "Workstation",
+    "B": "CPU",
+    "C": "Magnetic disc",
+    "D": "Integrated circuit"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Integrated circuit</b></p><p>An <b>integrated circuit (IC)</b> packs many components onto one silicon chip.</p><p><b>📌 Key pointers</b><br><ul><li>Developed by <b>Jack Kilby</b> and <b>Robert Noyce</b> (1958–59).</li></ul></p>",
+   "id": "3f8c6b1d4e"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Integrated Circuits (ICs or chips) used in computers are made with [IBPS Clerk 2014]",
+   "options": {
+    "A": "Copper",
+    "B": "Aluminium",
+    "C": "Gold",
+    "D": "Silicon"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Silicon</b></p><p>Chips are made mainly of <b>silicon</b>, a semiconductor.</p><p><b>📌 Key pointers</b><br><ul><li>Copper, aluminium and gold are used for connections.</li></ul></p>",
+   "id": "8a7e2f5c1d"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Name the first general purpose electronic computer. [IBPS PO 2012]",
+   "options": {
+    "A": "ADVAC",
+    "B": "ADSAC",
+    "C": "ENIAC",
+    "D": "EDVAC"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – ENIAC</b></p><p><b>ENIAC</b> was the first general purpose electronic computer.</p><p><b>📌 Key pointers</b><br><ul><li>ENIAC = Electronic Numerical Integrator and Computer.</li><li>EDVAC came later and used the stored program design.</li></ul></p>",
+   "id": "1e4b9c7a6f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "The third generation computers were made with [SBI PO 2014]",
+   "options": {
+    "A": "Bio chips",
+    "B": "Transistors",
+    "C": "Integrated circuits",
+    "D": "Vacuum tubes"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Integrated circuits</b></p><p>Third generation computers used <b>integrated circuits</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Period: about 1964–1971.</li><li>Example: IBM 360.</li></ul></p>",
+   "id": "5c9f3e2b8d"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Chip is a common nickname for a(n) [IBPS Clerk 2014, 15]",
+   "options": {
+    "A": "Transistor",
+    "B": "Resistor",
+    "C": "Integrated circuit",
+    "D": "Semiconductor"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Integrated circuit</b></p><p>An <b>integrated circuit</b> is commonly called a <b>chip</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Silicon is the semiconductor it is made from.</li></ul></p>",
+   "id": "9d6c1f4b7e"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Integrated chips or ICs started to be used from which generation of computers? [IBPS PO 2016]",
+   "options": {
+    "A": "1st Generation",
+    "B": "2nd Generation",
+    "C": "3rd Generation",
+    "D": "4th Generation"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – 3rd Generation</b></p><p>ICs arrived with the <b>third generation</b>.</p><p><b>📌 Key pointers</b><br><ul><li>They made computers smaller, faster and cheaper.</li></ul></p>",
+   "id": "2b5e8d9a3c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "Time sharing became possible in ……… generation of computers. [SBI PO 2011]",
+   "options": {
+    "A": "First",
+    "B": "Second",
+    "C": "Third",
+    "D": "Fourth"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Third</b></p><p><b>Time sharing</b> became practical and widespread with <b>third generation</b> computers.</p><p><b>📌 Key pointers</b><br><ul><li>Many users share one computer at the same time.</li><li>Early experiments began on second generation machines.</li></ul></p>",
+   "id": "7f3a5c8e2b"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "The speed of first generation computers was in [IBPS Clerk 2012]",
+   "options": {
+    "A": "Nanoseconds",
+    "B": "Milliseconds",
+    "C": "Nano-milliseconds",
+    "D": "Microseconds"
+   },
+   "answer": "B",
+   "solution": "<p><b>✅ Correct answer: B – Milliseconds</b></p><p>First generation speed is measured in <b>milliseconds</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Second: microseconds.</li><li>Third: nanoseconds.</li><li>Fourth: picoseconds.</li></ul></p><p><b>⚡ Memory trick:</b> <mark>Milli → Micro → Nano → Pico.</mark></p>",
+   "id": "c8e4b2f7d5"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "The Analytical Engine used ……… as a memory unit. [RBI Grade B 2012]",
+   "options": {
+    "A": "RAM",
+    "B": "Floppies",
+    "C": "Cards",
+    "D": "Counter wheels"
+   },
+   "answer": "D",
+   "solution": "<p><b>✅ Correct answer: D – Counter wheels</b></p><p>Its memory, called the <b>Store</b>, held numbers on <b>counter wheels</b>.</p><p><b>📌 Key pointers</b><br><ul><li><b>Charles Babbage</b> designed it in the 1830s.</li><li>Punched cards were used to feed instructions and data.</li></ul></p>",
+   "id": "4a1d6b9c3f"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Generations of Computers",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Generations of Computers"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Generations of Computers, Computer Awareness/Oneliner",
+   "question": "First generation computers used ……… languages. [SBI Clerk 2012]",
+   "options": {
+    "A": "Machine",
+    "B": "Assembly",
+    "C": "Both A and B",
+    "D": "High level"
+   },
+   "answer": "A",
+   "solution": "<p><b>✅ Correct answer: A – Machine</b></p><p>First generation computers used <b>machine language</b> (0s and 1s).</p><p><b>📌 Key pointers</b><br><ul><li>Assembly language became common in the second generation.</li><li>High level languages spread from the second generation onwards.</li></ul></p>",
+   "id": "e6c3a8f5b2"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "A computer cannot perform which of the following functions? [IBPS Clerk 2015]",
+   "options": {
+    "A": "Addition",
+    "B": "Subtraction",
+    "C": "Bake a cake",
+    "D": "Division"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Bake a cake</b></p><p>A computer processes data; it cannot physically <b>bake a cake</b>.</p><p><b>📌 Key pointers</b><br><ul><li>The ALU performs arithmetic and logical operations.</li></ul></p>",
+   "id": "5f2b7d1e9c"
+  },
+  {
+   "month": 12,
+   "main": "D",
+   "sub": "Computer Awareness",
+   "minor": "Computer Fundamentals",
+   "cats": [
+    {
+     "main": "D",
+     "sub": "Computer Awareness",
+     "minor": "Computer Fundamentals"
+    },
+    {
+     "main": "D",
+     "sub": "General",
+     "minor": "Computer Awareness"
+    }
+   ],
+   "types": [
+    "Oneliner"
+   ],
+   "tag": "Computer Fundamentals, Computer Awareness/Oneliner",
+   "question": "Part number, description and number of parts ordered are examples of [IBPS Clerk 2013]",
+   "options": {
+    "A": "Control",
+    "B": "Output",
+    "C": "Processing",
+    "D": "Feedback"
+   },
+   "answer": "C",
+   "solution": "<p><b>✅ Correct answer: C – Processing</b></p><p>The source key marks these as <b>processing</b>.</p><p><b>📌 Key pointers</b><br><ul><li>Such details are normally treated as input data, but Input is not among the options.</li></ul></p>",
+   "id": "3a7c9b4f8d"
+  }
+ ]
+}

@@ -80,7 +80,7 @@ Push to GitHub and the Action rebuilds the bank. Invalid questions are **skipped
 
 ## 2b. Sections (admin-managed content on Home)
 
-Folders under `sections/` become cards on Home: **customised quizzes** (scheduled: upcoming → live timed attempt with countdown & auto-submit → after closing the same quiz becomes normal untimed practice), **HTML pages**, **image galleries** and **PDFs**. Everything is managed by adding files to GitHub. Full guide: [SECTIONS.md](SECTIONS.md).
+Folders under `sections/` become cards on Home (any `.txt` file in a section folder is a quiz): **customised quizzes** (scheduled: upcoming → live timed attempt with countdown & auto-submit → after closing the same quiz becomes normal untimed practice), **HTML pages**, **image galleries** and **PDFs**. Everything is managed by adding files to GitHub. Full guide: [SECTIONS.md](SECTIONS.md).
 
 ## 3. Admin panel (admin login only)
 

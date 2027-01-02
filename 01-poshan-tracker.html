@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poshan Tracker - National Current Affairs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --green:#27965b;
+    --green-dark:#238a53;
+    --mint:#e6f5ed;
+    --ink:#20202d;
+    --muted:#55545f;
+    --yellow-bg:#fff4d5;
+    --yellow-border:#e9c64e;
+    --yellow:#ffe66d;
+    --blue-bg:#e8f0ff;
+    --blue-border:#83aeea;
+    --white:#fff;
+  }
+  body{
+    margin:0;
+    min-height:100vh;
+    background:#f7faf8;
+    font-family:'Nunito',Arial,sans-serif;
+    color:var(--ink);
+    display:flex;
+    justify-content:center;
+    padding:24px 12px;
+  }
+  .card{
+    width:min(560px,100%);
+    background:#fff;
+    border:3px solid var(--green);
+    border-radius:36px;
+    overflow:hidden;
+    box-shadow:10px 10px 0 #e5f1ea;
+  }
+  .top{
+    background:var(--mint);
+    padding:29px 38px 27px;
+  }
+  .breadcrumb{
+    color:var(--green);
+    font-size:18px;
+    font-weight:800;
+    line-height:1.35;
+    margin-bottom:15px;
+  }
+  .breadcrumb span{margin-right:6px}
+  .title{
+    font-family:'Baloo 2','Nunito',sans-serif;
+    font-size:32px;
+    line-height:1.18;
+    font-weight:800;
+    letter-spacing:.1px;
+    margin:0;
+  }
+  .meta{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-top:24px;
+  }
+  .date{
+    font-size:19px;
+    font-weight:700;
+    color:#777780;
+  }
+  .priority{
+    background:#2c9a5d;
+    color:white;
+    border-radius:28px;
+    padding:7px 17px 8px;
+    font-size:18px;
+    font-weight:800;
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+  }
+  .content{padding:34px 38px 29px}
+  .lead{
+    font-size:21px;
+    line-height:1.62;
+    color:#55545e;
+    margin:0 0 20px;
+    font-weight:500;
+  }
+  .lead b{color:#34343e;font-weight:800}
+  mark{
+    background:linear-gradient(transparent 18%,#ffeb69 18%,#ffeb69 86%,transparent 86%);
+    padding:0 3px;
+    color:#30303a;
+  }
+  .section-label{
+    font-size:18px;
+    font-weight:900;
+    margin:23px 0 8px;
+    color:#34343e;
+  }
+  .news-list{
+    margin:0 0 25px;
+    padding-left:25px;
+    color:#55545e;
+    font-size:18px;
+    line-height:1.58;
+  }
+  .news-list li{padding:3px 0 6px 2px}
+  .news-list b{color:#34343e;font-weight:800}
+  .news-list u{text-decoration-thickness:2px;text-underline-offset:3px}
+  .box{
+    border-radius:24px;
+    padding:22px 27px 20px;
+    margin:22px 0;
+  }
+  .remember{
+    background:var(--yellow-bg);
+    border:2px solid var(--yellow-border);
+    box-shadow:0 2px 0 rgba(221,184,54,.1) inset;
+  }
+  .static{
+    background:var(--blue-bg);
+    border:2px solid var(--blue-border);
+  }
+  .box-title{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:20px;
+    font-weight:900;
+    margin-bottom:10px;
+  }
+  .remember .box-title{color:#8a6814}
+  .static .box-title{color:#2c5d9f}
+  .icon{font-size:24px;line-height:1}
+  .box ul{margin:0;padding-left:23px}
+  .box li{
+    font-size:18px;
+    line-height:1.55;
+    color:#45454f;
+    margin:5px 0;
+  }
+  .box li b{font-weight:900;color:#34343e}
+  .mini-note{
+    margin-top:9px;
+    font-size:16px;
+    color:#6d6b75;
+    font-style:italic;
+  }
+  .footer{
+    padding:0 38px 32px;
+    color:#7c7b85;
+    font-size:17px;
+    line-height:1.8;
+  }
+  .footer strong{font-weight:900}
+  .hashtags{word-spacing:3px}
+  .divider{height:1px;background:#ececec;margin:25px 0 20px}
+  @media(max-width:520px){
+    body{padding:10px 6px}
+    .card{border-radius:31px}
+    .top{padding:25px 25px 23px}
+    .content{padding:27px 25px 23px}
+    .footer{padding:0 25px 28px}
+    .title{font-size:29px}
+    .breadcrumb{font-size:16px}
+    .lead{font-size:19px}
+    .news-list,.box li{font-size:17px}
+  }
+</style>
+</head>
+<body>
+<main class="card">
+  <header class="top">
+    <div class="breadcrumb">🇮🇳 <span>National Current Affairs</span><br>
+      <span>›</span> Government Schemes / Digital Governance <span>›</span> Nutrition &amp; Child Development
+    </div>
+    <h1 class="title">Poshan Tracker: Digital Monitoring Tool under Mission Poshan 2.0</h1>
+    <div class="meta">
+      <div class="date">🗓️ 2021–24</div>
+      <div class="priority">⭐ ⭐ ⭐ Priority</div>
+    </div>
+  </header>
+
+  <section class="content">
+    <p class="lead">
+      The <b>Poshan Tracker</b> is an <mark>ICT-based governance tool</mark> launched by the
+      <b>Ministry of Women &amp; Child Development (MoWCD)</b> for continuous monitoring and tracking
+      of services provided to beneficiaries registered at <b>Anganwadi Centres (AWCs)</b>.
+    </p>
+
+    <div class="section-label">📰 Key News</div>
+    <ul class="news-list">
+      <li><b>Launched on 1 March 2021</b> through the <u>National e-Governance Division (NeGD)</u>.</li>
+      <li>Technology is used for dynamic identification of <mark>stunting, wasting and under-weight prevalence</mark> among children below 5 years.</li>
+      <li>Enables <b>last-mile tracking</b> of nutrition service delivery, with state-wise and year-wise nutrition indicators available on its dashboard.</li>
+      <li>Digitises and automates physical registers maintained by <b>Anganwadi Workers</b>, improving the quality and efficiency of their work.</li>
+      <li>Available in <b>24 languages</b>, including Hindi and English.</li>
+      <li>A <b>Facial Recognition System (FRS)</b> has been integrated for distribution of <mark>Take-Home Rations (THR)</mark>.</li>
+      <li>Under Mission Poshan 2.0, <b>2 lakh Anganwadi Centres</b> in government buildings have been approved for upgradation as <b>Saksham Anganwadis</b>.</li>
+      <li>Frontline workers have been equipped with <b>smartphones, data recharge facilities and Growth Monitoring Devices (GMDs)</b>.</li>
+      <li>MoWCD and <b>Ministry of Health &amp; Family Welfare (MoHFW)</b> jointly released a <u>Protocol for Management of Malnutrition in Children</u>.</li>
+      <li>The initiative received the <b>National Award for e-Governance 2024 (Gold)</b> for <mark>Government Process Re-engineering &amp; Digital Transformation</mark>.</li>
+    </ul>
+
+    <div class="box remember">
+      <div class="box-title"><span class="icon">🔑</span> Remember This</div>
+      <ul>
+        <li><b>Launch:</b> 1 March 2021</li>
+        <li><b>Languages:</b> 24, including Hindi &amp; English</li>
+        <li><b>FRS:</b> Used for <mark>Take-Home Rations</mark> distribution</li>
+        <li><b>Saksham Anganwadis:</b> 2 lakh centres approved for upgradation</li>
+        <li><b>Award:</b> National Award for e-Governance 2024 – <b>Gold</b></li>
+      </ul>
+    </div>
+
+    <div class="box static">
+      <div class="box-title"><span class="icon">📌</span> Static Points</div>
+      <ul>
+        <li><b>Ministry:</b> Ministry of Women &amp; Child Development (MoWCD)</li>
+        <li><b>Mission:</b> Mission Saksham Anganwadi and Poshan 2.0</li>
+        <li><b>Purpose:</b> Monitoring &amp; tracking nutrition services at AWCs</li>
+        <li><b>Children covered:</b> Below 5 years for identification of stunting, wasting and under-weight</li>
+        <li><b>Frontline workers:</b> Smartphones + data recharge + GMDs</li>
+        <li><b>Malnutrition Protocol:</b> Jointly released by <b>MoWCD &amp; MoHFW</b></li>
+        <li><b>Minister of Women &amp; Child Development:</b> Annpurna Devi</li>
+        <li><b>Constituency:</b> Kodarma, Jharkhand</li>
+        <li><b>MoS, Women &amp; Child Development:</b> Savitri Thakur</li>
+      </ul>
+    </div>
+
+    <div class="divider"></div>
+    <div class="section-label">🎯 Exam Focus</div>
+    <ul class="news-list">
+      <li><b>Poshan Tracker →</b> ICT-based governance tool.</li>
+      <li><b>Launch date →</b> 1 March 2021.</li>
+      <li><b>FRS →</b> Take-Home Rations.</li>
+      <li><b>2 lakh →</b> Anganwadi Centres approved as Saksham Anganwadis.</li>
+      <li><b>National Award for e-Governance 2024 →</b> Gold.</li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <strong>Ministry of Women &amp; Child Development</strong><br>
+    <span class="hashtags">#PoshanTracker &nbsp; #MissionPoshan2.0 &nbsp; #SakshamAnganwadi &nbsp; #Nutrition</span>
+  </footer>
+</main>
+</body>
+</html>

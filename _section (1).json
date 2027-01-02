@@ -1,0 +1,9 @@
+{
+  "title": "Infographics & Notes",
+  "emoji": "🖼️",
+  "description": "Quick-revision pages, images and PDFs.",
+  "order": 2,
+  "items": {
+    "01-poshan-tracker.html": { "new": true }
+  }
+}

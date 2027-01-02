@@ -1,0 +1,1343 @@
+QUIZ: Computer Capsule – Previous Year Questions (IBPS RRB PO/Clerk Mains)
+DESCRIPTION: Computer awareness MCQs from previous year questions.
+TIME: 55
+NEGATIVE: 0.25
+OPENS: 2027-01-03 00:00
+CLOSES: 2027-01-03 23:59
+ATTEMPTS: 1
+SOLUTIONS: after_submit
+
+QUESTION: The rate at which data is written to disk or read from disk is called ____
+A. Data transfer rate
+B. Track
+C. Sector
+D. Hard disk
+E. Seek time
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Data transfer rate</b>
+
+<b>Data transfer rate</b> is the speed at which data is read from or written to a disk.
+
+<b>📌 Key pointers</b>
+<ul><li>It is measured in units such as MB/s.</li><li>Seek time is the time taken to move the head to a track.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner
+
+QUESTION: Which one records data bits as tiny magnetic spots?
+A. Data transfer rate
+B. Track
+C. Sector
+D. Hard disk
+E. Cylinder
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Track</b>
+
+Data bits are recorded as tiny magnetic spots along a <b>track</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Tracks are concentric circles on the disk surface.</li><li>A track is divided into sectors.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner
+
+QUESTION: BIOS stands for?
+A. Basic Input Output Server
+B. Basic Input Output Storage
+C. Basic Input Output System
+D. Basic Input Output Standard
+E. Binary Input Output System
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Basic Input Output System</b>
+
+BIOS means <b>Basic Input Output System</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It is firmware on the motherboard.</li><li>It starts the boot process and runs the POST.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Which one is used in a program to execute a particular set of statements repeatedly?
+A. Visual Basic
+B. Pseudocode
+C. Condition
+D. Looping
+E. Branching
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Looping</b>
+
+<b>Looping</b> repeats a set of statements while a condition holds.
+
+<b>📌 Key pointers</b>
+<ul><li>Common loops: for, while, do-while.</li><li>Branching only chooses a path.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: Which works on the supply of continuous electrical pulses?
+A. Analog computer
+B. Digital computer
+C. Both A and B
+D. Supercomputer
+E. Mainframe computer
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Analog computer</b>
+
+<b>Analog computers</b> work on continuous signals.
+
+<b>📌 Key pointers</b>
+<ul><li>Digital computers work on discrete signals.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: The characteristics of any entity are called ________
+A. Attributes
+B. Relationship
+C. Entity set
+D. Information
+E. Tuples
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Attributes</b>
+
+<b>Attributes</b> are the properties that describe an entity.
+
+<b>📌 Key pointers</b>
+<ul><li>Example: a student has a roll number and a name.</li><li>In a table, attributes are the columns.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: Which key must be unique?
+A. Alternate
+B. Primary
+C. Candidate
+D. Foreign
+E. Non-key
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Primary</b>
+
+The exam answer is the <b>primary key</b>, which uniquely identifies each row.
+
+<b>📌 Key pointers</b>
+<ul><li>It cannot be NULL.</li><li>Candidate keys are also unique; the primary key is the one chosen.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: _______ are the actual data contained in the database at a particular point of time.
+A. Schema
+B. Data mining
+C. Instances
+D. Information
+E. Metadata
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Instances</b>
+
+An <b>instance</b> is the content of the database at a given moment.
+
+<b>📌 Key pointers</b>
+<ul><li>The schema is the design of the database.</li><li>Instances change often; the schema rarely does.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: Dr. E. F. Codd presented _____ rules for a relational database management system (RDBMS) in 1985.
+A. 9
+B. 12
+C. 14
+D. 11
+E. 8
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – 12</b>
+
+Codd’s <b>12 rules</b> define what makes a DBMS relational.
+
+<b>📌 Key pointers</b>
+<ul><li>They are numbered 0 to 12.</li><li>Codd proposed the relational model in 1970.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: A set of possible data values is called _____
+A. Tuple
+B. Attribute
+C. Degree
+D. Domain
+E. Cardinality
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Domain</b>
+
+A <b>domain</b> is the set of values an attribute may take.
+
+<b>📌 Key pointers</b>
+<ul><li>Degree = number of columns.</li><li>Cardinality = number of rows.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: A device needed to communicate with computers using telephone lines is _____
+A. Disk
+B. CPU
+C. VDU
+D. Modem
+E. Repeater
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Modem</b>
+
+A <b>modem</b> lets computers communicate over telephone lines.
+
+<b>📌 Key pointers</b>
+<ul><li>It converts digital signals to analog and back.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Which one of the following domains is used by non-profit organisations?
+A. .com
+B. .gov
+C. .org
+D. .edu
+E. .mil
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – .org</b>
+
+<b>.org</b> is the domain associated with organisations, especially non-profits.
+
+<b>📌 Key pointers</b>
+<ul><li>.com is commercial.</li><li>.gov is government.</li><li>.edu is education.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: A _____ generator is used to print files on paper.
+A. Printer
+B. Scanner
+C. Both A and B
+D. Report
+E. Form
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Report</b>
+
+A <b>report generator</b> arranges data into printable reports.
+
+<b>📌 Key pointers</b>
+<ul><li>It is a common DBMS tool.</li><li>A form is mainly for data entry.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: If we want to eliminate duplicate values then the _____ keyword is to be used.
+A. Values
+B. Groups
+C. Distinct values
+D. Columns
+E. Order By
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Distinct values</b>
+
+The SQL keyword is <b>DISTINCT</b>, which returns only distinct values.
+
+<b>📌 Key pointers</b>
+<ul><li>Syntax: SELECT DISTINCT column FROM table;</li><li>ORDER BY only sorts.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: A …………’s main purpose is to prohibit unauthorized access to your computer via the Internet.
+A. Pop-up blocker
+B. Firewall
+C. Spyware blocker
+D. Spam assassin
+E. Disk defragmenter
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Firewall</b>
+
+A <b>firewall</b> filters network traffic and blocks unauthorised access.
+
+<b>📌 Key pointers</b>
+<ul><li>It may be hardware or software.</li></ul>
+TAG: Computer Security, Computer Awareness/Oneliner
+
+QUESTION: If configured correctly, the ………. will prevent interaction with your computer after a specified time period.
+A. Firewall
+B. Filter
+C. Screen saver
+D. Pop-up blocker
+E. Antivirus
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Screen saver</b>
+
+A <b>screen saver</b> with password protection locks the screen after a set idle time.
+
+<b>📌 Key pointers</b>
+<ul><li>It protects an unattended computer.</li></ul>
+TAG: Computer Security, Computer Awareness/Oneliner
+
+QUESTION: What is the name of the series of laptop computers manufactured by IBM?
+A. LapPad
+B. Vaio
+C. Aptiva
+D. ThinkPad
+E. Inspiron
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – ThinkPad</b>
+
+IBM’s laptop series was the <b>ThinkPad</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Lenovo bought IBM’s PC business in 2005.</li><li>Vaio was Sony’s brand; Inspiron is Dell’s.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: In SQL*Plus, which one of the following commands is used to show only the last query?
+A. List
+B. Select
+C. Describe
+D. R
+E. Save
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – List</b>
+
+<b>LIST</b> displays the last SQL statement held in the buffer.
+
+<b>📌 Key pointers</b>
+<ul><li>R (RUN) lists and runs it.</li><li>DESCRIBE shows a table’s structure.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: Which one is not a necessary condition for deadlock?
+A. Non pre-emptive
+B. Preemptive
+C. Partial allocation
+D. Circular wait
+E. Mutual exclusion
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Preemptive</b>
+
+Deadlock needs <b>no preemption</b>, so preemption is not a necessary condition.
+
+<b>📌 Key pointers</b>
+<ul><li>Four conditions: mutual exclusion, hold and wait, no preemption, circular wait.</li><li>Partial allocation means hold and wait.</li></ul>
+TAG: Operating System, Computer Awareness/Oneliner
+
+QUESTION: Which one is true about the generations of computers?
+A. The first generation (1942-1954)
+B. The second generation (1954-1964)
+C. The third generation (1965-71)
+D. The fourth generation (1975-1984)
+E. The fifth generation (1945-1955)
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – The third generation (1965-71)</b>
+
+The source takes the third generation as <b>1965–71</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Its main technology was the integrated circuit.</li><li>Year ranges differ between textbooks.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: In which one of the following are errors displayed for every instruction?
+A. Assembler
+B. Compiler
+C. Both A and B
+D. Interpreter
+E. Linker
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Interpreter</b>
+
+An <b>interpreter</b> translates line by line and reports each error as it reaches it.
+
+<b>📌 Key pointers</b>
+<ul><li>A compiler reports errors after checking the whole program.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: What does dots per inch (DPI) measure?
+A. Number of bits
+B. Density of the pixels on a computer screen
+C. Density of bits on a disk
+D. Density of graphic files stored on a hard disk
+E. Speed of a printer
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Density of the pixels on a computer screen</b>
+
+Among the options, <b>DPI</b> measures the density of dots or pixels.
+
+<b>📌 Key pointers</b>
+<ul><li>It is mostly used for printer and scanner resolution.</li><li>Printer speed is measured in PPM.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: What is the full form of ‘MAN’?
+A. Man Area Network
+B. Meter Area Network
+C. Metropolitan Area Network
+D. Manage Area Network
+E. Main Area Network
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Metropolitan Area Network</b>
+
+MAN means <b>Metropolitan Area Network</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It covers a city.</li><li>Size order: PAN, LAN, MAN, WAN.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is not a network protocol?
+A. HTTP
+B. FTP
+C. SMTP
+D. HTML
+E. TCP
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – HTML</b>
+
+<b>HTML</b> is a markup language, not a protocol.
+
+<b>📌 Key pointers</b>
+<ul><li>HTTP: web pages.</li><li>FTP: file transfer.</li><li>SMTP: sending e-mail.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: What is access time?
+A. The time taken by the memory to store or retrieve a piece of data
+B. The number marked on all memory chips
+C. The memory clock
+D. The transaction period between the CPU and the memory
+E. The time taken to boot the computer
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – The time taken by the memory to store or retrieve a piece of data</b>
+
+<b>Access time</b> is the time needed to store or fetch data in memory.
+
+<b>📌 Key pointers</b>
+<ul><li>Lower access time means faster memory.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner
+
+QUESTION: The data are modified to a specific code and protected on the sender side while transferring, and a special key is used to retrieve the original data on the receiver side. What is the process used on the receiver side to retrieve the original data?
+A. Decoding
+B. Encoding
+C. Encrypting
+D. Decrypting
+E. Compressing
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Decrypting</b>
+
+<b>Decryption</b> converts cipher text back to plain text using a key.
+
+<b>📌 Key pointers</b>
+<ul><li>Encryption is done by the sender.</li><li>Encoding does not need a secret key.</li></ul>
+TAG: Computer Security, Computer Awareness/Oneliner
+
+QUESTION: What is the term used to denote the repetition of data in DBMS?
+A. Repeating
+B. Restrict
+C. Reappear
+D. Redundancy
+E. Integrity
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Redundancy</b>
+
+Repetition of data is called <b>redundancy</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Normalisation reduces redundancy.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: ____ is the most important/powerful computer in a typical network.
+A. Network client
+B. Desktop
+C. Network station
+D. Network server
+E. Network node
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Network server</b>
+
+The <b>network server</b> provides resources and services to other computers.
+
+<b>📌 Key pointers</b>
+<ul><li>Clients request; the server responds.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: The artificial satellite which revolves around the earth and transmits information is basically called _____
+A. Geosynchronous satellites
+B. Geostationary satellites
+C. Low Earth Orbit satellites
+D. Sun-synchronous satellites
+E. Polar satellites
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Geostationary satellites</b>
+
+The exam answer is <b>geostationary satellites</b>, used for communication.
+
+<b>📌 Key pointers</b>
+<ul><li>Altitude: about 35,786 km above the equator.</li><li>They appear fixed from the ground.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: What is the name of the device category in a computer which allows additional devices to connect?
+A. Primary
+B. Secondary
+C. Peripheral
+D. Optional
+E. Internal
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Peripheral</b>
+
+Additional devices connected to a computer are <b>peripherals</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples: keyboard, mouse, printer.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: What is the shortcut key to close the currently opened document in Microsoft Word?
+A. Ctrl + W
+B. Ctrl + D
+C. Ctrl + T
+D. Ctrl + B
+E. Ctrl + N
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Ctrl + W</b>
+
+<b>Ctrl + W</b> closes the current document.
+
+<b>📌 Key pointers</b>
+<ul><li>Ctrl + N: new document.</li><li>Ctrl + B: bold.</li><li>Ctrl + D: font box.</li></ul>
+TAG: MS Office and Shortcuts, Computer Awareness/Oneliner
+
+QUESTION: In C coding, ‘&lt;stdio.h&gt;’ is used as a ________ file.
+A. Subroutine
+B. Footer
+C. Header
+D. Increment
+E. Executable
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Header</b>
+
+<b>stdio.h</b> is the standard input/output header file.
+
+<b>📌 Key pointers</b>
+<ul><li>It declares printf() and scanf().</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: Raw, unprocessed facts, including text, numbers, images and sounds, are called ______
+A. Applets
+B. Data
+C. Metaware
+D. Product
+E. Information
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Data</b>
+
+Raw facts are <b>data</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Processed data becomes information.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: All of the following are TRUE of Safe Mode EXCEPT:
+A. Safe Mode is a special diagnostic mode
+B. Safe Mode loads all non-essential icons
+C. Safe Mode allows users to troubleshoot errors
+D. Safe Mode loads only the most essential devices
+E. Safe Mode starts Windows with a minimal set of drivers
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Safe Mode loads all non-essential icons</b>
+
+Safe Mode does <b>not</b> load non-essential items.
+
+<b>📌 Key pointers</b>
+<ul><li>It is used for troubleshooting.</li></ul>
+TAG: Operating System, Computer Awareness/Oneliner
+
+QUESTION: Changing the appearance of a document is called
+A. Proofing
+B. Editing
+C. Formatting
+D. Correcting
+E. Printing
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Formatting</b>
+
+<b>Formatting</b> changes how a document looks.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples: font, size, alignment.</li><li>Editing changes the content.</li></ul>
+TAG: MS Office and Shortcuts, Computer Awareness/Oneliner
+
+QUESTION: You can detect spelling and grammar errors by:
+A. Press Shift + F7
+B. Press Ctrl + F7
+C. Press Alt + F7
+D. Press F7
+E. Press F12
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Press F7</b>
+
+<b>F7</b> starts the spelling and grammar check.
+
+<b>📌 Key pointers</b>
+<ul><li>Shift + F7: Thesaurus.</li><li>F12: Save As.</li></ul>
+TAG: MS Office and Shortcuts, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is necessary to track a computer while it is connected to the Internet?
+A. System number
+B. Memory
+C. IP
+D. VP
+E. URL
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – IP</b>
+
+The <b>IP address</b> identifies a device on a network.
+
+<b>📌 Key pointers</b>
+<ul><li>IPv4 has 32 bits; IPv6 has 128 bits.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is not an example of simplex transmission?
+A. Radio broadcasting
+B. Television broadcasting
+C. Speaker
+D. Walkie-talkie
+E. Keyboard to computer
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Walkie-talkie</b>
+
+A <b>walkie-talkie</b> is half duplex.
+
+<b>📌 Key pointers</b>
+<ul><li>Simplex: one direction only.</li><li>Full duplex: both directions at once, as in a telephone.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Which of the following layers is responsible for converting electrical impulses to bit streams?
+A. Presentation
+B. Physical
+C. Data link
+D. Network
+E. Transport
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Physical</b>
+
+The <b>physical layer</b> deals with signals and bits on the medium.
+
+<b>📌 Key pointers</b>
+<ul><li>It is layer 1 of the OSI model.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: What is the maximum number that each of the four parts of an IP address can have?
+A. 345
+B. 255
+C. 197
+D. 301
+E. 256
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – 255</b>
+
+Each part of an IPv4 address is 8 bits, so the maximum is <b>255</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>The range is 0 to 255, which is 256 values.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Which of the following extensions is used to save an image on the computer?
+A. .cmd
+B. .xls
+C. .vlc
+D. .jpeg
+E. .mp3
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – .jpeg</b>
+
+<b>.jpeg</b> is an image format.
+
+<b>📌 Key pointers</b>
+<ul><li>.png and .gif are also image formats.</li><li>.xls is a spreadsheet.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Machine language is sometimes also referred to as:
+A. Binary language
+B. High level language
+C. Middle level language
+D. Low level language
+E. Assembly language
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Binary language</b>
+
+Machine language consists of 0s and 1s, so it is called <b>binary language</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It is also a low-level language; binary is the exam answer.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: Which is another name for a functional language?
+A. Machine
+B. Application
+C. Low-level language
+D. High-level language
+E. Assembly language
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Application</b>
+
+The source answer is <b>Application</b>, in the sense of an applicative language.
+
+<b>📌 Key pointers</b>
+<ul><li>Functional languages are built on applying functions.</li><li>Examples: Haskell, Lisp.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: ………. translates the symbolic instructions developed by programmers into machine language.
+A. Assembler
+B. Interpreter
+C. Loader
+D. Compiler
+E. Linker
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Assembler</b>
+
+An <b>assembler</b> converts symbolic (assembly) instructions into machine code.
+
+<b>📌 Key pointers</b>
+<ul><li>Compilers and interpreters translate high-level languages.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: ‘Chrome’ is a ______ software.
+A. Operating system
+B. Application
+C. System
+D. Utility
+E. Firmware
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Application</b>
+
+The Chrome browser is <b>application software</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>ChromeOS is the operating system.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: SRAM retains data as long as power is provided and need not be refreshed periodically. What does ‘S’ represent?
+A. Stagnant
+B. Storage
+C. Simple
+D. Static
+E. Serial
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Static</b>
+
+SRAM is <b>Static</b> Random Access Memory.
+
+<b>📌 Key pointers</b>
+<ul><li>DRAM must be refreshed.</li><li>SRAM is used for cache.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner
+
+QUESTION: The computer’s capability of distinguishing spoken words is called _________
+A. Voice analysis
+B. Speech acknowledgment
+C. Speech interpretation
+D. Voice recognition
+E. Speech synthesis
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Voice recognition</b>
+
+<b>Voice recognition</b> identifies spoken words.
+
+<b>📌 Key pointers</b>
+<ul><li>Speech synthesis does the reverse: it produces speech.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: In e-mail ‘BCC’, what does ‘B’ represent?
+A. Blink
+B. Black
+C. Blind
+D. Broad
+E. Bulk
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Blind</b>
+
+BCC means <b>Blind Carbon Copy</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>BCC recipients are hidden from other recipients.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Deleted mails from the Inbox can be found in ______
+A. Trash
+B. Spam
+C. Promotions
+D. All Mail
+E. Drafts
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Trash</b>
+
+Deleted mail goes to <b>Trash</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Spam holds junk mail.</li><li>Drafts holds unsent mail.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Which components are used in second generation computers?
+A. Vacuum tubes
+B. LSI
+C. Punch cards
+D. Transistors
+E. Microprocessors
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Transistors</b>
+
+Second generation computers used <b>transistors</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>They were smaller and faster than vacuum tube machines.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: ……… is an artificial language designed to communicate instructions to a computer.
+A. Programming language
+B. Machine language
+C. Software language
+D. Assembly language
+E. Natural language
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Programming language</b>
+
+A <b>programming language</b> is used to give instructions to a computer.
+
+<b>📌 Key pointers</b>
+<ul><li>Machine and assembly languages are types of it.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: Expand “MODEM”.
+A. Modern Development
+B. Medium Development
+C. Modulation and Demolition
+D. Modulation and Demodulation
+E. Model Demodulation
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Modulation and Demodulation</b>
+
+MODEM stands for <b>Modulation and Demodulation</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Modulation: digital to analog.</li><li>Demodulation: analog to digital.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: What is the shortcut to justify a paragraph?
+A. Ctrl + R
+B. Ctrl + J
+C. Ctrl + U
+D. Ctrl + E
+E. Ctrl + L
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Ctrl + J</b>
+
+<b>Ctrl + J</b> justifies text.
+
+<b>📌 Key pointers</b>
+<ul><li>Ctrl + L: left.</li><li>Ctrl + E: centre.</li><li>Ctrl + R: right.</li></ul>
+TAG: MS Office and Shortcuts, Computer Awareness/Oneliner
+
+QUESTION: Which of the following is a non-volatile memory?
+A. RAM
+B. ROM
+C. Cache
+D. Primary
+E. Register
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – ROM</b>
+
+<b>ROM</b> keeps its data when power is off.
+
+<b>📌 Key pointers</b>
+<ul><li>RAM, cache and registers are volatile.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner
+
+QUESTION: OSI is an ISO standard for worldwide communications that defines a networking framework for implementing protocols. What does ‘O’ stand for?
+A. Operation
+B. Open
+C. Organisation
+D. Optical
+E. Output
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Open</b>
+
+OSI means <b>Open Systems Interconnection</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>The model has 7 layers.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: An operation in which data is moved to a different location is referred to as _______.
+A. Block move
+B. Street move
+C. Delete
+D. Shift remove
+E. Block delete
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Block move</b>
+
+Moving a selected block of data elsewhere is a <b>block move</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Cut and paste is an example.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Which among the following is not an Object Oriented Programming Language?
+A. Python
+B. C++
+C. Java
+D. PASCAL
+E. C#
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – PASCAL</b>
+
+Standard <b>Pascal</b> is a procedural language.
+
+<b>📌 Key pointers</b>
+<ul><li>Object Pascal is a later object-oriented extension.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: This is a standard way for a Web server to pass a Web user’s request to an application program and to receive data back to forward to the user –
+A. Interrupt request
+B. Forward DNS lookup
+C. Data-link layer
+D. Common Gateway Interface
+E. Simple Mail Transfer Protocol
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Common Gateway Interface</b>
+
+<b>CGI</b> connects web servers with application programs.
+
+<b>📌 Key pointers</b>
+<ul><li>It is used to produce dynamic web pages.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: This type of software is designed for users who want to customize the programs they use.
+A. Shareware
+B. Open-source software
+C. Freeware
+D. Macros
+E. Firmware
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Open-source software</b>
+
+<b>Open-source software</b> gives access to the source code, so users can modify it.
+
+<b>📌 Key pointers</b>
+<ul><li>Shareware is for trial use.</li><li>Freeware is free but may not allow changes.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: The effect of the ROLLBACK command in a transaction is _________
+A. Undo all changes to the database resulting from the execution of the transaction
+B. Undo the effects of the last UPDATE command only
+C. Restore the database to its state at the end of the previous day
+D. Make sure that all changes to the database are in effect
+E. Delete all tables used by the transaction
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Undo all changes to the database resulting from the execution of the transaction</b>
+
+<b>ROLLBACK</b> cancels all uncommitted changes of the transaction.
+
+<b>📌 Key pointers</b>
+<ul><li>COMMIT makes changes permanent.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: A(n) ----- system is a small, wireless handheld computer that scans an item’s tag and pulls up the current price (and any special offers) as you shop.
+A. PSS
+B. POS
+C. Inventory
+D. Data mining
+E. ATM
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – PSS</b>
+
+A <b>PSS (Personal Shopping System)</b> is a handheld scanner used while shopping.
+
+<b>📌 Key pointers</b>
+<ul><li>POS is where the sale is billed.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: A single parity disk relying on the disk controller for finding out which disk has failed is used by
+A. RAID level 5
+B. RAID level 2
+C. RAID level 4
+D. RAID level 3
+E. RAID level 1
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – RAID level 3</b>
+
+<b>RAID 3</b> uses one dedicated parity disk and the controller detects the failed disk.
+
+<b>📌 Key pointers</b>
+<ul><li>RAID 1: mirroring.</li><li>RAID 5: distributed parity.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner
+
+QUESTION: What happens when you click on Insert > Picture > Clip Art?
+A. It inserts a clipart picture into the document
+B. It lets you choose clipart to insert into the document
+C. It opens the Clip Art task pane
+D. It inserts symbols
+E. It inserts a chart
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – It opens the Clip Art task pane</b>
+
+This menu path opens the <b>Clip Art task pane</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It applies to older versions of MS Office.</li></ul>
+TAG: MS Office and Shortcuts, Computer Awareness/Oneliner
+
+QUESTION: Which one allows movements in all directions (360 degrees)?
+A. Mouse
+B. Joystick
+C. Light pen
+D. Track ball
+E. Scanner
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Joystick</b>
+
+The exam answer is the <b>joystick</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It is widely used in games and simulators.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: _____ and _____ refers to the action of clicking and holding down the mouse button while moving the mouse to reposition an item.
+A. Drag, Click
+B. Drop, Drag
+C. Drag, Drop
+D. None of these
+E. Click, Drop
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Drag, Drop</b>
+
+This action is called <b>drag and drop</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Drag: hold and move.</li><li>Drop: release the button.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: File record length
+A. Should always be fixed
+B. Should always be variable
+C. Depends upon the size of the file
+D. Should be chosen to match the data characteristics
+E. Should always equal the sector size
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Should be chosen to match the data characteristics</b>
+
+Record length should <b>suit the data</b> being stored.
+
+<b>📌 Key pointers</b>
+<ul><li>Fixed length is simple; variable length saves space.</li></ul>
+TAG: Database Management System, Computer Awareness/Oneliner
+
+QUESTION: Which one is used to open a document or program?
+A. Click
+B. Double click
+C. Right click
+D. Drag and drop
+E. Scroll
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Double click</b>
+
+A <b>double click</b> opens a file or program.
+
+<b>📌 Key pointers</b>
+<ul><li>A single click selects.</li><li>A right click opens the context menu.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: ______ is another pointing device which is an alternative to a mouse.
+A. Track ball
+B. Joystick
+C. Light pen
+D. Mouse
+E. Keyboard
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Track ball</b>
+
+A <b>track ball</b> works like an upside-down mouse.
+
+<b>📌 Key pointers</b>
+<ul><li>The ball is rolled while the device stays still.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: A laser printer can print ___ pages of text per minute and its resolution ranges from ______ dpi.
+A. 5-25, 400-1300
+B. 5-25, 400-1200
+C. 5-24, 400-1200
+D. 5-25, 500-1300
+E. 4-20, 300-900
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – 5-24, 400-1200</b>
+
+The textbook figures are <b>5–24 pages per minute</b> and <b>400–1200 dpi</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Modern laser printers are often faster.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: An electromagnetic printer can produce documents at a speed of over _____ lines per minute.
+A. 10000
+B. 20000
+C. 30000
+D. 40000
+E. 50000
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – 20000</b>
+
+The textbook figure is over <b>20,000 lines per minute</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>It is a very fast non-impact printer.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: The main computer in a network is called
+A. Host processor
+B. Front-end processor
+C. Concentrator
+D. KIPS
+E. Multiplexer
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Host processor</b>
+
+The central computer is the <b>host processor</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>A front-end processor handles communication for the host.</li></ul>
+TAG: Computer Networks, Computer Awareness/Oneliner
+
+QUESTION: Caps Lock and Num Lock keys are called ____ keys.
+A. Ctrl
+B. Shift
+C. Toggle
+D. Window
+E. Function
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Toggle</b>
+
+They are <b>toggle keys</b>: each press switches a mode on or off.
+
+<b>📌 Key pointers</b>
+<ul><li>Scroll Lock is also a toggle key.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: If you change Windows 98 to Windows XP, you are actually performing?
+A. Upstart
+B. Update
+C. Upgrade
+D. Patch
+E. Downgrade
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Upgrade</b>
+
+Moving to a newer version is an <b>upgrade</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>An update or patch fixes the existing version.</li></ul>
+TAG: Operating System, Computer Awareness/Oneliner
+
+QUESTION: Which one is an informal way of describing a program and does not follow any syntax strictly?
+A. Mnemonic
+B. Opcode
+C. Pseudocode
+D. Operand
+E. Source code
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Pseudocode</b>
+
+<b>Pseudocode</b> describes logic in plain, code-like language.
+
+<b>📌 Key pointers</b>
+<ul><li>It cannot be compiled.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: Which one is the typical rectangular shaped monitor that you see on a desktop computer?
+A. CRT
+B. LCD
+C. LED
+D. BIOS
+E. Plasma
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – CRT</b>
+
+The source refers to the traditional <b>CRT</b> monitor.
+
+<b>📌 Key pointers</b>
+<ul><li>CRT = Cathode Ray Tube.</li><li>Flat LCD and LED monitors are now usual.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: A pixel is _____
+A. A picture element or dot on a screen
+B. A point of ink on a printed paper
+C. A point of ink on an inkjet printed page
+D. A light beam used in printing paper
+E. A unit of memory
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – A picture element or dot on a screen</b>
+
+Pixel means <b>picture element</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>More pixels give higher resolution.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: In which printer is printing achieved by deflecting a laser beam on to the photosensitive surface of a drum?
+A. Dot Matrix
+B. Daisy Wheel
+C. Laser printer
+D. Electromagnetic printer
+E. Thermal printer
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Laser printer</b>
+
+A <b>laser printer</b> draws the image on a drum with a laser.
+
+<b>📌 Key pointers</b>
+<ul><li>Toner powder is transferred to paper and fused by heat.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: First generation computers were based on?
+A. Vacuum tubes
+B. ICs
+C. Transistors
+D. Conductors
+E. Microprocessors
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Vacuum tubes</b>
+
+First generation computers used <b>vacuum tubes</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples: ENIAC, UNIVAC.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which language is directly understood by the computer without a translation program?
+A. Machine language
+B. C# language
+C. High level language
+D. C language
+E. Assembly language
+ANSWER: A
+SOLUTION: <b>✅ Correct answer: A – Machine language</b>
+
+The CPU directly executes <b>machine language</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Assembly needs an assembler.</li><li>High-level code needs a compiler or interpreter.</li></ul>
+TAG: Software and Programming, Computer Awareness/Oneliner
+
+QUESTION: The speed of which generation of computers was in picoseconds?
+A. First
+B. Second
+C. Fourth
+D. Fifth
+E. Third
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Fourth</b>
+
+The source places picosecond speeds in the <b>fourth generation</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Milli → Micro → Nano → Pico.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: J. S. Kilby developed which chips?
+A. Silicon
+B. Silica
+C. Integrated
+D. Iron oxide
+E. Magnetic
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Integrated</b>
+
+<b>Jack Kilby</b> developed the <b>integrated circuit</b> (1958).
+
+<b>📌 Key pointers</b>
+<ul><li>Robert Noyce developed a silicon IC soon after.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: The first supercomputer of the world is _____
+A. PARAM
+B. Siddharth
+C. IBM-370
+D. CRAY-1
+E. ENIAC
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – CRAY-1</b>
+
+Among these options the exam answer is <b>CRAY-1</b> (1976).
+
+<b>📌 Key pointers</b>
+<ul><li>Seymour Cray designed it.</li><li>The earlier CDC 6600 (1964) is widely regarded as the first.</li></ul>
+TAG: Computer Fundamentals, Computer Awareness/Oneliner
+
+QUESTION: Which one is an example of fifth generation computing?
+A. DBMS
+B. Distributed system
+C. Real-time system
+D. Artificial Intelligence
+E. Batch processing
+ANSWER: D
+SOLUTION: <b>✅ Correct answer: D – Artificial Intelligence</b>
+
+The fifth generation is associated with <b>Artificial Intelligence</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Examples: robotics, natural language processing.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which storage device is used in fourth generation computers?
+A. Magnetic drum
+B. Magnetic core technology
+C. Semiconductor memory
+D. Primary storage medium
+E. Punched cards
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Semiconductor memory</b>
+
+Fourth generation computers use <b>semiconductor memory</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>Drums: first generation.</li><li>Cores: second generation.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: PDP-8 is an example of which generation of computers?
+A. First
+B. Second
+C. Third
+D. Fourth
+E. Fifth
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Second</b>
+
+The source classes PDP-8 as <b>second generation</b>; it used discrete transistors.
+
+<b>📌 Key pointers</b>
+<ul><li>It was a popular minicomputer launched in 1965.</li><li>Many textbooks list it under the third generation.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which operating system is associated with third generation computers?
+A. Batch
+B. Time Sharing System
+C. Real-Time System
+D. GUI Interface
+E. Distributed System
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – Time Sharing System</b>
+
+<b>Time sharing</b> is the operating system typical of the third generation.
+
+<b>📌 Key pointers</b>
+<ul><li>Batch: second generation.</li><li>GUI became common in the fourth generation.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Programming languages were introduced in which generation?
+A. First
+B. Second
+C. Third
+D. Fourth
+E. Fifth
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Third</b>
+
+The source answer is <b>third generation</b>, when high-level languages came into wide use.
+
+<b>📌 Key pointers</b>
+<ul><li>FORTRAN and COBOL appeared earlier, in the late 1950s.</li></ul>
+TAG: Generations of Computers, Computer Awareness/Oneliner
+
+QUESTION: Which one is generally used in banks to process cheques?
+A. OMR
+B. MICR
+C. OCR
+D. MIC
+E. Barcode reader
+ANSWER: B
+SOLUTION: <b>✅ Correct answer: B – MICR</b>
+
+Banks use <b>MICR (Magnetic Ink Character Recognition)</b>.
+
+<b>📌 Key pointers</b>
+<ul><li>The MICR code on an Indian cheque has 9 digits.</li></ul>
+TAG: Input and Output Devices, Computer Awareness/Oneliner
+
+QUESTION: Which one is an optical disc storage medium designed to supersede the DVD format?
+A. Compact Disc
+B. Digital Video Disc
+C. Blu-ray Disc
+D. Floppy Disk
+E. Magnetic tape
+ANSWER: C
+SOLUTION: <b>✅ Correct answer: C – Blu-ray Disc</b>
+
+<b>Blu-ray</b> was designed to succeed the DVD.
+
+<b>📌 Key pointers</b>
+<ul><li>A single layer holds 25 GB.</li><li>It uses a blue-violet laser.</li></ul>
+TAG: Memory and Storage, Computer Awareness/Oneliner

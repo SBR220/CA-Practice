@@ -1,0 +1,51 @@
+name: Build questions and sections
+
+# Runs when you add/edit MCQ text files OR anything inside sections/, and can be started by hand
+# (GitHub > Actions > Build questions and sections > Run workflow).
+on:
+  push:
+    paths:
+      - "data/raw/**"
+      - "sections/**"
+      - "data/tag_map.json"
+      - "data/topics.json"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install encryption library (only used when the content is locked)
+        run: pip install cryptography
+      - name: Build the question bank
+        id: bank
+        continue-on-error: true
+        env:
+          GA_CONTENT_KEY: ${{ secrets.GA_CONTENT_KEY }}
+        run: python3 scripts/mcq_to_json.py
+      - name: Build the sections and quizzes
+        id: sections
+        continue-on-error: true
+        env:
+          GA_CONTENT_KEY: ${{ secrets.GA_CONTENT_KEY }}
+        run: python3 scripts/build_sections.py
+      - name: Publish whatever was built successfully
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          git diff --cached --quiet && echo "No changes to commit" || git commit -m "Auto-build question bank and sections"
+          git push
+      - name: Report problems (turns the run red if a build step failed)
+        if: steps.bank.outcome == 'failure' || steps.sections.outcome == 'failure'
+        run: |
+          echo "One of the build steps failed - open the step above and read the red error line."
+          exit 1
